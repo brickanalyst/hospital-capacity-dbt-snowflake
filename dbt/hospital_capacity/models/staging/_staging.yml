@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: stg_hrr_capacity
+    description: "Cleaned HRR bed capacity and demand projections with footnote row removed, city/state split, and numeric casting."
+    columns:
+      - name: hrr_name
+        tests:
+          - unique
+          - not_null
+      - name: state_code
+        tests:
+          - not_null

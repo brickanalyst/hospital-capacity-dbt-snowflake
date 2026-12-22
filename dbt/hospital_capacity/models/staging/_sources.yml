@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw_hospital
+    database: HOSPITAL_DB
+    schema: RAW
+    tables:
+      - name: hrr_scorecard
+        description: "US Hospital Referral Region (HRR) bed capacity and 6/12/18-month COVID-19 projections."

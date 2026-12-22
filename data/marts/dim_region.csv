@@ -1,0 +1,306 @@
+hrr_name,city,state_code,adult_population,population_65_plus,total_hospital_beds,total_icu_beds,pct_population_65_plus
+"Abilene, TX",Abilene,TX,226444,50412,980,127,22.26
+"Akron, OH",Akron,OH,547990,111042,1358,186,20.26
+"Alameda County, CA",Alameda County,CA,1310189,214991,2695,293,16.41
+"Albany, GA",Albany,GA,157143,30466,704,60,19.39
+"Albany, NY",Albany,NY,1477723,318695,4804,425,21.57
+"Albuquerque, NM",Albuquerque,NM,1336795,279457,2908,380,20.91
+"Alexandria, LA",Alexandria,LA,221597,44519,917,43,20.09
+"Allentown, PA",Allentown,PA,960572,207376,3267,334,21.59
+"Altoona, PA",Altoona,PA,234560,56483,555,61,24.08
+"Amarillo, TX",Amarillo,TX,332671,61267,1236,194,18.42
+"Anchorage, AK",Anchorage,AK,551912,74327,1583,130,13.47
+"Ann Arbor, MI",Ann Arbor,MI,1115589,209105,3014,406,18.74
+"Appleton, WI",Appleton,WI,254546,52373,448,72,20.58
+"Arlington, VA",Arlington,VA,1909537,270129,3116,450,14.15
+"Asheville, NC",Asheville,NC,553131,146572,1541,232,26.5
+"Atlanta, GA",Atlanta,GA,5027281,799338,12780,1621,15.9
+"Augusta, GA",Augusta,GA,540242,105665,2194,349,19.56
+"Aurora, IL",Aurora,IL,245644,34035,527,55,13.86
+"Austin, TX",Austin,TX,1523446,208426,2775,393,13.68
+"Bakersfield, CA",Bakersfield,CA,847115,123309,2429,191,14.56
+"Baltimore, MD",Baltimore,MD,2015003,379769,6931,844,18.85
+"Bangor, ME",Bangor,ME,318554,77904,1094,100,24.46
+"Baton Rouge, LA",Baton Rouge,LA,746856,127072,2898,249,17.01
+"Beaumont, TX",Beaumont,TX,356372,70621,908,114,19.82
+"Bend, OR",Bend,OR,189876,47299,415,38,24.91
+"Billings, MT",Billings,MT,476520,97688,2432,148,20.5
+"Binghamton, NY",Binghamton,NY,286154,67043,1005,54,23.43
+"Birmingham, AL",Birmingham,AL,1774690,364610,7297,991,20.54
+"Bismarck, ND",Bismarck,ND,182581,38811,970,80,21.26
+"Bloomington, IL",Bloomington,IL,160796,25937,394,35,16.13
+"Blue Island, IL",Blue Island,IL,670968,134483,2053,308,20.04
+"Boise, ID",Boise,ID,701166,134953,1773,186,19.25
+"Boston, MA",Boston,MA,4022208,782014,10239,1157,19.44
+"Boulder, CO",Boulder,CO,267487,42093,640,90,15.74
+"Bradenton, FL",Bradenton,FL,266378,82842,822,104,31.1
+"Bridgeport, CT",Bridgeport,CT,539133,102171,1354,132,18.95
+"Bronx, NY",Bronx,NY,1094741,170439,4012,282,15.57
+"Bryan, TX",Bryan,TX,230741,32271,579,64,13.99
+"Buffalo, NY",Buffalo,NY,1090373,234541,4713,323,21.51
+"Burlington, VT",Burlington,VT,522720,104104,1743,117,19.92
+"Camden, NJ",Camden,NJ,2208721,489214,6527,701,22.15
+"Canton, OH",Canton,OH,495349,113936,1441,209,23.0
+"Cape Girardeau, MO",Cape Girardeau,MO,202898,45230,859,80,22.29
+"Casper, WY",Casper,WY,152884,31930,633,32,20.89
+"Cedar Rapids, IA",Cedar Rapids,IA,234872,48228,799,44,20.53
+"Charleston, SC",Charleston,SC,914407,196315,3013,329,21.47
+"Charleston, WV",Charleston,WV,650209,155752,2620,284,23.95
+"Charlotte, NC",Charlotte,NC,2024238,353589,4873,770,17.47
+"Charlottesville, VA",Charlottesville,VA,477802,100652,1326,155,21.07
+"Chattanooga, TN",Chattanooga,TN,567490,121347,1928,247,21.38
+"Chicago, IL",Chicago,IL,2045072,306266,7764,912,14.98
+"Chico, CA",Chico,CA,239882,53947,537,51,22.49
+"Cincinnati, OH",Cincinnati,OH,1293436,245509,3808,567,18.98
+"Clearwater, FL",Clearwater,FL,434821,131578,1571,160,30.26
+"Cleveland, OH",Cleveland,OH,1602896,353619,7233,885,22.06
+"Colorado Springs, CO",Colorado Springs,CO,673350,119939,1295,149,17.81
+"Columbia, MO",Columbia,MO,557924,115795,1883,199,20.75
+"Columbia, SC",Columbia,SC,975665,189632,3026,398,19.44
+"Columbus, GA",Columbus,GA,280815,48222,1105,75,17.17
+"Columbus, OH",Columbus,OH,2405737,441233,6449,679,18.34
+"Contra Costa County, CA",Contra Costa County,CA,844608,159096,1727,203,18.84
+"Corpus Christi, TX",Corpus Christi,TX,439951,83055,1135,167,18.88
+"Covington, KY",Covington,KY,327040,57022,828,93,17.44
+"Dallas, TX",Dallas,TX,3918830,583050,10585,1292,14.88
+"Danville, PA",Danville,PA,481423,99782,1664,171,20.73
+"Davenport, IA",Davenport,IA,379562,86153,1614,139,22.7
+"Dayton, OH",Dayton,OH,825712,177147,2070,294,21.45
+"Dearborn, MI",Dearborn,MI,382586,75636,1439,188,19.77
+"Denver, CO",Denver,CO,2380353,379848,5593,843,15.96
+"Des Moines, IA",Des Moines,IA,869785,168710,2760,173,19.4
+"Detroit, MI",Detroit,MI,1315527,254755,4123,509,19.37
+"Dothan, AL",Dothan,AL,290096,65608,1335,108,22.62
+"Dubuque, IA",Dubuque,IA,125779,28314,518,18,22.51
+"Duluth, MN",Duluth,MN,274471,63578,1319,217,23.16
+"Durham, NC",Durham,NC,1097252,224839,4505,790,20.49
+"East Long Island, NY",East Long Island,NY,3811249,751403,9897,928,19.72
+"El Paso, TX",El Paso,TX,839182,146112,2086,274,17.41
+"Elgin, IL",Elgin,IL,610597,100811,1239,142,16.51
+"Elmira, NY",Elmira,NY,255069,58415,1036,94,22.9
+"Elyria, OH",Elyria,OH,200261,44042,453,63,21.99
+"Erie, PA",Erie,PA,561138,130069,1904,184,23.18
+"Eugene, OR",Eugene,OR,603572,141016,1208,138,23.36
+"Evanston, IL",Evanston,IL,711961,162705,2032,332,22.85
+"Evansville, IN",Evansville,IN,528945,115347,2154,328,21.81
+"Everett, WA",Everett,WA,542404,104811,951,83,19.32
+"Fargo/Moorhead MN, ND",Fargo/Moorhead MN,ND,432080,90275,1872,180,20.89
+"Flint, MI",Flint,MI,426480,89340,1375,161,20.95
+"Florence, SC",Florence,SC,287862,62812,1248,224,21.82
+"Fort Collins, CO",Fort Collins,CO,287995,47223,704,31,16.4
+"Fort Lauderdale, FL",Fort Lauderdale,FL,2396614,619365,7323,908,25.84
+"Fort Myers, FL",Fort Myers,FL,1079022,373713,3115,268,34.63
+"Fort Smith, AR",Fort Smith,AR,281971,62427,931,87,22.14
+"Fort Wayne, IN",Fort Wayne,IN,651379,132442,2442,376,20.33
+"Fort Worth, TX",Fort Worth,TX,1764292,277941,4200,501,15.75
+"Fresno, CA",Fresno,CA,918145,146620,1935,205,15.97
+"Gainesville, FL",Gainesville,FL,464038,96829,1834,303,20.87
+"Gary, IN",Gary,IN,392167,80990,1434,179,20.65
+"Grand Forks, ND",Grand Forks,ND,130084,25793,952,31,19.83
+"Grand Junction, CO",Grand Junction,CO,270519,57077,696,75,21.1
+"Grand Rapids, MI",Grand Rapids,MI,933913,171359,2440,236,18.35
+"Great Falls, MT",Great Falls,MT,114922,25583,937,50,22.26
+"Greeley, CO",Greeley,CO,294267,55594,792,79,18.89
+"Green Bay, WI",Green Bay,WI,402953,88095,990,112,21.86
+"Greensboro, NC",Greensboro,NC,505727,100544,1224,135,19.88
+"Greenville, NC",Greenville,NC,679309,136432,1977,339,20.08
+"Greenville, SC",Greenville,SC,743619,153533,2217,282,20.65
+"Gulfport, MS",Gulfport,MS,159671,28559,609,80,17.89
+"Hackensack, NJ",Hackensack,NJ,1048868,200075,3819,175,19.08
+"Harlingen, TX",Harlingen,TX,418633,76061,1145,120,18.17
+"Harrisburg, PA",Harrisburg,PA,825408,183199,2426,211,22.19
+"Hartford, CT",Hartford,CT,1196337,245503,2855,323,20.52
+"Hattiesburg, MS",Hattiesburg,MS,240419,46076,1546,85,19.16
+"Hickory, NC",Hickory,NC,229268,51364,603,64,22.4
+"Hinsdale, IL",Hinsdale,IL,385733,67856,1041,172,17.59
+"Honolulu, HI",Honolulu,HI,1114023,238126,2623,219,21.38
+"Houma, LA",Houma,LA,206176,37957,707,65,18.41
+"Houston, TX",Houston,TX,5278689,769270,14062,1790,14.57
+"Hudson, FL",Hudson,FL,351228,112737,1188,160,32.1
+"Huntington, WV",Huntington,WV,276340,63341,1561,162,22.92
+"Huntsville, AL",Huntsville,AL,506155,100153,1804,248,19.79
+"Idaho Falls, ID",Idaho Falls,ID,169856,28437,492,44,16.74
+"Indianapolis, IN",Indianapolis,IN,2249394,412838,7441,1081,18.35
+"Iowa City, IA",Iowa City,IA,279218,53012,1414,147,18.99
+"Jackson, MS",Jackson,MS,792834,152349,4425,406,19.22
+"Jackson, TN",Jackson,TN,256100,58414,1063,115,22.81
+"Jacksonville, FL",Jacksonville,FL,1340118,254567,4947,618,19.0
+"Johnson City, TN",Johnson City,TN,235522,51395,956,94,21.82
+"Johnstown, PA",Johnstown,PA,170816,45254,741,44,26.49
+"Joliet, IL",Joliet,IL,516812,90546,1376,149,17.52
+"Jonesboro, AR",Jonesboro,AR,185969,38518,975,76,20.71
+"Joplin, MO",Joplin,MO,282798,63826,1045,124,22.57
+"Kalamazoo, MI",Kalamazoo,MI,520196,104986,1462,139,20.18
+"Kansas City, MO",Kansas City,MO,1950902,362250,6736,795,18.57
+"Kettering, OH",Kettering,OH,334281,73199,923,138,21.9
+"Kingsport, TN",Kingsport,TN,375852,93948,1485,185,25.0
+"Knoxville, TN",Knoxville,TN,1108058,250729,3193,299,22.63
+"La Crosse, WI",La Crosse,WI,279590,60747,650,78,21.73
+"Lafayette, IN",Lafayette,IN,199535,31824,457,34,15.95
+"Lafayette, LA",Lafayette,LA,477559,85840,1716,188,17.97
+"Lake Charles, LA",Lake Charles,LA,210604,37934,830,81,18.01
+"Lakeland, FL",Lakeland,FL,317384,73118,1046,103,23.04
+"Lancaster, PA",Lancaster,PA,528715,112509,1081,98,21.28
+"Lansing, MI",Lansing,MI,561636,102892,1444,240,18.32
+"Las Vegas, NV",Las Vegas,NV,1704994,321669,4165,761,18.87
+"Lawton, OK",Lawton,OK,152745,28422,733,76,18.61
+"Lebanon, NH",Lebanon,NH,320499,77792,939,105,24.27
+"Lexington, KY",Lexington,KY,1192842,231348,5045,579,19.39
+"Lincoln, NE",Lincoln,NE,459005,93970,2047,116,20.47
+"Little Rock, AR",Little Rock,AR,1212482,258840,4854,520,21.35
+"Longview, TX",Longview,TX,161316,33367,224,45,20.68
+"Los Angeles, CA",Los Angeles,CA,7874162,1268093,19492,2415,16.1
+"Louisville, KY",Louisville,KY,1385741,271762,4162,506,19.61
+"Lubbock, TX",Lubbock,TX,546461,91980,1811,298,16.83
+"Lynchburg, VA",Lynchburg,VA,217344,49862,1174,55,22.94
+"Macon, GA",Macon,GA,568689,111226,2295,240,19.56
+"Madison, WI",Madison,WI,886932,165619,2443,267,18.67
+"Manchester, NH",Manchester,NH,714679,143594,1603,137,20.09
+"Manhattan, NY",Manhattan,NY,4173437,725342,14834,1427,17.38
+"Marquette, MI",Marquette,MI,159278,39415,601,47,24.75
+"Marshfield, WI",Marshfield,WI,295582,70770,706,68,23.94
+"Mason City, IA",Mason City,IA,100326,26837,470,18,26.75
+"McAllen, TX",McAllen,TX,486579,74033,1938,350,15.22
+"Medford, OR",Medford,OR,351154,95565,855,72,27.21
+"Melrose Park, IL",Melrose Park,IL,1031510,185204,2902,334,17.95
+"Memphis, TN",Memphis,TN,1366198,246308,5054,543,18.03
+"Meridian, MS",Meridian,MS,148060,32340,1117,57,21.84
+"Mesa, AZ",Mesa,AZ,1135619,212738,2091,291,18.73
+"Metairie, LA",Metairie,LA,366346,76217,857,111,20.8
+"Miami, FL",Miami,FL,2741481,526396,9139,981,19.2
+"Milwaukee, WI",Milwaukee,WI,2079205,380644,5263,818,18.31
+"Minneapolis, MN",Minneapolis,MN,2570355,478271,6954,612,18.61
+"Minot, ND",Minot,ND,112434,19303,916,19,17.17
+"Missoula, MT",Missoula,MT,315091,74302,1002,79,23.58
+"Mobile, AL",Mobile,AL,648957,135227,2066,282,20.84
+"Modesto, CA",Modesto,CA,680976,119559,1478,118,17.56
+"Monroe, LA",Monroe,LA,204787,41070,1064,102,20.05
+"Montgomery, AL",Montgomery,AL,360863,68023,1225,131,18.85
+"Morgantown, WV",Morgantown,WV,329288,68760,1555,155,20.88
+"Morristown, NJ",Morristown,NJ,795142,157620,1862,147,19.82
+"Muncie, IN",Muncie,IN,128803,27663,377,36,21.48
+"Munster, IN",Munster,IN,239843,45234,1500,105,18.86
+"Muskegon, MI",Muskegon,MI,209507,45654,501,57,21.79
+"Napa, CA",Napa,CA,218503,53625,456,70,24.54
+"Nashville, TN",Nashville,TN,2282662,410987,7810,1118,18.0
+"Neenah, WI",Neenah,WI,191863,39899,447,46,20.8
+"New Brunswick, NJ",New Brunswick,NJ,845392,153380,2177,213,18.14
+"New Haven, CT",New Haven,CT,1177072,244084,2825,286,20.74
+"New Orleans, LA",New Orleans,LA,554325,92037,2491,313,16.6
+"Newark, NJ",Newark,NJ,1233539,198090,3636,403,16.06
+"Newport News, VA",Newport News,VA,447424,89385,905,145,19.98
+"Norfolk, VA",Norfolk,VA,1023500,174191,2543,276,17.02
+"Ocala, FL",Ocala,FL,449792,185054,902,150,41.14
+"Odessa, TX",Odessa,TX,283753,43182,1014,101,15.22
+"Ogden, UT",Ogden,UT,356000,51907,750,110,14.58
+"Oklahoma City, OK",Oklahoma City,OK,1491485,279037,5541,582,18.71
+"Olympia, WA",Olympia,WA,320156,71021,558,84,22.18
+"Omaha, NE",Omaha,NE,1010995,195073,4017,449,19.3
+"Orange County, CA",Orange County,CA,2662559,456181,5813,690,17.13
+"Orlando, FL",Orlando,FL,3130935,714153,10004,1284,22.81
+"Ormond Beach, FL",Ormond Beach,FL,338880,108815,872,158,32.11
+"Owensboro, KY",Owensboro,KY,112038,24900,390,36,22.22
+"Oxford, MS",Oxford,MS,116854,21977,835,29,18.81
+"Paducah, KY",Paducah,KY,290227,70421,1490,117,24.26
+"Palm Springs/Rancho Mira, CA",Palm Springs/Rancho Mira,CA,305976,94312,974,69,30.82
+"Paterson, NJ",Paterson,NJ,310775,60087,1164,84,19.33
+"Pensacola, FL",Pensacola,FL,636854,130505,2001,230,20.49
+"Peoria, IL",Peoria,IL,469070,106095,1725,156,22.62
+"Petoskey, MI",Petoskey,MI,142627,37819,476,68,26.52
+"Philadelphia, PA",Philadelphia,PA,3331376,632032,10697,1257,18.97
+"Phoenix, AZ",Phoenix,AZ,2761090,532669,6977,957,19.29
+"Pittsburgh, PA",Pittsburgh,PA,2324172,541967,8133,1079,23.32
+"Pontiac, MI",Pontiac,MI,376936,70983,911,95,18.83
+"Portland, ME",Portland,ME,876231,194509,2524,209,22.2
+"Portland, OR",Portland,OR,2215589,412976,4684,661,18.64
+"Providence, RI",Providence,RI,986702,192737,2249,293,19.53
+"Provo, UT",Provo,UT,436975,52585,941,122,12.03
+"Pueblo, CO",Pueblo,CO,138550,32449,615,28,23.42
+"Raleigh, NC",Raleigh,NC,1670043,272076,3560,375,16.29
+"Rapid City, SD",Rapid City,SD,173590,37388,878,46,21.54
+"Reading, PA",Reading,PA,466917,99775,1329,99,21.37
+"Redding, CA",Redding,CA,276179,64591,786,109,23.39
+"Reno, NV",Reno,NV,605953,127753,1886,406,21.08
+"Richmond, VA",Richmond,VA,1409076,264187,4478,465,18.75
+"Ridgewood, NJ",Ridgewood,NJ,338732,65551,814,83,19.35
+"Roanoke, VA",Roanoke,VA,569741,127897,2189,272,22.45
+"Rochester, MN",Rochester,MN,320367,71522,1835,240,22.33
+"Rochester, NY",Rochester,NY,1036499,211611,3766,289,20.42
+"Rockford, IL",Rockford,IL,552131,118035,1320,199,21.38
+"Rome, GA",Rome,GA,221920,45706,733,74,20.6
+"Royal Oak, MI",Royal Oak,MI,556198,117512,2781,324,21.13
+"Sacramento, CA",Sacramento,CA,2076640,403030,4381,616,19.41
+"Saginaw, MI",Saginaw,MI,489824,124235,2396,208,25.36
+"Salem, OR",Salem,OR,255161,50897,487,64,19.95
+"Salinas, CA",Salinas,CA,303247,51843,740,70,17.1
+"Salisbury, MD",Salisbury,MD,371513,100254,598,59,26.99
+"Salt Lake City, UT",Salt Lake City,UT,1552687,249737,3999,526,16.08
+"San Angelo, TX",San Angelo,TX,126084,26085,584,35,20.69
+"San Antonio, TX",San Antonio,TX,2191766,376149,6234,747,17.16
+"San Bernardino, CA",San Bernardino,CA,2406889,366977,5691,690,15.25
+"San Diego, CA",San Diego,CA,3005567,497077,6178,802,16.54
+"San Francisco, CA",San Francisco,CA,1272753,236390,3776,439,18.57
+"San Jose, CA",San Jose,CA,1456607,234573,2547,341,16.1
+"San Luis Obispo, CA",San Luis Obispo,CA,213703,46965,390,54,21.98
+"San Mateo County, CA",San Mateo County,CA,666874,128195,1555,198,19.22
+"Santa Barbara, CA",Santa Barbara,CA,359828,67153,858,82,18.66
+"Santa Cruz, CA",Santa Cruz,CA,229413,39590,359,22,17.26
+"Santa Rosa, CA",Santa Rosa,CA,402885,88435,1272,93,21.95
+"Sarasota, FL",Sarasota,FL,374960,156791,1309,159,41.82
+"Savannah, GA",Savannah,GA,701923,139656,2050,163,19.9
+"Sayre, PA",Sayre,PA,153089,36987,591,62,24.16
+"Scranton, PA",Scranton,PA,253817,63450,782,65,25.0
+"Seattle, WA",Seattle,WA,2421217,421176,4700,651,17.4
+"Shreveport, LA",Shreveport,LA,531003,109269,2468,283,20.58
+"Sioux City, IA",Sioux City,IA,195685,41561,909,59,21.24
+"Sioux Falls, SD",Sioux Falls,SD,603563,129561,4065,103,21.47
+"Slidell, LA",Slidell,LA,149492,32656,536,137,21.84
+"South Bend, IN",South Bend,IN,539539,108077,1273,148,20.03
+"Spartanburg, SC",Spartanburg,SC,300991,64361,809,125,21.38
+"Spokane, WA",Spokane,WA,1210559,251604,3652,355,20.78
+"Springdale, AR",Springdale,AR,437572,77638,1144,135,17.74
+"Springfield, IL",Springfield,IL,637463,146057,2426,213,22.91
+"Springfield, MA",Springfield,MA,600306,123079,1588,195,20.5
+"Springfield, MO",Springfield,MO,688462,166812,2078,226,24.23
+"St. Cloud, MN",St. Cloud,MN,203089,38678,898,45,19.04
+"St. Joseph, MI",St. Joseph,MI,110235,26066,393,20,23.65
+"St. Louis, MO",St. Louis,MO,2666497,532142,10187,1180,19.96
+"St. Paul, MN",St. Paul,MN,856536,148362,1604,183,17.32
+"St. Petersburg, FL",St. Petersburg,FL,354891,90670,1424,139,25.55
+"Stockton, CA",Stockton,CA,464979,77159,918,121,16.59
+"Sun City, AZ",Sun City,AZ,237503,104547,845,119,44.02
+"Syracuse, NY",Syracuse,NY,832908,165881,3062,243,19.92
+"Tacoma, WA",Tacoma,WA,642251,109410,1388,197,17.04
+"Takoma Park, MD",Takoma Park,MD,789639,122832,1181,150,15.56
+"Tallahassee, FL",Tallahassee,FL,668985,118753,2242,193,17.75
+"Tampa, FL",Tampa,FL,1170264,218181,4005,515,18.64
+"Temple, TX",Temple,TX,409683,59971,985,162,14.64
+"Terre Haute, IN",Terre Haute,IN,140148,28559,468,64,20.38
+"Texarkana, AR",Texarkana,AR,198305,43677,656,90,22.03
+"Toledo, OH",Toledo,OH,767671,155817,2679,456,20.3
+"Topeka, KS",Topeka,KS,352693,68579,1304,112,19.44
+"Traverse City, MI",Traverse City,MI,189619,52436,756,26,27.65
+"Tucson, AZ",Tucson,AZ,971119,232066,2677,335,23.9
+"Tulsa, OK",Tulsa,OK,1070712,213442,4185,486,19.93
+"Tupelo, MS",Tupelo,MS,308796,61185,1634,104,19.81
+"Tuscaloosa, AL",Tuscaloosa,AL,215194,37920,1066,143,17.62
+"Tyler, TX",Tyler,TX,437181,98736,1338,224,22.58
+"Urbana, IL",Urbana,IL,361763,69031,1047,99,19.08
+"Ventura, CA",Ventura,CA,669683,124579,1087,163,18.6
+"Victoria, TX",Victoria,TX,115052,25536,574,46,22.2
+"Waco, TX",Waco,TX,264389,54218,720,60,20.51
+"Washington, DC",Washington,DC,2179021,378878,5055,601,17.39
+"Waterloo, IA",Waterloo,IA,167837,36303,668,36,21.63
+"Wausau, WI",Wausau,WI,150679,36287,403,72,24.08
+"White Plains, NY",White Plains,NY,896882,178478,2973,243,19.9
+"Wichita Falls, TX",Wichita Falls,TX,154615,31786,516,24,20.56
+"Wichita, KS",Wichita,KS,951715,198669,4590,442,20.87
+"Wilkes-Barre, PA",Wilkes-Barre,PA,198135,47118,651,102,23.78
+"Wilmington, DE",Wilmington,DE,637120,120121,1845,237,18.85
+"Wilmington, NC",Wilmington,NC,385088,91585,1005,90,23.78
+"Winchester, VA",Winchester,VA,350240,74330,1051,84,21.22
+"Winston-Salem, NC",Winston-Salem,NC,899862,197294,2870,499,21.92
+"Worcester, MA",Worcester,MA,652386,122123,1525,169,18.72
+"Yakima, WA",Yakima,WA,220972,40707,369,58,18.42
+"York, PA",York,PA,343334,73773,868,79,21.49
+"Youngstown, OH",Youngstown,OH,493628,124167,1555,158,25.15

@@ -1,0 +1,1831 @@
+hrr_name,city,state_code,horizon_months,bed_type,total_beds,available_beds,beds_needed,pct_available_needed,pct_total_needed,bed_surplus_or_deficit,capacity_risk_level
+"Abilene, TX",Abilene,TX,6,General,980,565.0,638,113,65,-73.0,Critical
+"Akron, OH",Akron,OH,6,General,1358,518.0,1529,295,113,-1011.0,Severe Deficit
+"Alameda County, CA",Alameda County,CA,6,General,2695,665.0,3591,540,133,-2926.0,Severe Deficit
+"Albany, GA",Albany,GA,6,General,704,221.0,437,198,62,-216.0,Critical
+"Albany, NY",Albany,NY,6,General,4804,1579.0,4147,263,86,-2568.0,Severe Deficit
+"Albuquerque, NM",Albuquerque,NM,6,General,2908,1102.0,3741,339,129,-2639.0,Severe Deficit
+"Alexandria, LA",Alexandria,LA,6,General,917,402.0,618,154,67,-216.0,Critical
+"Allentown, PA",Allentown,PA,6,General,3267,1267.0,2696,213,83,-1429.0,Severe Deficit
+"Altoona, PA",Altoona,PA,6,General,555,234.0,666,285,120,-432.0,Severe Deficit
+"Amarillo, TX",Amarillo,TX,6,General,1236,678.0,920,136,74,-242.0,Critical
+"Anchorage, AK",Anchorage,AK,6,General,1583,533.0,1492,280,94,-959.0,Severe Deficit
+"Ann Arbor, MI",Ann Arbor,MI,6,General,3014,876.0,3091,353,103,-2215.0,Severe Deficit
+"Appleton, WI",Appleton,WI,6,General,448,222.0,711,320,159,-489.0,Severe Deficit
+"Arlington, VA",Arlington,VA,6,General,3116,995.0,5180,521,166,-4185.0,Severe Deficit
+"Asheville, NC",Asheville,NC,6,General,1541,556.0,1587,285,103,-1031.0,Severe Deficit
+"Atlanta, GA",Atlanta,GA,6,General,12780,3338.0,13748,412,108,-10410.0,Severe Deficit
+"Augusta, GA",Augusta,GA,6,General,2194,831.0,1502,181,68,-671.0,Critical
+"Aurora, IL",Aurora,IL,6,General,527,286.0,665,233,126,-379.0,Severe Deficit
+"Austin, TX",Austin,TX,6,General,2775,1003.0,4123,411,149,-3120.0,Severe Deficit
+"Bakersfield, CA",Bakersfield,CA,6,General,2429,692.0,2302,333,95,-1610.0,Severe Deficit
+"Baltimore, MD",Baltimore,MD,6,General,6931,1887.0,5586,296,81,-3699.0,Severe Deficit
+"Bangor, ME",Bangor,ME,6,General,1094,400.0,906,227,83,-506.0,Severe Deficit
+"Baton Rouge, LA",Baton Rouge,LA,6,General,2898,1159.0,2053,177,71,-894.0,Critical
+"Beaumont, TX",Beaumont,TX,6,General,908,421.0,992,236,109,-571.0,Severe Deficit
+"Bend, OR",Bend,OR,6,General,415,182.0,541,297,130,-359.0,Severe Deficit
+"Billings, MT",Billings,MT,6,General,2432,931.0,1331,143,55,-400.0,Critical
+"Binghamton, NY",Binghamton,NY,6,General,1005,365.0,810,222,81,-445.0,Severe Deficit
+"Birmingham, AL",Birmingham,AL,6,General,7297,2756.0,4958,180,68,-2202.0,Critical
+"Bismarck, ND",Bismarck,ND,6,General,970,422.0,512,121,53,-90.0,Critical
+"Bloomington, IL",Bloomington,IL,6,General,394,201.0,440,219,112,-239.0,Severe Deficit
+"Blue Island, IL",Blue Island,IL,6,General,2053,583.0,1870,321,91,-1287.0,Severe Deficit
+"Boise, ID",Boise,ID,6,General,1773,848.0,1947,230,110,-1099.0,Severe Deficit
+"Boston, MA",Boston,MA,6,General,10239,2548.0,11180,439,109,-8632.0,Severe Deficit
+"Boulder, CO",Boulder,CO,6,General,640,297.0,731,246,114,-434.0,Severe Deficit
+"Bradenton, FL",Bradenton,FL,6,General,822,342.0,780,228,95,-438.0,Severe Deficit
+"Bridgeport, CT",Bridgeport,CT,6,General,1354,370.0,1495,404,110,-1125.0,Severe Deficit
+"Bronx, NY",Bronx,NY,6,General,4012,807.0,2989,370,75,-2182.0,Severe Deficit
+"Bryan, TX",Bryan,TX,6,General,579,317.0,625,197,108,-308.0,Critical
+"Buffalo, NY",Buffalo,NY,6,General,4713,1228.0,3059,249,65,-1831.0,Severe Deficit
+"Burlington, VT",Burlington,VT,6,General,1743,587.0,1456,248,84,-869.0,Severe Deficit
+"Camden, NJ",Camden,NJ,6,General,6527,2294.0,6215,271,95,-3921.0,Severe Deficit
+"Canton, OH",Canton,OH,6,General,1441,706.0,1399,198,97,-693.0,Critical
+"Cape Girardeau, MO",Cape Girardeau,MO,6,General,859,398.0,571,143,66,-173.0,Critical
+"Casper, WY",Casper,WY,6,General,633,378.0,428,113,68,-50.0,Critical
+"Cedar Rapids, IA",Cedar Rapids,IA,6,General,799,364.0,656,180,82,-292.0,Critical
+"Charleston, SC",Charleston,SC,6,General,3013,975.0,2565,263,85,-1590.0,Severe Deficit
+"Charleston, WV",Charleston,WV,6,General,2620,1167.0,1844,158,70,-677.0,Critical
+"Charlotte, NC",Charlotte,NC,6,General,4873,1465.0,5576,381,114,-4111.0,Severe Deficit
+"Charlottesville, VA",Charlottesville,VA,6,General,1326,433.0,1338,309,101,-905.0,Severe Deficit
+"Chattanooga, TN",Chattanooga,TN,6,General,1928,651.0,1591,244,83,-940.0,Severe Deficit
+"Chicago, IL",Chicago,IL,6,General,7764,3161.0,5569,176,72,-2408.0,Critical
+"Chico, CA",Chico,CA,6,General,537,153.0,676,442,126,-523.0,Severe Deficit
+"Cincinnati, OH",Cincinnati,OH,6,General,3808,1537.0,3588,233,94,-2051.0,Severe Deficit
+"Clearwater, FL",Clearwater,FL,6,General,1571,719.0,1268,176,81,-549.0,Critical
+"Cleveland, OH",Cleveland,OH,6,General,7233,2631.0,4509,171,62,-1878.0,Critical
+"Colorado Springs, CO",Colorado Springs,CO,6,General,1295,555.0,1858,335,143,-1303.0,Severe Deficit
+"Columbia, MO",Columbia,MO,6,General,1883,901.0,1560,173,83,-659.0,Critical
+"Columbia, SC",Columbia,SC,6,General,3026,1053.0,2712,258,90,-1659.0,Severe Deficit
+"Columbus, GA",Columbus,GA,6,General,1105,547.0,772,141,70,-225.0,Critical
+"Columbus, OH",Columbus,OH,6,General,6449,2792.0,6653,238,103,-3861.0,Severe Deficit
+"Contra Costa County, CA",Contra Costa County,CA,6,General,1727,675.0,2341,347,136,-1666.0,Severe Deficit
+"Corpus Christi, TX",Corpus Christi,TX,6,General,1135,357.0,1220,342,107,-863.0,Severe Deficit
+"Covington, KY",Covington,KY,6,General,828,280.0,901,322,109,-621.0,Severe Deficit
+"Dallas, TX",Dallas,TX,6,General,10585,3679.0,10666,290,101,-6987.0,Severe Deficit
+"Danville, PA",Danville,PA,6,General,1664,510.0,1346,264,81,-836.0,Severe Deficit
+"Davenport, IA",Davenport,IA,6,General,1614,699.0,1071,153,66,-372.0,Critical
+"Dayton, OH",Dayton,OH,6,General,2070,749.0,2316,309,112,-1567.0,Severe Deficit
+"Dearborn, MI",Dearborn,MI,6,General,1439,462.0,1065,231,74,-603.0,Severe Deficit
+"Denver, CO",Denver,CO,6,General,5593,2269.0,6511,287,116,-4242.0,Severe Deficit
+"Des Moines, IA",Des Moines,IA,6,General,2760,1193.0,2417,203,88,-1224.0,Severe Deficit
+"Detroit, MI",Detroit,MI,6,General,4123,1333.0,3655,274,89,-2322.0,Severe Deficit
+"Dothan, AL",Dothan,AL,6,General,1335,504.0,818,162,61,-314.0,Critical
+"Dubuque, IA",Dubuque,IA,6,General,518,228.0,355,156,69,-127.0,Critical
+"Duluth, MN",Duluth,MN,6,General,1319,508.0,776,153,59,-268.0,Critical
+"Durham, NC",Durham,NC,6,General,4505,1125.0,3064,272,68,-1939.0,Severe Deficit
+"East Long Island, NY",East Long Island,NY,6,General,9897,1230.0,10607,862,107,-9377.0,Severe Deficit
+"El Paso, TX",El Paso,TX,6,General,2086,753.0,2311,307,111,-1558.0,Severe Deficit
+"Elgin, IL",Elgin,IL,6,General,1239,475.0,1675,353,135,-1200.0,Severe Deficit
+"Elmira, NY",Elmira,NY,6,General,1036,361.0,720,199,69,-359.0,Critical
+"Elyria, OH",Elyria,OH,6,General,453,214.0,563,263,124,-349.0,Severe Deficit
+"Erie, PA",Erie,PA,6,General,1904,706.0,1586,225,83,-880.0,Severe Deficit
+"Eugene, OR",Eugene,OR,6,General,1208,416.0,1708,411,141,-1292.0,Severe Deficit
+"Evanston, IL",Evanston,IL,6,General,2032,666.0,2010,302,99,-1344.0,Severe Deficit
+"Evansville, IN",Evansville,IN,6,General,2154,1050.0,1486,142,69,-436.0,Critical
+"Everett, WA",Everett,WA,6,General,951,319.0,1507,472,158,-1188.0,Severe Deficit
+"Fargo/Moorhead MN, ND",Fargo/Moorhead MN,ND,6,General,1872,734.0,1209,165,65,-475.0,Critical
+"Flint, MI",Flint,MI,6,General,1375,458.0,1194,261,87,-736.0,Severe Deficit
+"Florence, SC",Florence,SC,6,General,1248,481.0,809,168,65,-328.0,Critical
+"Fort Collins, CO",Fort Collins,CO,6,General,704,341.0,789,231,112,-448.0,Severe Deficit
+"Fort Lauderdale, FL",Fort Lauderdale,FL,6,General,7323,2753.0,6856,249,94,-4103.0,Severe Deficit
+"Fort Myers, FL",Fort Myers,FL,6,General,3115,1089.0,3207,294,103,-2118.0,Severe Deficit
+"Fort Smith, AR",Fort Smith,AR,6,General,931,487.0,793,163,85,-306.0,Critical
+"Fort Wayne, IN",Fort Wayne,IN,6,General,2442,1038.0,1818,175,74,-780.0,Critical
+"Fort Worth, TX",Fort Worth,TX,6,General,4200,1400.0,4822,344,115,-3422.0,Severe Deficit
+"Fresno, CA",Fresno,CA,6,General,1935,547.0,2512,459,130,-1965.0,Severe Deficit
+"Gainesville, FL",Gainesville,FL,6,General,1834,469.0,1298,277,71,-829.0,Severe Deficit
+"Gary, IN",Gary,IN,6,General,1434,638.0,1096,172,76,-458.0,Critical
+"Grand Forks, ND",Grand Forks,ND,6,General,952,374.0,362,97,38,12.0,High Risk
+"Grand Junction, CO",Grand Junction,CO,6,General,696,321.0,758,236,109,-437.0,Severe Deficit
+"Grand Rapids, MI",Grand Rapids,MI,6,General,2440,957.0,2583,270,106,-1626.0,Severe Deficit
+"Great Falls, MT",Great Falls,MT,6,General,937,367.0,324,88,35,43.0,High Risk
+"Greeley, CO",Greeley,CO,6,General,792,396.0,816,206,103,-420.0,Severe Deficit
+"Green Bay, WI",Green Bay,WI,6,General,990,498.0,1132,227,114,-634.0,Severe Deficit
+"Greensboro, NC",Greensboro,NC,6,General,1224,362.0,1409,389,115,-1047.0,Severe Deficit
+"Greenville, NC",Greenville,NC,6,General,1977,631.0,1894,300,96,-1263.0,Severe Deficit
+"Greenville, SC",Greenville,SC,6,General,2217,798.0,2078,260,94,-1280.0,Severe Deficit
+"Gulfport, MS",Gulfport,MS,6,General,609,287.0,441,154,72,-154.0,Critical
+"Hackensack, NJ",Hackensack,NJ,6,General,3819,1057.0,2911,275,76,-1854.0,Severe Deficit
+"Harlingen, TX",Harlingen,TX,6,General,1145,536.0,1157,216,101,-621.0,Severe Deficit
+"Harrisburg, PA",Harrisburg,PA,6,General,2426,929.0,2323,250,96,-1394.0,Severe Deficit
+"Hartford, CT",Hartford,CT,6,General,2855,751.0,3342,445,117,-2591.0,Severe Deficit
+"Hattiesburg, MS",Hattiesburg,MS,6,General,1546,504.0,667,132,43,-163.0,Critical
+"Hickory, NC",Hickory,NC,6,General,603,253.0,646,255,107,-393.0,Severe Deficit
+"Hinsdale, IL",Hinsdale,IL,6,General,1041,402.0,1063,264,102,-661.0,Severe Deficit
+"Honolulu, HI",Honolulu,HI,6,General,2623,795.0,3124,393,119,-2329.0,Severe Deficit
+"Houma, LA",Houma,LA,6,General,707,399.0,570,143,81,-171.0,Critical
+"Houston, TX",Houston,TX,6,General,14062,5130.0,14347,280,102,-9217.0,Severe Deficit
+"Hudson, FL",Hudson,FL,6,General,1188,329.0,1033,314,87,-704.0,Severe Deficit
+"Huntington, WV",Huntington,WV,6,General,1561,382.0,780,204,50,-398.0,Severe Deficit
+"Huntsville, AL",Huntsville,AL,6,General,1804,569.0,1409,248,78,-840.0,Severe Deficit
+"Idaho Falls, ID",Idaho Falls,ID,6,General,492,269.0,466,173,95,-197.0,Critical
+"Indianapolis, IN",Indianapolis,IN,6,General,7441,3350.0,6221,186,84,-2871.0,Critical
+"Iowa City, IA",Iowa City,IA,6,General,1414,538.0,775,144,55,-237.0,Critical
+"Jackson, MS",Jackson,MS,6,General,4425,1964.0,2201,112,50,-237.0,Critical
+"Jackson, TN",Jackson,TN,6,General,1063,423.0,723,171,68,-300.0,Critical
+"Jacksonville, FL",Jacksonville,FL,6,General,4947,1625.0,3717,229,75,-2092.0,Severe Deficit
+"Johnson City, TN",Johnson City,TN,6,General,956,342.0,662,194,69,-320.0,Critical
+"Johnstown, PA",Johnstown,PA,6,General,741,426.0,490,115,66,-64.0,Critical
+"Joliet, IL",Joliet,IL,6,General,1376,662.0,1424,215,103,-762.0,Severe Deficit
+"Jonesboro, AR",Jonesboro,AR,6,General,975,403.0,520,129,53,-117.0,Critical
+"Joplin, MO",Joplin,MO,6,General,1045,507.0,797,157,76,-290.0,Critical
+"Kalamazoo, MI",Kalamazoo,MI,6,General,1462,681.0,1451,213,99,-770.0,Severe Deficit
+"Kansas City, MO",Kansas City,MO,6,General,6736,2646.0,5401,204,80,-2755.0,Severe Deficit
+"Kettering, OH",Kettering,OH,6,General,923,412.0,940,228,102,-528.0,Severe Deficit
+"Kingsport, TN",Kingsport,TN,6,General,1485,668.0,1071,160,72,-403.0,Critical
+"Knoxville, TN",Knoxville,TN,6,General,3193,1198.0,3125,261,98,-1927.0,Severe Deficit
+"La Crosse, WI",La Crosse,WI,6,General,650,286.0,785,274,121,-499.0,Severe Deficit
+"Lafayette, IN",Lafayette,IN,6,General,457,193.0,546,283,119,-353.0,Severe Deficit
+"Lafayette, LA",Lafayette,LA,6,General,1716,700.0,1319,188,77,-619.0,Critical
+"Lake Charles, LA",Lake Charles,LA,6,General,830,424.0,582,137,70,-158.0,Critical
+"Lakeland, FL",Lakeland,FL,6,General,1046,382.0,897,235,86,-515.0,Severe Deficit
+"Lancaster, PA",Lancaster,PA,6,General,1081,468.0,1482,317,137,-1014.0,Severe Deficit
+"Lansing, MI",Lansing,MI,6,General,1444,632.0,1553,246,108,-921.0,Severe Deficit
+"Las Vegas, NV",Las Vegas,NV,6,General,4165,1088.0,4727,434,113,-3639.0,Severe Deficit
+"Lawton, OK",Lawton,OK,6,General,733,346.0,423,122,58,-77.0,Critical
+"Lebanon, NH",Lebanon,NH,6,General,939,333.0,910,273,97,-577.0,Severe Deficit
+"Lexington, KY",Lexington,KY,6,General,5045,2073.0,3315,160,66,-1242.0,Critical
+"Lincoln, NE",Lincoln,NE,6,General,2047,1016.0,1282,126,63,-266.0,Critical
+"Little Rock, AR",Little Rock,AR,6,General,4854,2174.0,3399,156,70,-1225.0,Critical
+"Longview, TX",Longview,TX,6,General,224,98.0,451,460,201,-353.0,Severe Deficit
+"Los Angeles, CA",Los Angeles,CA,6,General,19492,6594.0,21554,327,111,-14960.0,Severe Deficit
+"Louisville, KY",Louisville,KY,6,General,4162,1700.0,3855,227,93,-2155.0,Severe Deficit
+"Lubbock, TX",Lubbock,TX,6,General,1811,922.0,1501,163,83,-579.0,Critical
+"Lynchburg, VA",Lynchburg,VA,6,General,1174,309.0,614,199,52,-305.0,Critical
+"Macon, GA",Macon,GA,6,General,2295,865.0,1582,183,69,-717.0,Critical
+"Madison, WI",Madison,WI,6,General,2443,838.0,2457,293,101,-1619.0,Severe Deficit
+"Manchester, NH",Manchester,NH,6,General,1603,582.0,1992,342,124,-1410.0,Severe Deficit
+"Manhattan, NY",Manhattan,NY,6,General,14834,3059.0,11491,376,77,-8432.0,Severe Deficit
+"Marquette, MI",Marquette,MI,6,General,601,276.0,453,164,75,-177.0,Critical
+"Marshfield, WI",Marshfield,WI,6,General,706,281.0,838,298,119,-557.0,Severe Deficit
+"Mason City, IA",Mason City,IA,6,General,470,239.0,288,121,61,-49.0,Critical
+"McAllen, TX",McAllen,TX,6,General,1938,849.0,1326,156,68,-477.0,Critical
+"Medford, OR",Medford,OR,6,General,855,369.0,1011,274,118,-642.0,Severe Deficit
+"Melrose Park, IL",Melrose Park,IL,6,General,2902,1122.0,2848,254,98,-1726.0,Severe Deficit
+"Memphis, TN",Memphis,TN,6,General,5054,2045.0,3773,184,75,-1728.0,Critical
+"Meridian, MS",Meridian,MS,6,General,1117,445.0,416,93,37,29.0,High Risk
+"Mesa, AZ",Mesa,AZ,6,General,2091,648.0,3146,485,150,-2498.0,Severe Deficit
+"Metairie, LA",Metairie,LA,6,General,857,406.0,1025,252,120,-619.0,Severe Deficit
+"Miami, FL",Miami,FL,6,General,9139,2952.0,7612,258,83,-4660.0,Severe Deficit
+"Milwaukee, WI",Milwaukee,WI,6,General,5263,2207.0,5749,260,109,-3542.0,Severe Deficit
+"Minneapolis, MN",Minneapolis,MN,6,General,6954,2458.0,7117,290,102,-4659.0,Severe Deficit
+"Minot, ND",Minot,ND,6,General,916,384.0,309,80,34,75.0,High Risk
+"Missoula, MT",Missoula,MT,6,General,1002,455.0,892,196,89,-437.0,Critical
+"Mobile, AL",Mobile,AL,6,General,2066,695.0,1815,261,88,-1120.0,Severe Deficit
+"Modesto, CA",Modesto,CA,6,General,1478,467.0,1877,402,127,-1410.0,Severe Deficit
+"Monroe, LA",Monroe,LA,6,General,1064,561.0,571,102,54,-10.0,Critical
+"Montgomery, AL",Montgomery,AL,6,General,1225,461.0,1000,217,82,-539.0,Severe Deficit
+"Morgantown, WV",Morgantown,WV,6,General,1555,499.0,921,185,59,-422.0,Critical
+"Morristown, NJ",Morristown,NJ,6,General,1862,589.0,2214,376,119,-1625.0,Severe Deficit
+"Muncie, IN",Muncie,IN,6,General,377,129.0,361,280,96,-232.0,Severe Deficit
+"Munster, IN",Munster,IN,6,General,1500,642.0,665,104,44,-23.0,Critical
+"Muskegon, MI",Muskegon,MI,6,General,501,253.0,589,233,118,-336.0,Severe Deficit
+"Napa, CA",Napa,CA,6,General,456,152.0,621,409,136,-469.0,Severe Deficit
+"Nashville, TN",Nashville,TN,6,General,7810,2987.0,6303,211,81,-3316.0,Severe Deficit
+"Neenah, WI",Neenah,WI,6,General,447,262.0,537,205,120,-275.0,Severe Deficit
+"New Brunswick, NJ",New Brunswick,NJ,6,General,2177,616.0,2336,379,107,-1720.0,Severe Deficit
+"New Haven, CT",New Haven,CT,6,General,2825,610.0,3291,540,116,-2681.0,Severe Deficit
+"New Orleans, LA",New Orleans,LA,6,General,2491,869.0,1521,175,61,-652.0,Critical
+"Newark, NJ",Newark,NJ,6,General,3636,1033.0,3376,327,93,-2343.0,Severe Deficit
+"Newport News, VA",Newport News,VA,6,General,905,251.0,1247,497,138,-996.0,Severe Deficit
+"Norfolk, VA",Norfolk,VA,6,General,2543,782.0,2814,360,111,-2032.0,Severe Deficit
+"Ocala, FL",Ocala,FL,6,General,902,289.0,1374,475,152,-1085.0,Severe Deficit
+"Odessa, TX",Odessa,TX,6,General,1014,543.0,774,143,76,-231.0,Critical
+"Ogden, UT",Ogden,UT,6,General,750,371.0,968,261,129,-597.0,Severe Deficit
+"Oklahoma City, OK",Oklahoma City,OK,6,General,5541,2447.0,4132,169,75,-1685.0,Critical
+"Olympia, WA",Olympia,WA,6,General,558,173.0,901,521,161,-728.0,Severe Deficit
+"Omaha, NE",Omaha,NE,6,General,4017,1742.0,2808,161,70,-1066.0,Critical
+"Orange County, CA",Orange County,CA,6,General,5813,2236.0,7323,328,126,-5087.0,Severe Deficit
+"Orlando, FL",Orlando,FL,6,General,10004,3292.0,8836,268,88,-5544.0,Severe Deficit
+"Ormond Beach, FL",Ormond Beach,FL,6,General,872,359.0,996,277,114,-637.0,Severe Deficit
+"Owensboro, KY",Owensboro,KY,6,General,390,175.0,315,180,81,-140.0,Critical
+"Oxford, MS",Oxford,MS,6,General,835,344.0,324,94,39,20.0,High Risk
+"Paducah, KY",Paducah,KY,6,General,1490,779.0,824,106,55,-45.0,Critical
+"Palm Springs/Rancho Mira, CA",Palm Springs/Rancho Mira,CA,6,General,974,404.0,895,222,92,-491.0,Severe Deficit
+"Paterson, NJ",Paterson,NJ,6,General,1164,527.0,863,164,74,-336.0,Critical
+"Pensacola, FL",Pensacola,FL,6,General,2001,755.0,1779,236,89,-1024.0,Severe Deficit
+"Peoria, IL",Peoria,IL,6,General,1725,643.0,1323,206,77,-680.0,Severe Deficit
+"Petoskey, MI",Petoskey,MI,6,General,476,178.0,409,230,86,-231.0,Severe Deficit
+"Philadelphia, PA",Philadelphia,PA,6,General,10697,3634.0,9240,254,86,-5606.0,Severe Deficit
+"Phoenix, AZ",Phoenix,AZ,6,General,6977,2567.0,7669,299,110,-5102.0,Severe Deficit
+"Pittsburgh, PA",Pittsburgh,PA,6,General,8133,2738.0,6574,240,81,-3836.0,Severe Deficit
+"Pontiac, MI",Pontiac,MI,6,General,911,321.0,1045,326,115,-724.0,Severe Deficit
+"Portland, ME",Portland,ME,6,General,2524,710.0,2466,347,98,-1756.0,Severe Deficit
+"Portland, OR",Portland,OR,6,General,4684,1737.0,6136,353,131,-4399.0,Severe Deficit
+"Providence, RI",Providence,RI,6,General,2249,690.0,2744,398,122,-2054.0,Severe Deficit
+"Provo, UT",Provo,UT,6,General,941,387.0,1174,303,125,-787.0,Severe Deficit
+"Pueblo, CO",Pueblo,CO,6,General,615,238.0,392,165,64,-154.0,Critical
+"Raleigh, NC",Raleigh,NC,6,General,3560,1124.0,4575,407,129,-3451.0,Severe Deficit
+"Rapid City, SD",Rapid City,SD,6,General,878,343.0,487,142,55,-144.0,Critical
+"Reading, PA",Reading,PA,6,General,1329,559.0,1309,234,98,-750.0,Severe Deficit
+"Redding, CA",Redding,CA,6,General,786,284.0,781,275,99,-497.0,Severe Deficit
+"Reno, NV",Reno,NV,6,General,1886,660.0,1697,257,90,-1037.0,Severe Deficit
+"Richmond, VA",Richmond,VA,6,General,4478,1488.0,3904,262,87,-2416.0,Severe Deficit
+"Ridgewood, NJ",Ridgewood,NJ,6,General,814,275.0,941,342,116,-666.0,Severe Deficit
+"Roanoke, VA",Roanoke,VA,6,General,2189,593.0,1605,271,73,-1012.0,Severe Deficit
+"Rochester, MN",Rochester,MN,6,General,1835,594.0,902,152,49,-308.0,Critical
+"Rochester, NY",Rochester,NY,6,General,3766,827.0,2894,350,77,-2067.0,Severe Deficit
+"Rockford, IL",Rockford,IL,6,General,1320,613.0,1548,253,117,-935.0,Severe Deficit
+"Rome, GA",Rome,GA,6,General,733,229.0,620,271,85,-391.0,Severe Deficit
+"Royal Oak, MI",Royal Oak,MI,6,General,2781,858.0,1558,182,56,-700.0,Critical
+"Sacramento, CA",Sacramento,CA,6,General,4381,1315.0,5771,439,132,-4456.0,Severe Deficit
+"Saginaw, MI",Saginaw,MI,6,General,2396,962.0,1398,145,58,-436.0,Critical
+"Salem, OR",Salem,OR,6,General,487,154.0,711,462,146,-557.0,Severe Deficit
+"Salinas, CA",Salinas,CA,6,General,740,290.0,834,288,113,-544.0,Severe Deficit
+"Salisbury, MD",Salisbury,MD,6,General,598,187.0,1068,571,179,-881.0,Severe Deficit
+"Salt Lake City, UT",Salt Lake City,UT,6,General,3999,1804.0,4250,236,106,-2446.0,Severe Deficit
+"San Angelo, TX",San Angelo,TX,6,General,584,323.0,352,109,60,-29.0,Critical
+"San Antonio, TX",San Antonio,TX,6,General,6234,2477.0,6029,243,97,-3552.0,Severe Deficit
+"San Bernardino, CA",San Bernardino,CA,6,General,5691,2125.0,6562,309,115,-4437.0,Severe Deficit
+"San Diego, CA",San Diego,CA,6,General,6178,1949.0,8244,423,133,-6295.0,Severe Deficit
+"San Francisco, CA",San Francisco,CA,6,General,3776,1139.0,3524,309,93,-2385.0,Severe Deficit
+"San Jose, CA",San Jose,CA,6,General,2547,916.0,3987,435,157,-3071.0,Severe Deficit
+"San Luis Obispo, CA",San Luis Obispo,CA,6,General,390,202.0,601,298,154,-399.0,Severe Deficit
+"San Mateo County, CA",San Mateo County,CA,6,General,1555,452.0,1852,410,119,-1400.0,Severe Deficit
+"Santa Barbara, CA",Santa Barbara,CA,6,General,858,246.0,997,405,116,-751.0,Severe Deficit
+"Santa Cruz, CA",Santa Cruz,CA,6,General,359,169.0,631,373,176,-462.0,Severe Deficit
+"Santa Rosa, CA",Santa Rosa,CA,6,General,1272,306.0,1133,370,89,-827.0,Severe Deficit
+"Sarasota, FL",Sarasota,FL,6,General,1309,604.0,1149,190,88,-545.0,Critical
+"Savannah, GA",Savannah,GA,6,General,2050,650.0,1955,301,95,-1305.0,Severe Deficit
+"Sayre, PA",Sayre,PA,6,General,591,215.0,435,202,74,-220.0,Severe Deficit
+"Scranton, PA",Scranton,PA,6,General,782,324.0,723,223,92,-399.0,Severe Deficit
+"Seattle, WA",Seattle,WA,6,General,4700,1366.0,6667,488,142,-5301.0,Severe Deficit
+"Shreveport, LA",Shreveport,LA,6,General,2468,1080.0,1484,137,60,-404.0,Critical
+"Sioux City, IA",Sioux City,IA,6,General,909,362.0,548,151,60,-186.0,Critical
+"Sioux Falls, SD",Sioux Falls,SD,6,General,4065,1653.0,1693,102,42,-40.0,Critical
+"Slidell, LA",Slidell,LA,6,General,536,338.0,420,124,78,-82.0,Critical
+"South Bend, IN",South Bend,IN,6,General,1273,551.0,1504,273,118,-953.0,Severe Deficit
+"Spartanburg, SC",Spartanburg,SC,6,General,809,280.0,844,301,104,-564.0,Severe Deficit
+"Spokane, WA",Spokane,WA,6,General,3652,1657.0,3385,204,93,-1728.0,Severe Deficit
+"Springdale, AR",Springdale,AR,6,General,1144,616.0,1207,196,106,-591.0,Critical
+"Springfield, IL",Springfield,IL,6,General,2426,1172.0,1800,154,74,-628.0,Critical
+"Springfield, MA",Springfield,MA,6,General,1588,500.0,1677,335,106,-1177.0,Severe Deficit
+"Springfield, MO",Springfield,MO,6,General,2078,819.0,1955,239,94,-1136.0,Severe Deficit
+"St. Cloud, MN",St. Cloud,MN,6,General,898,227.0,563,248,63,-336.0,Severe Deficit
+"St. Joseph, MI",St. Joseph,MI,6,General,393,238.0,312,131,79,-74.0,Critical
+"St. Louis, MO",St. Louis,MO,6,General,10187,4326.0,7429,172,73,-3103.0,Critical
+"St. Paul, MN",St. Paul,MN,6,General,1604,582.0,2358,405,147,-1776.0,Severe Deficit
+"St. Petersburg, FL",St. Petersburg,FL,6,General,1424,613.0,1014,165,71,-401.0,Critical
+"Stockton, CA",Stockton,CA,6,General,918,329.0,1276,388,139,-947.0,Severe Deficit
+"Sun City, AZ",Sun City,AZ,6,General,845,364.0,734,202,87,-370.0,Severe Deficit
+"Syracuse, NY",Syracuse,NY,6,General,3062,950.0,2320,244,76,-1370.0,Severe Deficit
+"Tacoma, WA",Tacoma,WA,6,General,1388,366.0,1766,483,127,-1400.0,Severe Deficit
+"Takoma Park, MD",Takoma Park,MD,6,General,1181,294.0,2156,733,183,-1862.0,Severe Deficit
+"Tallahassee, FL",Tallahassee,FL,6,General,2242,603.0,1845,306,82,-1242.0,Severe Deficit
+"Tampa, FL",Tampa,FL,6,General,4005,1289.0,3241,251,81,-1952.0,Severe Deficit
+"Temple, TX",Temple,TX,6,General,985,390.0,1114,286,113,-724.0,Severe Deficit
+"Terre Haute, IN",Terre Haute,IN,6,General,468,207.0,391,189,84,-184.0,Critical
+"Texarkana, AR",Texarkana,AR,6,General,656,383.0,558,146,85,-175.0,Critical
+"Toledo, OH",Toledo,OH,6,General,2679,1122.0,2142,191,80,-1020.0,Critical
+"Topeka, KS",Topeka,KS,6,General,1304,594.0,980,165,75,-386.0,Critical
+"Traverse City, MI",Traverse City,MI,6,General,756,293.0,547,187,72,-254.0,Critical
+"Tucson, AZ",Tucson,AZ,6,General,2677,1184.0,2754,233,103,-1570.0,Severe Deficit
+"Tulsa, OK",Tulsa,OK,6,General,4185,1783.0,2983,167,71,-1200.0,Critical
+"Tupelo, MS",Tupelo,MS,6,General,1634,818.0,860,105,53,-42.0,Critical
+"Tuscaloosa, AL",Tuscaloosa,AL,6,General,1066,297.0,593,200,56,-296.0,Severe Deficit
+"Tyler, TX",Tyler,TX,6,General,1338,527.0,1233,234,92,-706.0,Severe Deficit
+"Urbana, IL",Urbana,IL,6,General,1047,480.0,1004,209,96,-524.0,Severe Deficit
+"Ventura, CA",Ventura,CA,6,General,1087,278.0,1854,667,171,-1576.0,Severe Deficit
+"Victoria, TX",Victoria,TX,6,General,574,352.0,324,92,56,28.0,High Risk
+"Waco, TX",Waco,TX,6,General,720,261.0,738,283,103,-477.0,Severe Deficit
+"Washington, DC",Washington,DC,6,General,5055,1595.0,6000,376,119,-4405.0,Severe Deficit
+"Waterloo, IA",Waterloo,IA,6,General,668,340.0,471,139,71,-131.0,Critical
+"Wausau, WI",Wausau,WI,6,General,403,152.0,428,282,106,-276.0,Severe Deficit
+"White Plains, NY",White Plains,NY,6,General,2973,597.0,2498,418,84,-1901.0,Severe Deficit
+"Wichita Falls, TX",Wichita Falls,TX,6,General,516,298.0,432,145,84,-134.0,Critical
+"Wichita, KS",Wichita,KS,6,General,4590,2225.0,2663,120,58,-438.0,Critical
+"Wilkes-Barre, PA",Wilkes-Barre,PA,6,General,651,263.0,562,214,86,-299.0,Severe Deficit
+"Wilmington, DE",Wilmington,DE,6,General,1845,601.0,1766,294,96,-1165.0,Severe Deficit
+"Wilmington, NC",Wilmington,NC,6,General,1005,251.0,1092,435,109,-841.0,Severe Deficit
+"Winchester, VA",Winchester,VA,6,General,1051,357.0,981,275,93,-624.0,Severe Deficit
+"Winston-Salem, NC",Winston-Salem,NC,6,General,2870,843.0,2530,300,88,-1687.0,Severe Deficit
+"Worcester, MA",Worcester,MA,6,General,1525,425.0,1807,425,118,-1382.0,Severe Deficit
+"Yakima, WA",Yakima,WA,6,General,369,200.0,611,306,166,-411.0,Severe Deficit
+"York, PA",York,PA,6,General,868,267.0,963,361,111,-696.0,Severe Deficit
+"Youngstown, OH",Youngstown,OH,6,General,1555,543.0,1408,259,91,-865.0,Severe Deficit
+"Abilene, TX",Abilene,TX,12,General,980,565.0,319,56,33,246.0,Manageable
+"Akron, OH",Akron,OH,12,General,1358,518.0,764,147,56,-246.0,Critical
+"Alameda County, CA",Alameda County,CA,12,General,2695,665.0,1796,270,67,-1131.0,Severe Deficit
+"Albany, GA",Albany,GA,12,General,704,221.0,218,99,31,3.0,High Risk
+"Albany, NY",Albany,NY,12,General,4804,1579.0,2074,131,43,-495.0,Critical
+"Albuquerque, NM",Albuquerque,NM,12,General,2908,1102.0,1870,170,64,-768.0,Critical
+"Alexandria, LA",Alexandria,LA,12,General,917,402.0,309,77,34,93.0,High Risk
+"Allentown, PA",Allentown,PA,12,General,3267,1267.0,1348,106,41,-81.0,Critical
+"Altoona, PA",Altoona,PA,12,General,555,234.0,333,142,60,-99.0,Critical
+"Amarillo, TX",Amarillo,TX,12,General,1236,678.0,460,68,37,218.0,Manageable
+"Anchorage, AK",Anchorage,AK,12,General,1583,533.0,746,140,47,-213.0,Critical
+"Ann Arbor, MI",Ann Arbor,MI,12,General,3014,876.0,1546,176,51,-670.0,Critical
+"Appleton, WI",Appleton,WI,12,General,448,222.0,356,160,79,-134.0,Critical
+"Arlington, VA",Arlington,VA,12,General,3116,995.0,2590,260,83,-1595.0,Severe Deficit
+"Asheville, NC",Asheville,NC,12,General,1541,556.0,793,143,51,-237.0,Critical
+"Atlanta, GA",Atlanta,GA,12,General,12780,3338.0,6874,206,54,-3536.0,Severe Deficit
+"Augusta, GA",Augusta,GA,12,General,2194,831.0,751,90,34,80.0,High Risk
+"Aurora, IL",Aurora,IL,12,General,527,286.0,333,116,63,-47.0,Critical
+"Austin, TX",Austin,TX,12,General,2775,1003.0,2062,206,74,-1059.0,Severe Deficit
+"Bakersfield, CA",Bakersfield,CA,12,General,2429,692.0,1151,166,47,-459.0,Critical
+"Baltimore, MD",Baltimore,MD,12,General,6931,1887.0,2793,148,40,-906.0,Critical
+"Bangor, ME",Bangor,ME,12,General,1094,400.0,453,113,41,-53.0,Critical
+"Baton Rouge, LA",Baton Rouge,LA,12,General,2898,1159.0,1026,89,35,133.0,High Risk
+"Beaumont, TX",Beaumont,TX,12,General,908,421.0,496,118,55,-75.0,Critical
+"Bend, OR",Bend,OR,12,General,415,182.0,270,148,65,-88.0,Critical
+"Billings, MT",Billings,MT,12,General,2432,931.0,665,71,27,266.0,Manageable
+"Binghamton, NY",Binghamton,NY,12,General,1005,365.0,405,111,40,-40.0,Critical
+"Birmingham, AL",Birmingham,AL,12,General,7297,2756.0,2479,90,34,277.0,High Risk
+"Bismarck, ND",Bismarck,ND,12,General,970,422.0,256,61,26,166.0,Manageable
+"Bloomington, IL",Bloomington,IL,12,General,394,201.0,220,109,56,-19.0,Critical
+"Blue Island, IL",Blue Island,IL,12,General,2053,583.0,935,160,46,-352.0,Critical
+"Boise, ID",Boise,ID,12,General,1773,848.0,974,115,55,-126.0,Critical
+"Boston, MA",Boston,MA,12,General,10239,2548.0,5590,219,55,-3042.0,Severe Deficit
+"Boulder, CO",Boulder,CO,12,General,640,297.0,365,123,57,-68.0,Critical
+"Bradenton, FL",Bradenton,FL,12,General,822,342.0,390,114,47,-48.0,Critical
+"Bridgeport, CT",Bridgeport,CT,12,General,1354,370.0,748,202,55,-378.0,Severe Deficit
+"Bronx, NY",Bronx,NY,12,General,4012,807.0,1495,185,37,-688.0,Critical
+"Bryan, TX",Bryan,TX,12,General,579,317.0,313,99,54,4.0,High Risk
+"Buffalo, NY",Buffalo,NY,12,General,4713,1228.0,1530,125,32,-302.0,Critical
+"Burlington, VT",Burlington,VT,12,General,1743,587.0,728,124,42,-141.0,Critical
+"Camden, NJ",Camden,NJ,12,General,6527,2294.0,3108,135,48,-814.0,Critical
+"Canton, OH",Canton,OH,12,General,1441,706.0,700,99,49,6.0,High Risk
+"Cape Girardeau, MO",Cape Girardeau,MO,12,General,859,398.0,286,72,33,112.0,Manageable
+"Casper, WY",Casper,WY,12,General,633,378.0,214,57,34,164.0,Manageable
+"Cedar Rapids, IA",Cedar Rapids,IA,12,General,799,364.0,328,90,41,36.0,High Risk
+"Charleston, SC",Charleston,SC,12,General,3013,975.0,1283,132,43,-308.0,Critical
+"Charleston, WV",Charleston,WV,12,General,2620,1167.0,922,79,35,245.0,High Risk
+"Charlotte, NC",Charlotte,NC,12,General,4873,1465.0,2788,190,57,-1323.0,Critical
+"Charlottesville, VA",Charlottesville,VA,12,General,1326,433.0,669,155,50,-236.0,Critical
+"Chattanooga, TN",Chattanooga,TN,12,General,1928,651.0,796,122,41,-145.0,Critical
+"Chicago, IL",Chicago,IL,12,General,7764,3161.0,2784,88,36,377.0,High Risk
+"Chico, CA",Chico,CA,12,General,537,153.0,338,221,63,-185.0,Severe Deficit
+"Cincinnati, OH",Cincinnati,OH,12,General,3808,1537.0,1794,117,47,-257.0,Critical
+"Clearwater, FL",Clearwater,FL,12,General,1571,719.0,634,88,40,85.0,High Risk
+"Cleveland, OH",Cleveland,OH,12,General,7233,2631.0,2254,86,31,377.0,High Risk
+"Colorado Springs, CO",Colorado Springs,CO,12,General,1295,555.0,929,167,72,-374.0,Critical
+"Columbia, MO",Columbia,MO,12,General,1883,901.0,780,87,41,121.0,High Risk
+"Columbia, SC",Columbia,SC,12,General,3026,1053.0,1356,129,45,-303.0,Critical
+"Columbus, GA",Columbus,GA,12,General,1105,547.0,386,71,35,161.0,Manageable
+"Columbus, OH",Columbus,OH,12,General,6449,2792.0,3327,119,52,-535.0,Critical
+"Contra Costa County, CA",Contra Costa County,CA,12,General,1727,675.0,1171,173,68,-496.0,Critical
+"Corpus Christi, TX",Corpus Christi,TX,12,General,1135,357.0,610,171,54,-253.0,Critical
+"Covington, KY",Covington,KY,12,General,828,280.0,450,161,54,-170.0,Critical
+"Dallas, TX",Dallas,TX,12,General,10585,3679.0,5333,145,50,-1654.0,Critical
+"Danville, PA",Danville,PA,12,General,1664,510.0,673,132,40,-163.0,Critical
+"Davenport, IA",Davenport,IA,12,General,1614,699.0,535,77,33,164.0,High Risk
+"Dayton, OH",Dayton,OH,12,General,2070,749.0,1158,155,56,-409.0,Critical
+"Dearborn, MI",Dearborn,MI,12,General,1439,462.0,532,115,37,-70.0,Critical
+"Denver, CO",Denver,CO,12,General,5593,2269.0,3256,143,58,-987.0,Critical
+"Des Moines, IA",Des Moines,IA,12,General,2760,1193.0,1209,101,44,-16.0,Critical
+"Detroit, MI",Detroit,MI,12,General,4123,1333.0,1828,137,44,-495.0,Critical
+"Dothan, AL",Dothan,AL,12,General,1335,504.0,409,81,31,95.0,High Risk
+"Dubuque, IA",Dubuque,IA,12,General,518,228.0,177,78,34,51.0,High Risk
+"Duluth, MN",Duluth,MN,12,General,1319,508.0,388,76,29,120.0,High Risk
+"Durham, NC",Durham,NC,12,General,4505,1125.0,1532,136,34,-407.0,Critical
+"East Long Island, NY",East Long Island,NY,12,General,9897,1230.0,5303,431,54,-4073.0,Severe Deficit
+"El Paso, TX",El Paso,TX,12,General,2086,753.0,1156,154,55,-403.0,Critical
+"Elgin, IL",Elgin,IL,12,General,1239,475.0,837,176,68,-362.0,Critical
+"Elmira, NY",Elmira,NY,12,General,1036,361.0,360,100,35,1.0,Critical
+"Elyria, OH",Elyria,OH,12,General,453,214.0,282,132,62,-68.0,Critical
+"Erie, PA",Erie,PA,12,General,1904,706.0,793,112,42,-87.0,Critical
+"Eugene, OR",Eugene,OR,12,General,1208,416.0,854,205,71,-438.0,Severe Deficit
+"Evanston, IL",Evanston,IL,12,General,2032,666.0,1005,151,49,-339.0,Critical
+"Evansville, IN",Evansville,IN,12,General,2154,1050.0,743,71,34,307.0,Manageable
+"Everett, WA",Everett,WA,12,General,951,319.0,753,236,79,-434.0,Severe Deficit
+"Fargo/Moorhead MN, ND",Fargo/Moorhead MN,ND,12,General,1872,734.0,604,82,32,130.0,High Risk
+"Flint, MI",Flint,MI,12,General,1375,458.0,597,130,43,-139.0,Critical
+"Florence, SC",Florence,SC,12,General,1248,481.0,404,84,32,77.0,High Risk
+"Fort Collins, CO",Fort Collins,CO,12,General,704,341.0,395,116,56,-54.0,Critical
+"Fort Lauderdale, FL",Fort Lauderdale,FL,12,General,7323,2753.0,3428,125,47,-675.0,Critical
+"Fort Myers, FL",Fort Myers,FL,12,General,3115,1089.0,1603,147,51,-514.0,Critical
+"Fort Smith, AR",Fort Smith,AR,12,General,931,487.0,397,82,43,90.0,High Risk
+"Fort Wayne, IN",Fort Wayne,IN,12,General,2442,1038.0,909,88,37,129.0,High Risk
+"Fort Worth, TX",Fort Worth,TX,12,General,4200,1400.0,2411,172,57,-1011.0,Critical
+"Fresno, CA",Fresno,CA,12,General,1935,547.0,1256,230,65,-709.0,Severe Deficit
+"Gainesville, FL",Gainesville,FL,12,General,1834,469.0,649,138,35,-180.0,Critical
+"Gary, IN",Gary,IN,12,General,1434,638.0,548,86,38,90.0,High Risk
+"Grand Forks, ND",Grand Forks,ND,12,General,952,374.0,181,48,19,193.0,Manageable
+"Grand Junction, CO",Grand Junction,CO,12,General,696,321.0,379,118,54,-58.0,Critical
+"Grand Rapids, MI",Grand Rapids,MI,12,General,2440,957.0,1292,135,53,-335.0,Critical
+"Great Falls, MT",Great Falls,MT,12,General,937,367.0,162,44,17,205.0,Manageable
+"Greeley, CO",Greeley,CO,12,General,792,396.0,408,103,52,-12.0,Critical
+"Green Bay, WI",Green Bay,WI,12,General,990,498.0,566,114,57,-68.0,Critical
+"Greensboro, NC",Greensboro,NC,12,General,1224,362.0,704,194,58,-342.0,Critical
+"Greenville, NC",Greenville,NC,12,General,1977,631.0,947,150,48,-316.0,Critical
+"Greenville, SC",Greenville,SC,12,General,2217,798.0,1039,130,47,-241.0,Critical
+"Gulfport, MS",Gulfport,MS,12,General,609,287.0,220,77,36,67.0,High Risk
+"Hackensack, NJ",Hackensack,NJ,12,General,3819,1057.0,1455,138,38,-398.0,Critical
+"Harlingen, TX",Harlingen,TX,12,General,1145,536.0,578,108,50,-42.0,Critical
+"Harrisburg, PA",Harrisburg,PA,12,General,2426,929.0,1162,125,48,-233.0,Critical
+"Hartford, CT",Hartford,CT,12,General,2855,751.0,1671,223,59,-920.0,Severe Deficit
+"Hattiesburg, MS",Hattiesburg,MS,12,General,1546,504.0,334,66,22,170.0,Manageable
+"Hickory, NC",Hickory,NC,12,General,603,253.0,323,128,54,-70.0,Critical
+"Hinsdale, IL",Hinsdale,IL,12,General,1041,402.0,532,132,51,-130.0,Critical
+"Honolulu, HI",Honolulu,HI,12,General,2623,795.0,1562,196,60,-767.0,Critical
+"Houma, LA",Houma,LA,12,General,707,399.0,285,71,40,114.0,Manageable
+"Houston, TX",Houston,TX,12,General,14062,5130.0,7174,140,51,-2044.0,Critical
+"Hudson, FL",Hudson,FL,12,General,1188,329.0,516,157,43,-187.0,Critical
+"Huntington, WV",Huntington,WV,12,General,1561,382.0,390,102,25,-8.0,Critical
+"Huntsville, AL",Huntsville,AL,12,General,1804,569.0,705,124,39,-136.0,Critical
+"Idaho Falls, ID",Idaho Falls,ID,12,General,492,269.0,233,87,47,36.0,High Risk
+"Indianapolis, IN",Indianapolis,IN,12,General,7441,3350.0,3111,93,42,239.0,High Risk
+"Iowa City, IA",Iowa City,IA,12,General,1414,538.0,387,72,27,151.0,Manageable
+"Jackson, MS",Jackson,MS,12,General,4425,1964.0,1101,56,25,863.0,Manageable
+"Jackson, TN",Jackson,TN,12,General,1063,423.0,361,85,34,62.0,High Risk
+"Jacksonville, FL",Jacksonville,FL,12,General,4947,1625.0,1859,114,38,-234.0,Critical
+"Johnson City, TN",Johnson City,TN,12,General,956,342.0,331,97,35,11.0,High Risk
+"Johnstown, PA",Johnstown,PA,12,General,741,426.0,245,58,33,181.0,Manageable
+"Joliet, IL",Joliet,IL,12,General,1376,662.0,712,108,52,-50.0,Critical
+"Jonesboro, AR",Jonesboro,AR,12,General,975,403.0,260,65,27,143.0,Manageable
+"Joplin, MO",Joplin,MO,12,General,1045,507.0,399,79,38,108.0,High Risk
+"Kalamazoo, MI",Kalamazoo,MI,12,General,1462,681.0,725,106,50,-44.0,Critical
+"Kansas City, MO",Kansas City,MO,12,General,6736,2646.0,2701,102,40,-55.0,Critical
+"Kettering, OH",Kettering,OH,12,General,923,412.0,470,114,51,-58.0,Critical
+"Kingsport, TN",Kingsport,TN,12,General,1485,668.0,536,80,36,132.0,High Risk
+"Knoxville, TN",Knoxville,TN,12,General,3193,1198.0,1562,130,49,-364.0,Critical
+"La Crosse, WI",La Crosse,WI,12,General,650,286.0,393,137,60,-107.0,Critical
+"Lafayette, IN",Lafayette,IN,12,General,457,193.0,273,141,60,-80.0,Critical
+"Lafayette, LA",Lafayette,LA,12,General,1716,700.0,659,94,38,41.0,High Risk
+"Lake Charles, LA",Lake Charles,LA,12,General,830,424.0,291,69,35,133.0,Manageable
+"Lakeland, FL",Lakeland,FL,12,General,1046,382.0,448,117,43,-66.0,Critical
+"Lancaster, PA",Lancaster,PA,12,General,1081,468.0,741,158,69,-273.0,Critical
+"Lansing, MI",Lansing,MI,12,General,1444,632.0,777,123,54,-145.0,Critical
+"Las Vegas, NV",Las Vegas,NV,12,General,4165,1088.0,2363,217,57,-1275.0,Severe Deficit
+"Lawton, OK",Lawton,OK,12,General,733,346.0,211,61,29,135.0,Manageable
+"Lebanon, NH",Lebanon,NH,12,General,939,333.0,455,137,48,-122.0,Critical
+"Lexington, KY",Lexington,KY,12,General,5045,2073.0,1657,80,33,416.0,High Risk
+"Lincoln, NE",Lincoln,NE,12,General,2047,1016.0,641,63,31,375.0,Manageable
+"Little Rock, AR",Little Rock,AR,12,General,4854,2174.0,1700,78,35,474.0,High Risk
+"Longview, TX",Longview,TX,12,General,224,98.0,225,230,100,-127.0,Severe Deficit
+"Los Angeles, CA",Los Angeles,CA,12,General,19492,6594.0,10777,163,55,-4183.0,Critical
+"Louisville, KY",Louisville,KY,12,General,4162,1700.0,1927,113,46,-227.0,Critical
+"Lubbock, TX",Lubbock,TX,12,General,1811,922.0,750,81,41,172.0,High Risk
+"Lynchburg, VA",Lynchburg,VA,12,General,1174,309.0,307,99,26,2.0,High Risk
+"Macon, GA",Macon,GA,12,General,2295,865.0,791,91,34,74.0,High Risk
+"Madison, WI",Madison,WI,12,General,2443,838.0,1228,147,50,-390.0,Critical
+"Manchester, NH",Manchester,NH,12,General,1603,582.0,996,171,62,-414.0,Critical
+"Manhattan, NY",Manhattan,NY,12,General,14834,3059.0,5746,188,39,-2687.0,Critical
+"Marquette, MI",Marquette,MI,12,General,601,276.0,227,82,38,49.0,High Risk
+"Marshfield, WI",Marshfield,WI,12,General,706,281.0,419,149,59,-138.0,Critical
+"Mason City, IA",Mason City,IA,12,General,470,239.0,144,60,31,95.0,Manageable
+"McAllen, TX",McAllen,TX,12,General,1938,849.0,663,78,34,186.0,High Risk
+"Medford, OR",Medford,OR,12,General,855,369.0,505,137,59,-136.0,Critical
+"Melrose Park, IL",Melrose Park,IL,12,General,2902,1122.0,1424,127,49,-302.0,Critical
+"Memphis, TN",Memphis,TN,12,General,5054,2045.0,1886,92,37,159.0,High Risk
+"Meridian, MS",Meridian,MS,12,General,1117,445.0,208,47,19,237.0,Manageable
+"Mesa, AZ",Mesa,AZ,12,General,2091,648.0,1573,243,75,-925.0,Severe Deficit
+"Metairie, LA",Metairie,LA,12,General,857,406.0,512,126,60,-106.0,Critical
+"Miami, FL",Miami,FL,12,General,9139,2952.0,3806,129,42,-854.0,Critical
+"Milwaukee, WI",Milwaukee,WI,12,General,5263,2207.0,2875,130,55,-668.0,Critical
+"Minneapolis, MN",Minneapolis,MN,12,General,6954,2458.0,3559,145,51,-1101.0,Critical
+"Minot, ND",Minot,ND,12,General,916,384.0,155,40,17,229.0,Manageable
+"Missoula, MT",Missoula,MT,12,General,1002,455.0,446,98,45,9.0,High Risk
+"Mobile, AL",Mobile,AL,12,General,2066,695.0,908,131,44,-213.0,Critical
+"Modesto, CA",Modesto,CA,12,General,1478,467.0,938,201,63,-471.0,Severe Deficit
+"Monroe, LA",Monroe,LA,12,General,1064,561.0,285,51,27,276.0,Manageable
+"Montgomery, AL",Montgomery,AL,12,General,1225,461.0,500,108,41,-39.0,Critical
+"Morgantown, WV",Morgantown,WV,12,General,1555,499.0,461,92,30,38.0,High Risk
+"Morristown, NJ",Morristown,NJ,12,General,1862,589.0,1107,188,59,-518.0,Critical
+"Muncie, IN",Muncie,IN,12,General,377,129.0,181,140,48,-52.0,Critical
+"Munster, IN",Munster,IN,12,General,1500,642.0,332,52,22,310.0,Manageable
+"Muskegon, MI",Muskegon,MI,12,General,501,253.0,294,116,59,-41.0,Critical
+"Napa, CA",Napa,CA,12,General,456,152.0,311,205,68,-159.0,Severe Deficit
+"Nashville, TN",Nashville,TN,12,General,7810,2987.0,3152,106,40,-165.0,Critical
+"Neenah, WI",Neenah,WI,12,General,447,262.0,268,102,60,-6.0,Critical
+"New Brunswick, NJ",New Brunswick,NJ,12,General,2177,616.0,1168,190,54,-552.0,Critical
+"New Haven, CT",New Haven,CT,12,General,2825,610.0,1646,270,58,-1036.0,Severe Deficit
+"New Orleans, LA",New Orleans,LA,12,General,2491,869.0,760,87,31,109.0,High Risk
+"Newark, NJ",Newark,NJ,12,General,3636,1033.0,1688,163,46,-655.0,Critical
+"Newport News, VA",Newport News,VA,12,General,905,251.0,623,248,69,-372.0,Severe Deficit
+"Norfolk, VA",Norfolk,VA,12,General,2543,782.0,1407,180,55,-625.0,Critical
+"Ocala, FL",Ocala,FL,12,General,902,289.0,687,238,76,-398.0,Severe Deficit
+"Odessa, TX",Odessa,TX,12,General,1014,543.0,387,71,38,156.0,Manageable
+"Ogden, UT",Ogden,UT,12,General,750,371.0,484,130,65,-113.0,Critical
+"Oklahoma City, OK",Oklahoma City,OK,12,General,5541,2447.0,2066,84,37,381.0,High Risk
+"Olympia, WA",Olympia,WA,12,General,558,173.0,450,260,81,-277.0,Severe Deficit
+"Omaha, NE",Omaha,NE,12,General,4017,1742.0,1404,81,35,338.0,High Risk
+"Orange County, CA",Orange County,CA,12,General,5813,2236.0,3662,164,63,-1426.0,Critical
+"Orlando, FL",Orlando,FL,12,General,10004,3292.0,4418,134,44,-1126.0,Critical
+"Ormond Beach, FL",Ormond Beach,FL,12,General,872,359.0,498,139,57,-139.0,Critical
+"Owensboro, KY",Owensboro,KY,12,General,390,175.0,158,90,41,17.0,High Risk
+"Oxford, MS",Oxford,MS,12,General,835,344.0,162,47,19,182.0,Manageable
+"Paducah, KY",Paducah,KY,12,General,1490,779.0,412,53,28,367.0,Manageable
+"Palm Springs/Rancho Mira, CA",Palm Springs/Rancho Mira,CA,12,General,974,404.0,447,111,46,-43.0,Critical
+"Paterson, NJ",Paterson,NJ,12,General,1164,527.0,432,82,37,95.0,High Risk
+"Pensacola, FL",Pensacola,FL,12,General,2001,755.0,889,118,44,-134.0,Critical
+"Peoria, IL",Peoria,IL,12,General,1725,643.0,661,103,38,-18.0,Critical
+"Petoskey, MI",Petoskey,MI,12,General,476,178.0,205,115,43,-27.0,Critical
+"Philadelphia, PA",Philadelphia,PA,12,General,10697,3634.0,4620,127,43,-986.0,Critical
+"Phoenix, AZ",Phoenix,AZ,12,General,6977,2567.0,3835,149,55,-1268.0,Critical
+"Pittsburgh, PA",Pittsburgh,PA,12,General,8133,2738.0,3287,120,40,-549.0,Critical
+"Pontiac, MI",Pontiac,MI,12,General,911,321.0,522,163,57,-201.0,Critical
+"Portland, ME",Portland,ME,12,General,2524,710.0,1233,174,49,-523.0,Critical
+"Portland, OR",Portland,OR,12,General,4684,1737.0,3068,177,65,-1331.0,Critical
+"Providence, RI",Providence,RI,12,General,2249,690.0,1372,199,61,-682.0,Critical
+"Provo, UT",Provo,UT,12,General,941,387.0,587,152,62,-200.0,Critical
+"Pueblo, CO",Pueblo,CO,12,General,615,238.0,196,82,32,42.0,High Risk
+"Raleigh, NC",Raleigh,NC,12,General,3560,1124.0,2288,204,64,-1164.0,Severe Deficit
+"Rapid City, SD",Rapid City,SD,12,General,878,343.0,244,71,28,99.0,Manageable
+"Reading, PA",Reading,PA,12,General,1329,559.0,655,117,49,-96.0,Critical
+"Redding, CA",Redding,CA,12,General,786,284.0,391,138,50,-107.0,Critical
+"Reno, NV",Reno,NV,12,General,1886,660.0,848,128,45,-188.0,Critical
+"Richmond, VA",Richmond,VA,12,General,4478,1488.0,1952,131,44,-464.0,Critical
+"Ridgewood, NJ",Ridgewood,NJ,12,General,814,275.0,471,171,58,-196.0,Critical
+"Roanoke, VA",Roanoke,VA,12,General,2189,593.0,803,135,37,-210.0,Critical
+"Rochester, MN",Rochester,MN,12,General,1835,594.0,451,76,25,143.0,High Risk
+"Rochester, NY",Rochester,NY,12,General,3766,827.0,1447,175,38,-620.0,Critical
+"Rockford, IL",Rockford,IL,12,General,1320,613.0,774,126,59,-161.0,Critical
+"Rome, GA",Rome,GA,12,General,733,229.0,310,135,42,-81.0,Critical
+"Royal Oak, MI",Royal Oak,MI,12,General,2781,858.0,779,91,28,79.0,High Risk
+"Sacramento, CA",Sacramento,CA,12,General,4381,1315.0,2886,219,66,-1571.0,Severe Deficit
+"Saginaw, MI",Saginaw,MI,12,General,2396,962.0,699,73,29,263.0,Manageable
+"Salem, OR",Salem,OR,12,General,487,154.0,355,231,73,-201.0,Severe Deficit
+"Salinas, CA",Salinas,CA,12,General,740,290.0,417,144,56,-127.0,Critical
+"Salisbury, MD",Salisbury,MD,12,General,598,187.0,534,286,89,-347.0,Severe Deficit
+"Salt Lake City, UT",Salt Lake City,UT,12,General,3999,1804.0,2125,118,53,-321.0,Critical
+"San Angelo, TX",San Angelo,TX,12,General,584,323.0,176,54,30,147.0,Manageable
+"San Antonio, TX",San Antonio,TX,12,General,6234,2477.0,3014,122,48,-537.0,Critical
+"San Bernardino, CA",San Bernardino,CA,12,General,5691,2125.0,3281,154,58,-1156.0,Critical
+"San Diego, CA",San Diego,CA,12,General,6178,1949.0,4122,211,67,-2173.0,Severe Deficit
+"San Francisco, CA",San Francisco,CA,12,General,3776,1139.0,1762,155,47,-623.0,Critical
+"San Jose, CA",San Jose,CA,12,General,2547,916.0,1994,218,78,-1078.0,Severe Deficit
+"San Luis Obispo, CA",San Luis Obispo,CA,12,General,390,202.0,300,149,77,-98.0,Critical
+"San Mateo County, CA",San Mateo County,CA,12,General,1555,452.0,926,205,60,-474.0,Severe Deficit
+"Santa Barbara, CA",Santa Barbara,CA,12,General,858,246.0,498,202,58,-252.0,Severe Deficit
+"Santa Cruz, CA",Santa Cruz,CA,12,General,359,169.0,316,187,88,-147.0,Critical
+"Santa Rosa, CA",Santa Rosa,CA,12,General,1272,306.0,566,185,44,-260.0,Critical
+"Sarasota, FL",Sarasota,FL,12,General,1309,604.0,574,95,44,30.0,High Risk
+"Savannah, GA",Savannah,GA,12,General,2050,650.0,978,150,48,-328.0,Critical
+"Sayre, PA",Sayre,PA,12,General,591,215.0,217,101,37,-2.0,Critical
+"Scranton, PA",Scranton,PA,12,General,782,324.0,362,112,46,-38.0,Critical
+"Seattle, WA",Seattle,WA,12,General,4700,1366.0,3334,244,71,-1968.0,Severe Deficit
+"Shreveport, LA",Shreveport,LA,12,General,2468,1080.0,742,69,30,338.0,Manageable
+"Sioux City, IA",Sioux City,IA,12,General,909,362.0,274,76,30,88.0,High Risk
+"Sioux Falls, SD",Sioux Falls,SD,12,General,4065,1653.0,847,51,21,806.0,Manageable
+"Slidell, LA",Slidell,LA,12,General,536,338.0,210,62,39,128.0,Manageable
+"South Bend, IN",South Bend,IN,12,General,1273,551.0,752,136,59,-201.0,Critical
+"Spartanburg, SC",Spartanburg,SC,12,General,809,280.0,422,151,52,-142.0,Critical
+"Spokane, WA",Spokane,WA,12,General,3652,1657.0,1693,102,46,-36.0,Critical
+"Springdale, AR",Springdale,AR,12,General,1144,616.0,603,98,53,13.0,High Risk
+"Springfield, IL",Springfield,IL,12,General,2426,1172.0,900,77,37,272.0,High Risk
+"Springfield, MA",Springfield,MA,12,General,1588,500.0,838,168,53,-338.0,Critical
+"Springfield, MO",Springfield,MO,12,General,2078,819.0,978,119,47,-159.0,Critical
+"St. Cloud, MN",St. Cloud,MN,12,General,898,227.0,282,124,31,-55.0,Critical
+"St. Joseph, MI",St. Joseph,MI,12,General,393,238.0,156,66,40,82.0,Manageable
+"St. Louis, MO",St. Louis,MO,12,General,10187,4326.0,3715,86,36,611.0,High Risk
+"St. Paul, MN",St. Paul,MN,12,General,1604,582.0,1179,203,74,-597.0,Severe Deficit
+"St. Petersburg, FL",St. Petersburg,FL,12,General,1424,613.0,507,83,36,106.0,High Risk
+"Stockton, CA",Stockton,CA,12,General,918,329.0,638,194,69,-309.0,Critical
+"Sun City, AZ",Sun City,AZ,12,General,845,364.0,367,101,43,-3.0,Critical
+"Syracuse, NY",Syracuse,NY,12,General,3062,950.0,1160,122,38,-210.0,Critical
+"Tacoma, WA",Tacoma,WA,12,General,1388,366.0,883,241,64,-517.0,Severe Deficit
+"Takoma Park, MD",Takoma Park,MD,12,General,1181,294.0,1078,367,91,-784.0,Severe Deficit
+"Tallahassee, FL",Tallahassee,FL,12,General,2242,603.0,923,153,41,-320.0,Critical
+"Tampa, FL",Tampa,FL,12,General,4005,1289.0,1621,126,40,-332.0,Critical
+"Temple, TX",Temple,TX,12,General,985,390.0,557,143,57,-167.0,Critical
+"Terre Haute, IN",Terre Haute,IN,12,General,468,207.0,196,95,42,11.0,High Risk
+"Texarkana, AR",Texarkana,AR,12,General,656,383.0,279,73,43,104.0,Manageable
+"Toledo, OH",Toledo,OH,12,General,2679,1122.0,1071,95,40,51.0,High Risk
+"Topeka, KS",Topeka,KS,12,General,1304,594.0,490,82,38,104.0,High Risk
+"Traverse City, MI",Traverse City,MI,12,General,756,293.0,273,93,36,20.0,High Risk
+"Tucson, AZ",Tucson,AZ,12,General,2677,1184.0,1377,116,51,-193.0,Critical
+"Tulsa, OK",Tulsa,OK,12,General,4185,1783.0,1491,84,36,292.0,High Risk
+"Tupelo, MS",Tupelo,MS,12,General,1634,818.0,430,53,26,388.0,Manageable
+"Tuscaloosa, AL",Tuscaloosa,AL,12,General,1066,297.0,297,100,28,0.0,Critical
+"Tyler, TX",Tyler,TX,12,General,1338,527.0,616,117,46,-89.0,Critical
+"Urbana, IL",Urbana,IL,12,General,1047,480.0,502,105,48,-22.0,Critical
+"Ventura, CA",Ventura,CA,12,General,1087,278.0,927,333,85,-649.0,Severe Deficit
+"Victoria, TX",Victoria,TX,12,General,574,352.0,162,46,28,190.0,Manageable
+"Waco, TX",Waco,TX,12,General,720,261.0,369,141,51,-108.0,Critical
+"Washington, DC",Washington,DC,12,General,5055,1595.0,3000,188,59,-1405.0,Critical
+"Waterloo, IA",Waterloo,IA,12,General,668,340.0,236,69,35,104.0,Manageable
+"Wausau, WI",Wausau,WI,12,General,403,152.0,214,141,53,-62.0,Critical
+"White Plains, NY",White Plains,NY,12,General,2973,597.0,1249,209,42,-652.0,Severe Deficit
+"Wichita Falls, TX",Wichita Falls,TX,12,General,516,298.0,216,72,42,82.0,Manageable
+"Wichita, KS",Wichita,KS,12,General,4590,2225.0,1331,60,29,894.0,Manageable
+"Wilkes-Barre, PA",Wilkes-Barre,PA,12,General,651,263.0,281,107,43,-18.0,Critical
+"Wilmington, DE",Wilmington,DE,12,General,1845,601.0,883,147,48,-282.0,Critical
+"Wilmington, NC",Wilmington,NC,12,General,1005,251.0,546,218,54,-295.0,Severe Deficit
+"Winchester, VA",Winchester,VA,12,General,1051,357.0,491,138,47,-134.0,Critical
+"Winston-Salem, NC",Winston-Salem,NC,12,General,2870,843.0,1265,150,44,-422.0,Critical
+"Worcester, MA",Worcester,MA,12,General,1525,425.0,904,213,59,-479.0,Severe Deficit
+"Yakima, WA",Yakima,WA,12,General,369,200.0,306,153,83,-106.0,Critical
+"York, PA",York,PA,12,General,868,267.0,482,181,56,-215.0,Critical
+"Youngstown, OH",Youngstown,OH,12,General,1555,543.0,704,130,45,-161.0,Critical
+"Abilene, TX",Abilene,TX,18,General,980,565.0,208,37,21,357.0,Manageable
+"Akron, OH",Akron,OH,18,General,1358,518.0,499,96,37,19.0,High Risk
+"Alameda County, CA",Alameda County,CA,18,General,2695,665.0,1171,176,43,-506.0,Critical
+"Albany, GA",Albany,GA,18,General,704,221.0,142,64,20,79.0,Manageable
+"Albany, NY",Albany,NY,18,General,4804,1579.0,1352,86,28,227.0,High Risk
+"Albuquerque, NM",Albuquerque,NM,18,General,2908,1102.0,1220,111,42,-118.0,Critical
+"Alexandria, LA",Alexandria,LA,18,General,917,402.0,201,50,22,201.0,Manageable
+"Allentown, PA",Allentown,PA,18,General,3267,1267.0,879,69,27,388.0,Manageable
+"Altoona, PA",Altoona,PA,18,General,555,234.0,217,93,39,17.0,High Risk
+"Amarillo, TX",Amarillo,TX,18,General,1236,678.0,300,44,24,378.0,Manageable
+"Anchorage, AK",Anchorage,AK,18,General,1583,533.0,487,91,31,46.0,High Risk
+"Ann Arbor, MI",Ann Arbor,MI,18,General,3014,876.0,1008,115,33,-132.0,Critical
+"Appleton, WI",Appleton,WI,18,General,448,222.0,232,105,52,-10.0,Critical
+"Arlington, VA",Arlington,VA,18,General,3116,995.0,1689,170,54,-694.0,Critical
+"Asheville, NC",Asheville,NC,18,General,1541,556.0,517,93,34,39.0,High Risk
+"Atlanta, GA",Atlanta,GA,18,General,12780,3338.0,4483,134,35,-1145.0,Critical
+"Augusta, GA",Augusta,GA,18,General,2194,831.0,490,59,22,341.0,Manageable
+"Aurora, IL",Aurora,IL,18,General,527,286.0,217,76,41,69.0,High Risk
+"Austin, TX",Austin,TX,18,General,2775,1003.0,1345,134,48,-342.0,Critical
+"Bakersfield, CA",Bakersfield,CA,18,General,2429,692.0,751,109,31,-59.0,Critical
+"Baltimore, MD",Baltimore,MD,18,General,6931,1887.0,1821,97,26,66.0,High Risk
+"Bangor, ME",Bangor,ME,18,General,1094,400.0,295,74,27,105.0,Manageable
+"Baton Rouge, LA",Baton Rouge,LA,18,General,2898,1159.0,669,58,23,490.0,Manageable
+"Beaumont, TX",Beaumont,TX,18,General,908,421.0,324,77,36,97.0,High Risk
+"Bend, OR",Bend,OR,18,General,415,182.0,176,97,42,6.0,High Risk
+"Billings, MT",Billings,MT,18,General,2432,931.0,434,47,18,497.0,Manageable
+"Binghamton, NY",Binghamton,NY,18,General,1005,365.0,264,72,26,101.0,Manageable
+"Birmingham, AL",Birmingham,AL,18,General,7297,2756.0,1617,59,22,1139.0,Manageable
+"Bismarck, ND",Bismarck,ND,18,General,970,422.0,167,40,17,255.0,Manageable
+"Bloomington, IL",Bloomington,IL,18,General,394,201.0,144,72,37,57.0,Manageable
+"Blue Island, IL",Blue Island,IL,18,General,2053,583.0,610,105,30,-27.0,Critical
+"Boise, ID",Boise,ID,18,General,1773,848.0,635,75,36,213.0,High Risk
+"Boston, MA",Boston,MA,18,General,10239,2548.0,3646,143,36,-1098.0,Critical
+"Boulder, CO",Boulder,CO,18,General,640,297.0,238,80,37,59.0,High Risk
+"Bradenton, FL",Bradenton,FL,18,General,822,342.0,254,74,31,88.0,Manageable
+"Bridgeport, CT",Bridgeport,CT,18,General,1354,370.0,488,132,36,-118.0,Critical
+"Bronx, NY",Bronx,NY,18,General,4012,807.0,975,121,24,-168.0,Critical
+"Bryan, TX",Bryan,TX,18,General,579,317.0,204,64,35,113.0,Manageable
+"Buffalo, NY",Buffalo,NY,18,General,4713,1228.0,998,81,21,230.0,High Risk
+"Burlington, VT",Burlington,VT,18,General,1743,587.0,475,81,27,112.0,High Risk
+"Camden, NJ",Camden,NJ,18,General,6527,2294.0,2027,88,31,267.0,High Risk
+"Canton, OH",Canton,OH,18,General,1441,706.0,456,65,32,250.0,Manageable
+"Cape Girardeau, MO",Cape Girardeau,MO,18,General,859,398.0,186,47,22,212.0,Manageable
+"Casper, WY",Casper,WY,18,General,633,378.0,139,37,22,239.0,Manageable
+"Cedar Rapids, IA",Cedar Rapids,IA,18,General,799,364.0,214,59,27,150.0,Manageable
+"Charleston, SC",Charleston,SC,18,General,3013,975.0,836,86,28,139.0,High Risk
+"Charleston, WV",Charleston,WV,18,General,2620,1167.0,601,51,23,566.0,Manageable
+"Charlotte, NC",Charlotte,NC,18,General,4873,1465.0,1818,124,37,-353.0,Critical
+"Charlottesville, VA",Charlottesville,VA,18,General,1326,433.0,436,101,33,-3.0,Critical
+"Chattanooga, TN",Chattanooga,TN,18,General,1928,651.0,519,80,27,132.0,High Risk
+"Chicago, IL",Chicago,IL,18,General,7764,3161.0,1816,57,23,1345.0,Manageable
+"Chico, CA",Chico,CA,18,General,537,153.0,220,144,41,-67.0,Critical
+"Cincinnati, OH",Cincinnati,OH,18,General,3808,1537.0,1170,76,31,367.0,High Risk
+"Clearwater, FL",Clearwater,FL,18,General,1571,719.0,414,58,26,305.0,Manageable
+"Cleveland, OH",Cleveland,OH,18,General,7233,2631.0,1470,56,20,1161.0,Manageable
+"Colorado Springs, CO",Colorado Springs,CO,18,General,1295,555.0,606,109,47,-51.0,Critical
+"Columbia, MO",Columbia,MO,18,General,1883,901.0,509,56,27,392.0,Manageable
+"Columbia, SC",Columbia,SC,18,General,3026,1053.0,884,84,29,169.0,High Risk
+"Columbus, GA",Columbus,GA,18,General,1105,547.0,252,46,23,295.0,Manageable
+"Columbus, OH",Columbus,OH,18,General,6449,2792.0,2170,78,34,622.0,High Risk
+"Contra Costa County, CA",Contra Costa County,CA,18,General,1727,675.0,763,113,44,-88.0,Critical
+"Corpus Christi, TX",Corpus Christi,TX,18,General,1135,357.0,398,111,35,-41.0,Critical
+"Covington, KY",Covington,KY,18,General,828,280.0,294,105,36,-14.0,Critical
+"Dallas, TX",Dallas,TX,18,General,10585,3679.0,3478,95,33,201.0,High Risk
+"Danville, PA",Danville,PA,18,General,1664,510.0,439,86,26,71.0,High Risk
+"Davenport, IA",Davenport,IA,18,General,1614,699.0,349,50,22,350.0,Manageable
+"Dayton, OH",Dayton,OH,18,General,2070,749.0,755,101,36,-6.0,Critical
+"Dearborn, MI",Dearborn,MI,18,General,1439,462.0,347,75,24,115.0,High Risk
+"Denver, CO",Denver,CO,18,General,5593,2269.0,2123,94,38,146.0,High Risk
+"Des Moines, IA",Des Moines,IA,18,General,2760,1193.0,788,66,29,405.0,Manageable
+"Detroit, MI",Detroit,MI,18,General,4123,1333.0,1192,89,29,141.0,High Risk
+"Dothan, AL",Dothan,AL,18,General,1335,504.0,267,53,20,237.0,Manageable
+"Dubuque, IA",Dubuque,IA,18,General,518,228.0,116,51,22,112.0,Manageable
+"Duluth, MN",Duluth,MN,18,General,1319,508.0,253,50,19,255.0,Manageable
+"Durham, NC",Durham,NC,18,General,4505,1125.0,999,89,22,126.0,High Risk
+"East Long Island, NY",East Long Island,NY,18,General,9897,1230.0,3459,281,35,-2229.0,Severe Deficit
+"El Paso, TX",El Paso,TX,18,General,2086,753.0,754,100,36,-1.0,Critical
+"Elgin, IL",Elgin,IL,18,General,1239,475.0,546,115,44,-71.0,Critical
+"Elmira, NY",Elmira,NY,18,General,1036,361.0,235,65,23,126.0,Manageable
+"Elyria, OH",Elyria,OH,18,General,453,214.0,184,86,41,30.0,High Risk
+"Erie, PA",Erie,PA,18,General,1904,706.0,517,73,27,189.0,Manageable
+"Eugene, OR",Eugene,OR,18,General,1208,416.0,557,134,46,-141.0,Critical
+"Evanston, IL",Evanston,IL,18,General,2032,666.0,655,98,32,11.0,High Risk
+"Evansville, IN",Evansville,IN,18,General,2154,1050.0,485,46,23,565.0,Manageable
+"Everett, WA",Everett,WA,18,General,951,319.0,491,154,52,-172.0,Critical
+"Fargo/Moorhead MN, ND",Fargo/Moorhead MN,ND,18,General,1872,734.0,394,54,21,340.0,Manageable
+"Flint, MI",Flint,MI,18,General,1375,458.0,389,85,28,69.0,High Risk
+"Florence, SC",Florence,SC,18,General,1248,481.0,264,55,21,217.0,Manageable
+"Fort Collins, CO",Fort Collins,CO,18,General,704,341.0,257,75,37,84.0,High Risk
+"Fort Lauderdale, FL",Fort Lauderdale,FL,18,General,7323,2753.0,2236,81,31,517.0,High Risk
+"Fort Myers, FL",Fort Myers,FL,18,General,3115,1089.0,1046,96,34,43.0,High Risk
+"Fort Smith, AR",Fort Smith,AR,18,General,931,487.0,259,53,28,228.0,Manageable
+"Fort Wayne, IN",Fort Wayne,IN,18,General,2442,1038.0,593,57,24,445.0,Manageable
+"Fort Worth, TX",Fort Worth,TX,18,General,4200,1400.0,1572,112,37,-172.0,Critical
+"Fresno, CA",Fresno,CA,18,General,1935,547.0,819,150,42,-272.0,Critical
+"Gainesville, FL",Gainesville,FL,18,General,1834,469.0,423,90,23,46.0,High Risk
+"Gary, IN",Gary,IN,18,General,1434,638.0,357,56,25,281.0,Manageable
+"Grand Forks, ND",Grand Forks,ND,18,General,952,374.0,118,32,12,256.0,Manageable
+"Grand Junction, CO",Grand Junction,CO,18,General,696,321.0,247,77,35,74.0,High Risk
+"Grand Rapids, MI",Grand Rapids,MI,18,General,2440,957.0,842,88,35,115.0,High Risk
+"Great Falls, MT",Great Falls,MT,18,General,937,367.0,106,29,11,261.0,Manageable
+"Greeley, CO",Greeley,CO,18,General,792,396.0,266,67,34,130.0,Manageable
+"Green Bay, WI",Green Bay,WI,18,General,990,498.0,369,74,37,129.0,Manageable
+"Greensboro, NC",Greensboro,NC,18,General,1224,362.0,459,127,38,-97.0,Critical
+"Greenville, NC",Greenville,NC,18,General,1977,631.0,618,98,31,13.0,High Risk
+"Greenville, SC",Greenville,SC,18,General,2217,798.0,678,85,31,120.0,High Risk
+"Gulfport, MS",Gulfport,MS,18,General,609,287.0,144,50,24,143.0,Manageable
+"Hackensack, NJ",Hackensack,NJ,18,General,3819,1057.0,949,90,25,108.0,High Risk
+"Harlingen, TX",Harlingen,TX,18,General,1145,536.0,377,70,33,159.0,Manageable
+"Harrisburg, PA",Harrisburg,PA,18,General,2426,929.0,758,82,31,171.0,High Risk
+"Hartford, CT",Hartford,CT,18,General,2855,751.0,1090,145,38,-339.0,Critical
+"Hattiesburg, MS",Hattiesburg,MS,18,General,1546,504.0,218,43,14,286.0,Manageable
+"Hickory, NC",Hickory,NC,18,General,603,253.0,211,83,35,42.0,High Risk
+"Hinsdale, IL",Hinsdale,IL,18,General,1041,402.0,347,86,33,55.0,High Risk
+"Honolulu, HI",Honolulu,HI,18,General,2623,795.0,1019,128,39,-224.0,Critical
+"Houma, LA",Houma,LA,18,General,707,399.0,186,47,26,213.0,Manageable
+"Houston, TX",Houston,TX,18,General,14062,5130.0,4678,91,33,452.0,High Risk
+"Hudson, FL",Hudson,FL,18,General,1188,329.0,337,102,28,-8.0,Critical
+"Huntington, WV",Huntington,WV,18,General,1561,382.0,254,66,16,128.0,Manageable
+"Huntsville, AL",Huntsville,AL,18,General,1804,569.0,460,81,25,109.0,High Risk
+"Idaho Falls, ID",Idaho Falls,ID,18,General,492,269.0,152,57,31,117.0,Manageable
+"Indianapolis, IN",Indianapolis,IN,18,General,7441,3350.0,2029,61,27,1321.0,Manageable
+"Iowa City, IA",Iowa City,IA,18,General,1414,538.0,253,47,18,285.0,Manageable
+"Jackson, MS",Jackson,MS,18,General,4425,1964.0,718,37,16,1246.0,Manageable
+"Jackson, TN",Jackson,TN,18,General,1063,423.0,236,56,22,187.0,Manageable
+"Jacksonville, FL",Jacksonville,FL,18,General,4947,1625.0,1212,75,24,413.0,High Risk
+"Johnson City, TN",Johnson City,TN,18,General,956,342.0,216,63,23,126.0,Manageable
+"Johnstown, PA",Johnstown,PA,18,General,741,426.0,160,38,22,266.0,Manageable
+"Joliet, IL",Joliet,IL,18,General,1376,662.0,464,70,34,198.0,Manageable
+"Jonesboro, AR",Jonesboro,AR,18,General,975,403.0,170,42,17,233.0,Manageable
+"Joplin, MO",Joplin,MO,18,General,1045,507.0,260,51,25,247.0,Manageable
+"Kalamazoo, MI",Kalamazoo,MI,18,General,1462,681.0,473,69,32,208.0,Manageable
+"Kansas City, MO",Kansas City,MO,18,General,6736,2646.0,1761,67,26,885.0,Manageable
+"Kettering, OH",Kettering,OH,18,General,923,412.0,306,74,33,106.0,Manageable
+"Kingsport, TN",Kingsport,TN,18,General,1485,668.0,349,52,24,319.0,Manageable
+"Knoxville, TN",Knoxville,TN,18,General,3193,1198.0,1019,85,32,179.0,High Risk
+"La Crosse, WI",La Crosse,WI,18,General,650,286.0,256,90,39,30.0,High Risk
+"Lafayette, IN",Lafayette,IN,18,General,457,193.0,178,92,39,15.0,High Risk
+"Lafayette, LA",Lafayette,LA,18,General,1716,700.0,430,61,25,270.0,Manageable
+"Lake Charles, LA",Lake Charles,LA,18,General,830,424.0,190,45,23,234.0,Manageable
+"Lakeland, FL",Lakeland,FL,18,General,1046,382.0,292,76,28,90.0,High Risk
+"Lancaster, PA",Lancaster,PA,18,General,1081,468.0,483,103,45,-15.0,Critical
+"Lansing, MI",Lansing,MI,18,General,1444,632.0,506,80,35,126.0,High Risk
+"Las Vegas, NV",Las Vegas,NV,18,General,4165,1088.0,1541,142,37,-453.0,Critical
+"Lawton, OK",Lawton,OK,18,General,733,346.0,138,40,19,208.0,Manageable
+"Lebanon, NH",Lebanon,NH,18,General,939,333.0,297,89,32,36.0,High Risk
+"Lexington, KY",Lexington,KY,18,General,5045,2073.0,1081,52,21,992.0,Manageable
+"Lincoln, NE",Lincoln,NE,18,General,2047,1016.0,418,41,20,598.0,Manageable
+"Little Rock, AR",Little Rock,AR,18,General,4854,2174.0,1109,51,23,1065.0,Manageable
+"Longview, TX",Longview,TX,18,General,224,98.0,147,150,66,-49.0,Critical
+"Los Angeles, CA",Los Angeles,CA,18,General,19492,6594.0,7029,107,36,-435.0,Critical
+"Louisville, KY",Louisville,KY,18,General,4162,1700.0,1257,74,30,443.0,Manageable
+"Lubbock, TX",Lubbock,TX,18,General,1811,922.0,489,53,27,433.0,Manageable
+"Lynchburg, VA",Lynchburg,VA,18,General,1174,309.0,200,65,17,109.0,Manageable
+"Macon, GA",Macon,GA,18,General,2295,865.0,516,60,22,349.0,Manageable
+"Madison, WI",Madison,WI,18,General,2443,838.0,801,96,33,37.0,High Risk
+"Manchester, NH",Manchester,NH,18,General,1603,582.0,650,112,41,-68.0,Critical
+"Manhattan, NY",Manhattan,NY,18,General,14834,3059.0,3747,122,25,-688.0,Critical
+"Marquette, MI",Marquette,MI,18,General,601,276.0,148,54,25,128.0,Manageable
+"Marshfield, WI",Marshfield,WI,18,General,706,281.0,273,97,39,8.0,High Risk
+"Mason City, IA",Mason City,IA,18,General,470,239.0,94,39,20,145.0,Manageable
+"McAllen, TX",McAllen,TX,18,General,1938,849.0,433,51,22,416.0,Manageable
+"Medford, OR",Medford,OR,18,General,855,369.0,330,89,39,39.0,High Risk
+"Melrose Park, IL",Melrose Park,IL,18,General,2902,1122.0,929,83,32,193.0,High Risk
+"Memphis, TN",Memphis,TN,18,General,5054,2045.0,1230,60,24,815.0,Manageable
+"Meridian, MS",Meridian,MS,18,General,1117,445.0,136,31,12,309.0,Manageable
+"Mesa, AZ",Mesa,AZ,18,General,2091,648.0,1026,158,49,-378.0,Critical
+"Metairie, LA",Metairie,LA,18,General,857,406.0,334,82,39,72.0,High Risk
+"Miami, FL",Miami,FL,18,General,9139,2952.0,2482,84,27,470.0,High Risk
+"Milwaukee, WI",Milwaukee,WI,18,General,5263,2207.0,1875,85,36,332.0,High Risk
+"Minneapolis, MN",Minneapolis,MN,18,General,6954,2458.0,2321,94,33,137.0,High Risk
+"Minot, ND",Minot,ND,18,General,916,384.0,101,26,11,283.0,Manageable
+"Missoula, MT",Missoula,MT,18,General,1002,455.0,291,64,29,164.0,Manageable
+"Mobile, AL",Mobile,AL,18,General,2066,695.0,592,85,29,103.0,High Risk
+"Modesto, CA",Modesto,CA,18,General,1478,467.0,612,131,41,-145.0,Critical
+"Monroe, LA",Monroe,LA,18,General,1064,561.0,186,33,17,375.0,Manageable
+"Montgomery, AL",Montgomery,AL,18,General,1225,461.0,326,71,27,135.0,Manageable
+"Morgantown, WV",Morgantown,WV,18,General,1555,499.0,300,60,19,199.0,Manageable
+"Morristown, NJ",Morristown,NJ,18,General,1862,589.0,722,123,39,-133.0,Critical
+"Muncie, IN",Muncie,IN,18,General,377,129.0,118,91,31,11.0,High Risk
+"Munster, IN",Munster,IN,18,General,1500,642.0,217,34,14,425.0,Manageable
+"Muskegon, MI",Muskegon,MI,18,General,501,253.0,192,76,38,61.0,High Risk
+"Napa, CA",Napa,CA,18,General,456,152.0,203,134,45,-51.0,Critical
+"Nashville, TN",Nashville,TN,18,General,7810,2987.0,2055,69,26,932.0,Manageable
+"Neenah, WI",Neenah,WI,18,General,447,262.0,175,67,39,87.0,Manageable
+"New Brunswick, NJ",New Brunswick,NJ,18,General,2177,616.0,762,124,35,-146.0,Critical
+"New Haven, CT",New Haven,CT,18,General,2825,610.0,1073,176,38,-463.0,Critical
+"New Orleans, LA",New Orleans,LA,18,General,2491,869.0,496,57,20,373.0,Manageable
+"Newark, NJ",Newark,NJ,18,General,3636,1033.0,1101,107,30,-68.0,Critical
+"Newport News, VA",Newport News,VA,18,General,905,251.0,407,162,45,-156.0,Critical
+"Norfolk, VA",Norfolk,VA,18,General,2543,782.0,917,117,36,-135.0,Critical
+"Ocala, FL",Ocala,FL,18,General,902,289.0,448,155,50,-159.0,Critical
+"Odessa, TX",Odessa,TX,18,General,1014,543.0,252,46,25,291.0,Manageable
+"Ogden, UT",Ogden,UT,18,General,750,371.0,316,85,42,55.0,High Risk
+"Oklahoma City, OK",Oklahoma City,OK,18,General,5541,2447.0,1347,55,24,1100.0,Manageable
+"Olympia, WA",Olympia,WA,18,General,558,173.0,294,170,53,-121.0,Critical
+"Omaha, NE",Omaha,NE,18,General,4017,1742.0,916,53,23,826.0,Manageable
+"Orange County, CA",Orange County,CA,18,General,5813,2236.0,2388,107,41,-152.0,Critical
+"Orlando, FL",Orlando,FL,18,General,10004,3292.0,2881,88,29,411.0,High Risk
+"Ormond Beach, FL",Ormond Beach,FL,18,General,872,359.0,325,91,37,34.0,High Risk
+"Owensboro, KY",Owensboro,KY,18,General,390,175.0,103,59,26,72.0,Manageable
+"Oxford, MS",Oxford,MS,18,General,835,344.0,106,31,13,238.0,Manageable
+"Paducah, KY",Paducah,KY,18,General,1490,779.0,269,35,18,510.0,Manageable
+"Palm Springs/Rancho Mira, CA",Palm Springs/Rancho Mira,CA,18,General,974,404.0,292,72,30,112.0,Manageable
+"Paterson, NJ",Paterson,NJ,18,General,1164,527.0,282,54,24,245.0,Manageable
+"Pensacola, FL",Pensacola,FL,18,General,2001,755.0,580,77,29,175.0,High Risk
+"Peoria, IL",Peoria,IL,18,General,1725,643.0,431,67,25,212.0,Manageable
+"Petoskey, MI",Petoskey,MI,18,General,476,178.0,133,75,28,45.0,High Risk
+"Philadelphia, PA",Philadelphia,PA,18,General,10697,3634.0,3013,83,28,621.0,High Risk
+"Phoenix, AZ",Phoenix,AZ,18,General,6977,2567.0,2501,97,36,66.0,High Risk
+"Pittsburgh, PA",Pittsburgh,PA,18,General,8133,2738.0,2144,78,26,594.0,High Risk
+"Pontiac, MI",Pontiac,MI,18,General,911,321.0,341,106,37,-20.0,Critical
+"Portland, ME",Portland,ME,18,General,2524,710.0,804,113,32,-94.0,Critical
+"Portland, OR",Portland,OR,18,General,4684,1737.0,2001,115,43,-264.0,Critical
+"Providence, RI",Providence,RI,18,General,2249,690.0,895,130,40,-205.0,Critical
+"Provo, UT",Provo,UT,18,General,941,387.0,383,99,41,4.0,High Risk
+"Pueblo, CO",Pueblo,CO,18,General,615,238.0,128,54,21,110.0,Manageable
+"Raleigh, NC",Raleigh,NC,18,General,3560,1124.0,1492,133,42,-368.0,Critical
+"Rapid City, SD",Rapid City,SD,18,General,878,343.0,159,46,18,184.0,Manageable
+"Reading, PA",Reading,PA,18,General,1329,559.0,427,76,32,132.0,High Risk
+"Redding, CA",Redding,CA,18,General,786,284.0,255,90,32,29.0,High Risk
+"Reno, NV",Reno,NV,18,General,1886,660.0,553,84,29,107.0,High Risk
+"Richmond, VA",Richmond,VA,18,General,4478,1488.0,1273,86,28,215.0,High Risk
+"Ridgewood, NJ",Ridgewood,NJ,18,General,814,275.0,307,112,38,-32.0,Critical
+"Roanoke, VA",Roanoke,VA,18,General,2189,593.0,523,88,24,70.0,High Risk
+"Rochester, MN",Rochester,MN,18,General,1835,594.0,294,49,16,300.0,Manageable
+"Rochester, NY",Rochester,NY,18,General,3766,827.0,944,114,25,-117.0,Critical
+"Rockford, IL",Rockford,IL,18,General,1320,613.0,505,82,38,108.0,High Risk
+"Rome, GA",Rome,GA,18,General,733,229.0,202,88,28,27.0,High Risk
+"Royal Oak, MI",Royal Oak,MI,18,General,2781,858.0,508,59,18,350.0,Manageable
+"Sacramento, CA",Sacramento,CA,18,General,4381,1315.0,1882,143,43,-567.0,Critical
+"Saginaw, MI",Saginaw,MI,18,General,2396,962.0,456,47,19,506.0,Manageable
+"Salem, OR",Salem,OR,18,General,487,154.0,232,151,48,-78.0,Critical
+"Salinas, CA",Salinas,CA,18,General,740,290.0,272,94,37,18.0,High Risk
+"Salisbury, MD",Salisbury,MD,18,General,598,187.0,348,186,58,-161.0,Critical
+"Salt Lake City, UT",Salt Lake City,UT,18,General,3999,1804.0,1386,77,35,418.0,High Risk
+"San Angelo, TX",San Angelo,TX,18,General,584,323.0,115,36,20,208.0,Manageable
+"San Antonio, TX",San Antonio,TX,18,General,6234,2477.0,1966,79,32,511.0,High Risk
+"San Bernardino, CA",San Bernardino,CA,18,General,5691,2125.0,2140,101,38,-15.0,Critical
+"San Diego, CA",San Diego,CA,18,General,6178,1949.0,2688,138,44,-739.0,Critical
+"San Francisco, CA",San Francisco,CA,18,General,3776,1139.0,1149,101,30,-10.0,Critical
+"San Jose, CA",San Jose,CA,18,General,2547,916.0,1300,142,51,-384.0,Critical
+"San Luis Obispo, CA",San Luis Obispo,CA,18,General,390,202.0,196,97,50,6.0,High Risk
+"San Mateo County, CA",San Mateo County,CA,18,General,1555,452.0,604,134,39,-152.0,Critical
+"Santa Barbara, CA",Santa Barbara,CA,18,General,858,246.0,325,132,38,-79.0,Critical
+"Santa Cruz, CA",Santa Cruz,CA,18,General,359,169.0,206,122,57,-37.0,Critical
+"Santa Rosa, CA",Santa Rosa,CA,18,General,1272,306.0,369,121,29,-63.0,Critical
+"Sarasota, FL",Sarasota,FL,18,General,1309,604.0,375,62,29,229.0,Manageable
+"Savannah, GA",Savannah,GA,18,General,2050,650.0,638,98,31,12.0,High Risk
+"Sayre, PA",Sayre,PA,18,General,591,215.0,142,66,24,73.0,Manageable
+"Scranton, PA",Scranton,PA,18,General,782,324.0,236,73,30,88.0,Manageable
+"Seattle, WA",Seattle,WA,18,General,4700,1366.0,2174,159,46,-808.0,Critical
+"Shreveport, LA",Shreveport,LA,18,General,2468,1080.0,484,45,20,596.0,Manageable
+"Sioux City, IA",Sioux City,IA,18,General,909,362.0,179,49,20,183.0,Manageable
+"Sioux Falls, SD",Sioux Falls,SD,18,General,4065,1653.0,552,33,14,1101.0,Manageable
+"Slidell, LA",Slidell,LA,18,General,536,338.0,137,41,26,201.0,Manageable
+"South Bend, IN",South Bend,IN,18,General,1273,551.0,490,89,38,61.0,High Risk
+"Spartanburg, SC",Spartanburg,SC,18,General,809,280.0,275,98,34,5.0,High Risk
+"Spokane, WA",Spokane,WA,18,General,3652,1657.0,1104,67,30,553.0,Manageable
+"Springdale, AR",Springdale,AR,18,General,1144,616.0,394,64,34,222.0,Manageable
+"Springfield, IL",Springfield,IL,18,General,2426,1172.0,587,50,24,585.0,Manageable
+"Springfield, MA",Springfield,MA,18,General,1588,500.0,547,109,34,-47.0,Critical
+"Springfield, MO",Springfield,MO,18,General,2078,819.0,638,78,31,181.0,High Risk
+"St. Cloud, MN",St. Cloud,MN,18,General,898,227.0,184,81,20,43.0,High Risk
+"St. Joseph, MI",St. Joseph,MI,18,General,393,238.0,102,43,26,136.0,Manageable
+"St. Louis, MO",St. Louis,MO,18,General,10187,4326.0,2423,56,24,1903.0,Manageable
+"St. Paul, MN",St. Paul,MN,18,General,1604,582.0,769,132,48,-187.0,Critical
+"St. Petersburg, FL",St. Petersburg,FL,18,General,1424,613.0,331,54,23,282.0,Manageable
+"Stockton, CA",Stockton,CA,18,General,918,329.0,416,126,45,-87.0,Critical
+"Sun City, AZ",Sun City,AZ,18,General,845,364.0,239,66,28,125.0,Manageable
+"Syracuse, NY",Syracuse,NY,18,General,3062,950.0,757,80,25,193.0,High Risk
+"Tacoma, WA",Tacoma,WA,18,General,1388,366.0,576,157,41,-210.0,Critical
+"Takoma Park, MD",Takoma Park,MD,18,General,1181,294.0,703,239,60,-409.0,Severe Deficit
+"Tallahassee, FL",Tallahassee,FL,18,General,2242,603.0,602,100,27,1.0,Critical
+"Tampa, FL",Tampa,FL,18,General,4005,1289.0,1057,82,26,232.0,High Risk
+"Temple, TX",Temple,TX,18,General,985,390.0,363,93,37,27.0,High Risk
+"Terre Haute, IN",Terre Haute,IN,18,General,468,207.0,128,62,27,79.0,Manageable
+"Texarkana, AR",Texarkana,AR,18,General,656,383.0,182,48,28,201.0,Manageable
+"Toledo, OH",Toledo,OH,18,General,2679,1122.0,699,62,26,423.0,Manageable
+"Topeka, KS",Topeka,KS,18,General,1304,594.0,320,54,25,274.0,Manageable
+"Traverse City, MI",Traverse City,MI,18,General,756,293.0,178,61,24,115.0,Manageable
+"Tucson, AZ",Tucson,AZ,18,General,2677,1184.0,898,76,34,286.0,High Risk
+"Tulsa, OK",Tulsa,OK,18,General,4185,1783.0,973,55,23,810.0,Manageable
+"Tupelo, MS",Tupelo,MS,18,General,1634,818.0,280,34,17,538.0,Manageable
+"Tuscaloosa, AL",Tuscaloosa,AL,18,General,1066,297.0,193,65,18,104.0,Manageable
+"Tyler, TX",Tyler,TX,18,General,1338,527.0,402,76,30,125.0,High Risk
+"Urbana, IL",Urbana,IL,18,General,1047,480.0,327,68,31,153.0,Manageable
+"Ventura, CA",Ventura,CA,18,General,1087,278.0,605,218,56,-327.0,Severe Deficit
+"Victoria, TX",Victoria,TX,18,General,574,352.0,106,30,18,246.0,Manageable
+"Waco, TX",Waco,TX,18,General,720,261.0,241,92,33,20.0,High Risk
+"Washington, DC",Washington,DC,18,General,5055,1595.0,1957,123,39,-362.0,Critical
+"Waterloo, IA",Waterloo,IA,18,General,668,340.0,154,45,23,186.0,Manageable
+"Wausau, WI",Wausau,WI,18,General,403,152.0,139,91,34,13.0,High Risk
+"White Plains, NY",White Plains,NY,18,General,2973,597.0,815,137,27,-218.0,Critical
+"Wichita Falls, TX",Wichita Falls,TX,18,General,516,298.0,141,47,27,157.0,Manageable
+"Wichita, KS",Wichita,KS,18,General,4590,2225.0,868,39,19,1357.0,Manageable
+"Wilkes-Barre, PA",Wilkes-Barre,PA,18,General,651,263.0,183,70,28,80.0,Manageable
+"Wilmington, DE",Wilmington,DE,18,General,1845,601.0,576,96,31,25.0,High Risk
+"Wilmington, NC",Wilmington,NC,18,General,1005,251.0,356,142,35,-105.0,Critical
+"Winchester, VA",Winchester,VA,18,General,1051,357.0,320,90,30,37.0,High Risk
+"Winston-Salem, NC",Winston-Salem,NC,18,General,2870,843.0,825,98,29,18.0,High Risk
+"Worcester, MA",Worcester,MA,18,General,1525,425.0,589,139,39,-164.0,Critical
+"Yakima, WA",Yakima,WA,18,General,369,200.0,199,100,54,1.0,Critical
+"York, PA",York,PA,18,General,868,267.0,314,118,36,-47.0,Critical
+"Youngstown, OH",Youngstown,OH,18,General,1555,543.0,459,85,30,84.0,High Risk
+"Abilene, TX",Abilene,TX,6,ICU,127,68.0,139,204,109,-71.0,Severe Deficit
+"Akron, OH",Akron,OH,6,ICU,186,94.0,331,352,178,-237.0,Severe Deficit
+"Alameda County, CA",Alameda County,CA,6,ICU,293,139.0,760,547,259,-621.0,Severe Deficit
+"Albany, GA",Albany,GA,6,ICU,60,27.0,94,348,157,-67.0,Severe Deficit
+"Albany, NY",Albany,NY,6,ICU,425,193.0,903,468,212,-710.0,Severe Deficit
+"Albuquerque, NM",Albuquerque,NM,6,ICU,380,161.0,812,504,214,-651.0,Severe Deficit
+"Alexandria, LA",Alexandria,LA,6,ICU,43,20.0,133,665,309,-113.0,Severe Deficit
+"Allentown, PA",Allentown,PA,6,ICU,334,143.0,587,410,176,-444.0,Severe Deficit
+"Altoona, PA",Altoona,PA,6,ICU,61,27.0,147,544,241,-120.0,Severe Deficit
+"Amarillo, TX",Amarillo,TX,6,ICU,194,79.0,197,249,102,-118.0,Severe Deficit
+"Anchorage, AK",Anchorage,AK,6,ICU,130,55.0,310,564,238,-255.0,Severe Deficit
+"Ann Arbor, MI",Ann Arbor,MI,6,ICU,406,122.0,663,543,163,-541.0,Severe Deficit
+"Appleton, WI",Appleton,WI,6,ICU,72,37.0,154,416,214,-117.0,Severe Deficit
+"Arlington, VA",Arlington,VA,6,ICU,450,173.0,1082,625,240,-909.0,Severe Deficit
+"Asheville, NC",Asheville,NC,6,ICU,232,76.0,354,466,153,-278.0,Severe Deficit
+"Atlanta, GA",Atlanta,GA,6,ICU,1621,436.0,2901,665,179,-2465.0,Severe Deficit
+"Augusta, GA",Augusta,GA,6,ICU,349,106.0,324,306,93,-218.0,Severe Deficit
+"Aurora, IL",Aurora,IL,6,ICU,55,25.0,139,556,253,-114.0,Severe Deficit
+"Austin, TX",Austin,TX,6,ICU,393,161.0,859,534,219,-698.0,Severe Deficit
+"Bakersfield, CA",Bakersfield,CA,6,ICU,191,88.0,482,548,252,-394.0,Severe Deficit
+"Baltimore, MD",Baltimore,MD,6,ICU,844,303.0,1198,395,142,-895.0,Severe Deficit
+"Bangor, ME",Bangor,ME,6,ICU,100,28.0,200,714,200,-172.0,Severe Deficit
+"Baton Rouge, LA",Baton Rouge,LA,6,ICU,249,119.0,436,366,175,-317.0,Severe Deficit
+"Beaumont, TX",Beaumont,TX,6,ICU,114,43.0,214,498,188,-171.0,Severe Deficit
+"Bend, OR",Bend,OR,6,ICU,38,17.0,120,706,316,-103.0,Severe Deficit
+"Billings, MT",Billings,MT,6,ICU,148,65.0,288,443,195,-223.0,Severe Deficit
+"Binghamton, NY",Binghamton,NY,6,ICU,54,17.0,178,1047,330,-161.0,Severe Deficit
+"Birmingham, AL",Birmingham,AL,6,ICU,991,342.0,1074,314,108,-732.0,Severe Deficit
+"Bismarck, ND",Bismarck,ND,6,ICU,80,43.0,111,258,139,-68.0,Severe Deficit
+"Bloomington, IL",Bloomington,IL,6,ICU,35,10.0,93,930,266,-83.0,Severe Deficit
+"Blue Island, IL",Blue Island,IL,6,ICU,308,118.0,404,342,131,-286.0,Severe Deficit
+"Boise, ID",Boise,ID,6,ICU,186,95.0,419,441,225,-324.0,Severe Deficit
+"Boston, MA",Boston,MA,6,ICU,1157,438.0,2407,550,208,-1969.0,Severe Deficit
+"Boulder, CO",Boulder,CO,6,ICU,90,43.0,154,358,171,-111.0,Severe Deficit
+"Bradenton, FL",Bradenton,FL,6,ICU,104,49.0,178,363,171,-129.0,Severe Deficit
+"Bridgeport, CT",Bridgeport,CT,6,ICU,132,65.0,321,494,243,-256.0,Severe Deficit
+"Bronx, NY",Bronx,NY,6,ICU,282,115.0,629,547,223,-514.0,Severe Deficit
+"Bryan, TX",Bryan,TX,6,ICU,64,34.0,130,382,203,-96.0,Severe Deficit
+"Buffalo, NY",Buffalo,NY,6,ICU,323,95.0,666,701,206,-571.0,Severe Deficit
+"Burlington, VT",Burlington,VT,6,ICU,117,65.0,314,483,268,-249.0,Severe Deficit
+"Camden, NJ",Camden,NJ,6,ICU,701,293.0,1357,463,194,-1064.0,Severe Deficit
+"Canton, OH",Canton,OH,6,ICU,209,97.0,307,316,147,-210.0,Severe Deficit
+"Cape Girardeau, MO",Cape Girardeau,MO,6,ICU,80,43.0,125,291,156,-82.0,Severe Deficit
+"Casper, WY",Casper,WY,6,ICU,32,20.0,93,465,291,-73.0,Severe Deficit
+"Cedar Rapids, IA",Cedar Rapids,IA,6,ICU,44,22.0,142,645,323,-120.0,Severe Deficit
+"Charleston, SC",Charleston,SC,6,ICU,329,101.0,558,552,170,-457.0,Severe Deficit
+"Charleston, WV",Charleston,WV,6,ICU,284,97.0,407,420,143,-310.0,Severe Deficit
+"Charlotte, NC",Charlotte,NC,6,ICU,770,249.0,1187,477,154,-938.0,Severe Deficit
+"Charlottesville, VA",Charlottesville,VA,6,ICU,155,35.0,291,831,188,-256.0,Severe Deficit
+"Chattanooga, TN",Chattanooga,TN,6,ICU,247,59.0,346,586,140,-287.0,Severe Deficit
+"Chicago, IL",Chicago,IL,6,ICU,912,312.0,1169,375,128,-857.0,Severe Deficit
+"Chico, CA",Chico,CA,6,ICU,51,23.0,148,643,290,-125.0,Severe Deficit
+"Cincinnati, OH",Cincinnati,OH,6,ICU,567,185.0,770,416,136,-585.0,Severe Deficit
+"Clearwater, FL",Clearwater,FL,6,ICU,160,44.0,288,655,180,-244.0,Severe Deficit
+"Cleveland, OH",Cleveland,OH,6,ICU,885,306.0,984,322,111,-678.0,Severe Deficit
+"Colorado Springs, CO",Colorado Springs,CO,6,ICU,149,62.0,396,639,266,-334.0,Severe Deficit
+"Columbia, MO",Columbia,MO,6,ICU,199,77.0,338,439,170,-261.0,Severe Deficit
+"Columbia, SC",Columbia,SC,6,ICU,398,151.0,584,387,147,-433.0,Severe Deficit
+"Columbus, GA",Columbus,GA,6,ICU,75,33.0,164,497,219,-131.0,Severe Deficit
+"Columbus, OH",Columbus,OH,6,ICU,679,235.0,1423,606,210,-1188.0,Severe Deficit
+"Contra Costa County, CA",Contra Costa County,CA,6,ICU,203,81.0,502,620,247,-421.0,Severe Deficit
+"Corpus Christi, TX",Corpus Christi,TX,6,ICU,167,38.0,262,689,157,-224.0,Severe Deficit
+"Covington, KY",Covington,KY,6,ICU,93,39.0,192,492,206,-153.0,Severe Deficit
+"Dallas, TX",Dallas,TX,6,ICU,1292,450.0,2237,497,173,-1787.0,Severe Deficit
+"Danville, PA",Danville,PA,6,ICU,171,33.0,292,885,171,-259.0,Severe Deficit
+"Davenport, IA",Davenport,IA,6,ICU,139,66.0,235,356,169,-169.0,Severe Deficit
+"Dayton, OH",Dayton,OH,6,ICU,294,89.0,504,566,171,-415.0,Severe Deficit
+"Dearborn, MI",Dearborn,MI,6,ICU,188,95.0,230,242,122,-135.0,Severe Deficit
+"Denver, CO",Denver,CO,6,ICU,843,325.0,1374,423,163,-1049.0,Severe Deficit
+"Des Moines, IA",Des Moines,IA,6,ICU,173,76.0,520,684,301,-444.0,Severe Deficit
+"Detroit, MI",Detroit,MI,6,ICU,509,163.0,786,482,154,-623.0,Severe Deficit
+"Dothan, AL",Dothan,AL,6,ICU,108,33.0,179,542,166,-146.0,Severe Deficit
+"Dubuque, IA",Dubuque,IA,6,ICU,18,8.0,78,975,433,-70.0,Severe Deficit
+"Duluth, MN",Duluth,MN,6,ICU,217,73.0,170,233,78,-97.0,Severe Deficit
+"Durham, NC",Durham,NC,6,ICU,790,241.0,663,275,84,-422.0,Severe Deficit
+"East Long Island, NY",East Long Island,NY,6,ICU,928,235.0,2287,973,246,-2052.0,Severe Deficit
+"El Paso, TX",El Paso,TX,6,ICU,274,51.0,492,965,180,-441.0,Severe Deficit
+"Elgin, IL",Elgin,IL,6,ICU,142,67.0,355,530,250,-288.0,Severe Deficit
+"Elmira, NY",Elmira,NY,6,ICU,94,14.0,158,1129,168,-144.0,Severe Deficit
+"Elyria, OH",Elyria,OH,6,ICU,63,21.0,123,586,195,-102.0,Severe Deficit
+"Erie, PA",Erie,PA,6,ICU,184,88.0,348,395,189,-260.0,Severe Deficit
+"Eugene, OR",Eugene,OR,6,ICU,138,64.0,375,586,272,-311.0,Severe Deficit
+"Evanston, IL",Evanston,IL,6,ICU,332,137.0,441,322,133,-304.0,Severe Deficit
+"Evansville, IN",Evansville,IN,6,ICU,328,157.0,324,206,99,-167.0,Severe Deficit
+"Everett, WA",Everett,WA,6,ICU,83,26.0,324,1246,390,-298.0,Severe Deficit
+"Fargo/Moorhead MN, ND",Fargo/Moorhead MN,ND,6,ICU,180,48.0,262,546,146,-214.0,Severe Deficit
+"Flint, MI",Flint,MI,6,ICU,161,58.0,259,447,161,-201.0,Severe Deficit
+"Florence, SC",Florence,SC,6,ICU,224,79.0,176,223,79,-97.0,Severe Deficit
+"Fort Collins, CO",Fort Collins,CO,6,ICU,31,14.0,167,1193,539,-153.0,Severe Deficit
+"Fort Lauderdale, FL",Fort Lauderdale,FL,6,ICU,908,292.0,1526,523,168,-1234.0,Severe Deficit
+"Fort Myers, FL",Fort Myers,FL,6,ICU,268,97.0,744,767,278,-647.0,Severe Deficit
+"Fort Smith, AR",Fort Smith,AR,6,ICU,87,55.0,173,315,199,-118.0,Severe Deficit
+"Fort Wayne, IN",Fort Wayne,IN,6,ICU,376,143.0,393,275,105,-250.0,Severe Deficit
+"Fort Worth, TX",Fort Worth,TX,6,ICU,501,187.0,1016,543,203,-829.0,Severe Deficit
+"Fresno, CA",Fresno,CA,6,ICU,205,77.0,530,688,259,-453.0,Severe Deficit
+"Gainesville, FL",Gainesville,FL,6,ICU,303,88.0,282,320,93,-194.0,Severe Deficit
+"Gary, IN",Gary,IN,6,ICU,179,95.0,237,249,132,-142.0,Severe Deficit
+"Grand Forks, ND",Grand Forks,ND,6,ICU,31,18.0,78,433,252,-60.0,Severe Deficit
+"Grand Junction, CO",Grand Junction,CO,6,ICU,75,33.0,165,500,220,-132.0,Severe Deficit
+"Grand Rapids, MI",Grand Rapids,MI,6,ICU,236,86.0,553,643,234,-467.0,Severe Deficit
+"Great Falls, MT",Great Falls,MT,6,ICU,50,27.0,71,263,142,-44.0,Severe Deficit
+"Greeley, CO",Greeley,CO,6,ICU,79,28.0,175,625,222,-147.0,Severe Deficit
+"Green Bay, WI",Green Bay,WI,6,ICU,112,43.0,247,574,221,-204.0,Severe Deficit
+"Greensboro, NC",Greensboro,NC,6,ICU,135,47.0,304,647,225,-257.0,Severe Deficit
+"Greenville, NC",Greenville,NC,6,ICU,339,115.0,409,356,121,-294.0,Severe Deficit
+"Greenville, SC",Greenville,SC,6,ICU,282,41.0,450,1098,160,-409.0,Severe Deficit
+"Gulfport, MS",Gulfport,MS,6,ICU,80,40.0,94,235,118,-54.0,Severe Deficit
+"Hackensack, NJ",Hackensack,NJ,6,ICU,175,98.0,625,638,357,-527.0,Severe Deficit
+"Harlingen, TX",Harlingen,TX,6,ICU,120,44.0,247,561,206,-203.0,Severe Deficit
+"Harrisburg, PA",Harrisburg,PA,6,ICU,211,61.0,508,833,241,-447.0,Severe Deficit
+"Hartford, CT",Hartford,CT,6,ICU,323,115.0,724,630,224,-609.0,Severe Deficit
+"Hattiesburg, MS",Hattiesburg,MS,6,ICU,85,30.0,143,477,168,-113.0,Severe Deficit
+"Hickory, NC",Hickory,NC,6,ICU,64,25.0,141,564,220,-116.0,Severe Deficit
+"Hinsdale, IL",Hinsdale,IL,6,ICU,172,89.0,226,254,131,-137.0,Severe Deficit
+"Honolulu, HI",Honolulu,HI,6,ICU,219,73.0,679,930,310,-606.0,Severe Deficit
+"Houma, LA",Houma,LA,6,ICU,65,32.0,122,381,188,-90.0,Severe Deficit
+"Houston, TX",Houston,TX,6,ICU,1790,652.0,3004,461,168,-2352.0,Severe Deficit
+"Hudson, FL",Hudson,FL,6,ICU,160,45.0,237,527,148,-192.0,Severe Deficit
+"Huntington, WV",Huntington,WV,6,ICU,162,64.0,171,267,106,-107.0,Severe Deficit
+"Huntsville, AL",Huntsville,AL,6,ICU,248,59.0,304,515,123,-245.0,Severe Deficit
+"Idaho Falls, ID",Idaho Falls,ID,6,ICU,44,24.0,99,413,225,-75.0,Severe Deficit
+"Indianapolis, IN",Indianapolis,IN,6,ICU,1081,403.0,1331,330,123,-928.0,Severe Deficit
+"Iowa City, IA",Iowa City,IA,6,ICU,147,64.0,166,259,113,-102.0,Severe Deficit
+"Jackson, MS",Jackson,MS,6,ICU,406,149.0,473,317,117,-324.0,Severe Deficit
+"Jackson, TN",Jackson,TN,6,ICU,115,57.0,158,277,137,-101.0,Severe Deficit
+"Jacksonville, FL",Jacksonville,FL,6,ICU,618,183.0,798,436,129,-615.0,Severe Deficit
+"Johnson City, TN",Johnson City,TN,6,ICU,94,39.0,144,369,153,-105.0,Severe Deficit
+"Johnstown, PA",Johnstown,PA,6,ICU,44,25.0,109,436,248,-84.0,Severe Deficit
+"Joliet, IL",Joliet,IL,6,ICU,149,53.0,303,572,203,-250.0,Severe Deficit
+"Jonesboro, AR",Jonesboro,AR,6,ICU,76,23.0,113,491,149,-90.0,Severe Deficit
+"Joplin, MO",Joplin,MO,6,ICU,124,71.0,175,246,141,-104.0,Severe Deficit
+"Kalamazoo, MI",Kalamazoo,MI,6,ICU,139,21.0,314,1495,226,-293.0,Severe Deficit
+"Kansas City, MO",Kansas City,MO,6,ICU,795,286.0,1157,405,146,-871.0,Severe Deficit
+"Kettering, OH",Kettering,OH,6,ICU,138,42.0,205,488,149,-163.0,Severe Deficit
+"Kingsport, TN",Kingsport,TN,6,ICU,185,75.0,237,316,128,-162.0,Severe Deficit
+"Knoxville, TN",Knoxville,TN,6,ICU,299,74.0,684,924,229,-610.0,Severe Deficit
+"La Crosse, WI",La Crosse,WI,6,ICU,78,44.0,171,389,219,-127.0,Severe Deficit
+"Lafayette, IN",Lafayette,IN,6,ICU,34,14.0,115,821,338,-101.0,Severe Deficit
+"Lafayette, LA",Lafayette,LA,6,ICU,188,87.0,282,324,150,-195.0,Severe Deficit
+"Lake Charles, LA",Lake Charles,LA,6,ICU,81,44.0,124,282,153,-80.0,Severe Deficit
+"Lakeland, FL",Lakeland,FL,6,ICU,103,57.0,197,346,191,-140.0,Severe Deficit
+"Lancaster, PA",Lancaster,PA,6,ICU,98,40.0,322,805,329,-282.0,Severe Deficit
+"Lansing, MI",Lansing,MI,6,ICU,240,115.0,332,289,138,-217.0,Severe Deficit
+"Las Vegas, NV",Las Vegas,NV,6,ICU,761,162.0,1014,626,133,-852.0,Severe Deficit
+"Lawton, OK",Lawton,OK,6,ICU,76,32.0,91,284,120,-59.0,Severe Deficit
+"Lebanon, NH",Lebanon,NH,6,ICU,105,56.0,201,359,191,-145.0,Severe Deficit
+"Lexington, KY",Lexington,KY,6,ICU,579,172.0,713,415,123,-541.0,Severe Deficit
+"Lincoln, NE",Lincoln,NE,6,ICU,116,33.0,277,839,239,-244.0,Severe Deficit
+"Little Rock, AR",Little Rock,AR,6,ICU,520,177.0,739,418,142,-562.0,Severe Deficit
+"Longview, TX",Longview,TX,6,ICU,45,21.0,98,467,218,-77.0,Severe Deficit
+"Los Angeles, CA",Los Angeles,CA,6,ICU,2415,942.0,4553,483,189,-3611.0,Severe Deficit
+"Louisville, KY",Louisville,KY,6,ICU,506,165.0,831,504,164,-666.0,Severe Deficit
+"Lubbock, TX",Lubbock,TX,6,ICU,298,85.0,318,374,107,-233.0,Severe Deficit
+"Lynchburg, VA",Lynchburg,VA,6,ICU,55,20.0,135,675,245,-115.0,Severe Deficit
+"Macon, GA",Macon,GA,6,ICU,240,57.0,341,598,142,-284.0,Severe Deficit
+"Madison, WI",Madison,WI,6,ICU,267,121.0,527,436,197,-406.0,Severe Deficit
+"Manchester, NH",Manchester,NH,6,ICU,137,53.0,430,811,314,-377.0,Severe Deficit
+"Manhattan, NY",Manhattan,NY,6,ICU,1427,616.0,2445,397,171,-1829.0,Severe Deficit
+"Marquette, MI",Marquette,MI,6,ICU,47,18.0,100,556,213,-82.0,Severe Deficit
+"Marshfield, WI",Marshfield,WI,6,ICU,68,34.0,185,544,272,-151.0,Severe Deficit
+"Mason City, IA",Mason City,IA,6,ICU,18,6.0,64,1067,356,-58.0,Severe Deficit
+"McAllen, TX",McAllen,TX,6,ICU,350,133.0,279,210,80,-146.0,Severe Deficit
+"Medford, OR",Medford,OR,6,ICU,72,25.0,227,908,315,-202.0,Severe Deficit
+"Melrose Park, IL",Melrose Park,IL,6,ICU,334,137.0,608,444,182,-471.0,Severe Deficit
+"Memphis, TN",Memphis,TN,6,ICU,543,139.0,806,580,148,-667.0,Severe Deficit
+"Meridian, MS",Meridian,MS,6,ICU,57,19.0,91,479,160,-72.0,Severe Deficit
+"Mesa, AZ",Mesa,AZ,6,ICU,291,108.0,675,625,232,-567.0,Severe Deficit
+"Metairie, LA",Metairie,LA,6,ICU,111,44.0,222,505,200,-178.0,Severe Deficit
+"Miami, FL",Miami,FL,6,ICU,981,280.0,1636,584,167,-1356.0,Severe Deficit
+"Milwaukee, WI",Milwaukee,WI,6,ICU,818,323.0,1230,381,150,-907.0,Severe Deficit
+"Minneapolis, MN",Minneapolis,MN,6,ICU,612,238.0,1525,641,249,-1287.0,Severe Deficit
+"Minot, ND",Minot,ND,6,ICU,19,9.0,66,733,347,-57.0,Severe Deficit
+"Missoula, MT",Missoula,MT,6,ICU,79,39.0,196,503,248,-157.0,Severe Deficit
+"Mobile, AL",Mobile,AL,6,ICU,282,101.0,394,390,140,-293.0,Severe Deficit
+"Modesto, CA",Modesto,CA,6,ICU,118,44.0,400,909,339,-356.0,Severe Deficit
+"Monroe, LA",Monroe,LA,6,ICU,102,36.0,123,342,121,-87.0,Severe Deficit
+"Montgomery, AL",Montgomery,AL,6,ICU,131,61.0,215,352,164,-154.0,Severe Deficit
+"Morgantown, WV",Morgantown,WV,6,ICU,155,40.0,200,500,129,-160.0,Severe Deficit
+"Morristown, NJ",Morristown,NJ,6,ICU,147,54.0,478,885,325,-424.0,Severe Deficit
+"Muncie, IN",Muncie,IN,6,ICU,36,8.0,79,988,219,-71.0,Severe Deficit
+"Munster, IN",Munster,IN,6,ICU,105,42.0,143,340,136,-101.0,Severe Deficit
+"Muskegon, MI",Muskegon,MI,6,ICU,57,40.0,128,320,225,-88.0,Severe Deficit
+"Napa, CA",Napa,CA,6,ICU,70,41.0,137,334,196,-96.0,Severe Deficit
+"Nashville, TN",Nashville,TN,6,ICU,1118,317.0,1346,425,120,-1029.0,Severe Deficit
+"Neenah, WI",Neenah,WI,6,ICU,46,25.0,116,464,252,-91.0,Severe Deficit
+"New Brunswick, NJ",New Brunswick,NJ,6,ICU,213,126.0,499,396,234,-373.0,Severe Deficit
+"New Haven, CT",New Haven,CT,6,ICU,286,118.0,713,604,249,-595.0,Severe Deficit
+"New Orleans, LA",New Orleans,LA,6,ICU,313,77.0,322,418,103,-245.0,Severe Deficit
+"Newark, NJ",Newark,NJ,6,ICU,403,195.0,713,366,177,-518.0,Severe Deficit
+"Newport News, VA",Newport News,VA,6,ICU,145,45.0,269,598,186,-224.0,Severe Deficit
+"Norfolk, VA",Norfolk,VA,6,ICU,276,82.0,597,728,216,-515.0,Severe Deficit
+"Ocala, FL",Ocala,FL,6,ICU,150,51.0,328,643,219,-277.0,Severe Deficit
+"Odessa, TX",Odessa,TX,6,ICU,101,38.0,163,429,161,-125.0,Severe Deficit
+"Ogden, UT",Ogden,UT,6,ICU,110,42.0,203,483,185,-161.0,Severe Deficit
+"Oklahoma City, OK",Oklahoma City,OK,6,ICU,582,225.0,886,394,152,-661.0,Severe Deficit
+"Olympia, WA",Olympia,WA,6,ICU,84,25.0,197,788,235,-172.0,Severe Deficit
+"Omaha, NE",Omaha,NE,6,ICU,449,184.0,604,328,135,-420.0,Severe Deficit
+"Orange County, CA",Orange County,CA,6,ICU,690,293.0,1556,531,226,-1263.0,Severe Deficit
+"Orlando, FL",Orlando,FL,6,ICU,1284,448.0,1937,432,151,-1489.0,Severe Deficit
+"Ormond Beach, FL",Ormond Beach,FL,6,ICU,158,63.0,229,363,145,-166.0,Severe Deficit
+"Owensboro, KY",Owensboro,KY,6,ICU,36,14.0,69,493,192,-55.0,Severe Deficit
+"Oxford, MS",Oxford,MS,6,ICU,29,15.0,69,460,238,-54.0,Severe Deficit
+"Paducah, KY",Paducah,KY,6,ICU,117,57.0,182,319,156,-125.0,Severe Deficit
+"Palm Springs/Rancho Mira, CA",Palm Springs/Rancho Mira,CA,6,ICU,69,23.0,204,887,296,-181.0,Severe Deficit
+"Paterson, NJ",Paterson,NJ,6,ICU,84,12.0,186,1550,221,-174.0,Severe Deficit
+"Pensacola, FL",Pensacola,FL,6,ICU,230,91.0,385,423,167,-294.0,Severe Deficit
+"Peoria, IL",Peoria,IL,6,ICU,156,71.0,290,408,186,-219.0,Severe Deficit
+"Petoskey, MI",Petoskey,MI,6,ICU,68,22.0,91,414,134,-69.0,Severe Deficit
+"Philadelphia, PA",Philadelphia,PA,6,ICU,1257,546.0,1984,363,158,-1438.0,Severe Deficit
+"Phoenix, AZ",Phoenix,AZ,6,ICU,957,416.0,1649,396,172,-1233.0,Severe Deficit
+"Pittsburgh, PA",Pittsburgh,PA,6,ICU,1079,420.0,1445,344,134,-1025.0,Severe Deficit
+"Pontiac, MI",Pontiac,MI,6,ICU,95,49.0,224,457,236,-175.0,Severe Deficit
+"Portland, ME",Portland,ME,6,ICU,209,92.0,539,586,258,-447.0,Severe Deficit
+"Portland, OR",Portland,OR,6,ICU,661,278.0,1315,473,199,-1037.0,Severe Deficit
+"Providence, RI",Providence,RI,6,ICU,293,82.0,591,721,202,-509.0,Severe Deficit
+"Provo, UT",Provo,UT,6,ICU,122,52.0,242,465,198,-190.0,Severe Deficit
+"Pueblo, CO",Pueblo,CO,6,ICU,28,7.0,86,1229,307,-79.0,Severe Deficit
+"Raleigh, NC",Raleigh,NC,6,ICU,375,160.0,968,605,258,-808.0,Severe Deficit
+"Rapid City, SD",Rapid City,SD,6,ICU,46,20.0,106,530,230,-86.0,Severe Deficit
+"Reading, PA",Reading,PA,6,ICU,99,50.0,285,570,288,-235.0,Severe Deficit
+"Redding, CA",Redding,CA,6,ICU,109,58.0,172,297,158,-114.0,Severe Deficit
+"Reno, NV",Reno,NV,6,ICU,406,128.0,369,288,91,-241.0,Severe Deficit
+"Richmond, VA",Richmond,VA,6,ICU,465,144.0,837,581,180,-693.0,Severe Deficit
+"Ridgewood, NJ",Ridgewood,NJ,6,ICU,83,35.0,202,577,243,-167.0,Severe Deficit
+"Roanoke, VA",Roanoke,VA,6,ICU,272,113.0,351,311,129,-238.0,Severe Deficit
+"Rochester, MN",Rochester,MN,6,ICU,240,90.0,197,219,82,-107.0,Severe Deficit
+"Rochester, NY",Rochester,NY,6,ICU,289,87.0,626,720,217,-539.0,Severe Deficit
+"Rockford, IL",Rockford,IL,6,ICU,199,96.0,337,351,169,-241.0,Severe Deficit
+"Rome, GA",Rome,GA,6,ICU,74,16.0,134,838,181,-118.0,Severe Deficit
+"Royal Oak, MI",Royal Oak,MI,6,ICU,324,97.0,338,348,104,-241.0,Severe Deficit
+"Sacramento, CA",Sacramento,CA,6,ICU,616,224.0,1242,554,202,-1018.0,Severe Deficit
+"Saginaw, MI",Saginaw,MI,6,ICU,208,63.0,311,494,150,-248.0,Severe Deficit
+"Salem, OR",Salem,OR,6,ICU,64,10.0,153,1530,239,-143.0,Severe Deficit
+"Salinas, CA",Salinas,CA,6,ICU,70,37.0,177,478,253,-140.0,Severe Deficit
+"Salisbury, MD",Salisbury,MD,6,ICU,59,26.0,239,919,405,-213.0,Severe Deficit
+"Salt Lake City, UT",Salt Lake City,UT,6,ICU,526,277.0,898,324,171,-621.0,Severe Deficit
+"San Angelo, TX",San Angelo,TX,6,ICU,35,17.0,76,447,217,-59.0,Severe Deficit
+"San Antonio, TX",San Antonio,TX,6,ICU,747,216.0,1281,593,171,-1065.0,Severe Deficit
+"San Bernardino, CA",San Bernardino,CA,6,ICU,690,231.0,1379,597,200,-1148.0,Severe Deficit
+"San Diego, CA",San Diego,CA,6,ICU,802,358.0,1746,488,218,-1388.0,Severe Deficit
+"San Francisco, CA",San Francisco,CA,6,ICU,439,203.0,755,372,172,-552.0,Severe Deficit
+"San Jose, CA",San Jose,CA,6,ICU,341,146.0,842,577,247,-696.0,Severe Deficit
+"San Luis Obispo, CA",San Luis Obispo,CA,6,ICU,54,33.0,131,397,243,-98.0,Severe Deficit
+"San Mateo County, CA",San Mateo County,CA,6,ICU,198,88.0,398,452,201,-310.0,Severe Deficit
+"Santa Barbara, CA",Santa Barbara,CA,6,ICU,82,35.0,214,611,261,-179.0,Severe Deficit
+"Santa Cruz, CA",Santa Cruz,CA,6,ICU,22,6.0,134,2233,609,-128.0,Severe Deficit
+"Santa Rosa, CA",Santa Rosa,CA,6,ICU,93,45.0,247,549,266,-202.0,Severe Deficit
+"Sarasota, FL",Sarasota,FL,6,ICU,159,77.0,275,357,173,-198.0,Severe Deficit
+"Savannah, GA",Savannah,GA,6,ICU,163,55.0,422,767,259,-367.0,Severe Deficit
+"Sayre, PA",Sayre,PA,6,ICU,62,28.0,96,343,155,-68.0,Severe Deficit
+"Scranton, PA",Scranton,PA,6,ICU,65,31.0,160,516,246,-129.0,Severe Deficit
+"Seattle, WA",Seattle,WA,6,ICU,651,209.0,1419,679,218,-1210.0,Severe Deficit
+"Shreveport, LA",Shreveport,LA,6,ICU,283,111.0,321,289,113,-210.0,Severe Deficit
+"Sioux City, IA",Sioux City,IA,6,ICU,59,23.0,119,517,202,-96.0,Severe Deficit
+"Sioux Falls, SD",Sioux Falls,SD,6,ICU,103,52.0,368,708,357,-316.0,Severe Deficit
+"Slidell, LA",Slidell,LA,6,ICU,137,70.0,92,131,67,-22.0,Critical
+"South Bend, IN",South Bend,IN,6,ICU,148,70.0,325,464,220,-255.0,Severe Deficit
+"Spartanburg, SC",Spartanburg,SC,6,ICU,125,65.0,184,283,147,-119.0,Severe Deficit
+"Spokane, WA",Spokane,WA,6,ICU,355,134.0,734,548,207,-600.0,Severe Deficit
+"Springdale, AR",Springdale,AR,6,ICU,135,73.0,257,352,190,-184.0,Severe Deficit
+"Springfield, IL",Springfield,IL,6,ICU,213,79.0,395,500,185,-316.0,Severe Deficit
+"Springfield, MA",Springfield,MA,6,ICU,195,73.0,363,497,186,-290.0,Severe Deficit
+"Springfield, MO",Springfield,MO,6,ICU,226,67.0,432,645,191,-365.0,Severe Deficit
+"St. Cloud, MN",St. Cloud,MN,6,ICU,45,16.0,121,756,269,-105.0,Severe Deficit
+"St. Joseph, MI",St. Joseph,MI,6,ICU,20,9.0,69,767,345,-60.0,Severe Deficit
+"St. Louis, MO",St. Louis,MO,6,ICU,1180,547.0,1604,293,136,-1057.0,Severe Deficit
+"St. Paul, MN",St. Paul,MN,6,ICU,183,48.0,502,1046,274,-454.0,Severe Deficit
+"St. Petersburg, FL",St. Petersburg,FL,6,ICU,139,33.0,225,682,162,-192.0,Severe Deficit
+"Stockton, CA",Stockton,CA,6,ICU,121,41.0,270,659,223,-229.0,Severe Deficit
+"Sun City, AZ",Sun City,AZ,6,ICU,119,81.0,177,219,149,-96.0,Severe Deficit
+"Syracuse, NY",Syracuse,NY,6,ICU,243,77.0,501,651,206,-424.0,Severe Deficit
+"Tacoma, WA",Tacoma,WA,6,ICU,197,62.0,375,605,190,-313.0,Severe Deficit
+"Takoma Park, MD",Takoma Park,MD,6,ICU,150,48.0,454,946,303,-406.0,Severe Deficit
+"Tallahassee, FL",Tallahassee,FL,6,ICU,193,50.0,393,786,204,-343.0,Severe Deficit
+"Tampa, FL",Tampa,FL,6,ICU,515,165.0,695,421,135,-530.0,Severe Deficit
+"Temple, TX",Temple,TX,6,ICU,162,50.0,233,466,144,-183.0,Severe Deficit
+"Terre Haute, IN",Terre Haute,IN,6,ICU,64,37.0,85,230,133,-48.0,Severe Deficit
+"Texarkana, AR",Texarkana,AR,6,ICU,90,62.0,122,197,136,-60.0,Critical
+"Toledo, OH",Toledo,OH,6,ICU,456,179.0,463,259,102,-284.0,Severe Deficit
+"Topeka, KS",Topeka,KS,6,ICU,112,49.0,211,431,188,-162.0,Severe Deficit
+"Traverse City, MI",Traverse City,MI,6,ICU,26,7.0,123,1757,473,-116.0,Severe Deficit
+"Tucson, AZ",Tucson,AZ,6,ICU,335,161.0,607,377,181,-446.0,Severe Deficit
+"Tulsa, OK",Tulsa,OK,6,ICU,486,159.0,644,405,133,-485.0,Severe Deficit
+"Tupelo, MS",Tupelo,MS,6,ICU,104,61.0,185,303,178,-124.0,Severe Deficit
+"Tuscaloosa, AL",Tuscaloosa,AL,6,ICU,143,37.0,126,341,88,-89.0,Severe Deficit
+"Tyler, TX",Tyler,TX,6,ICU,224,127.0,270,213,121,-143.0,Severe Deficit
+"Urbana, IL",Urbana,IL,6,ICU,99,54.0,216,400,218,-162.0,Severe Deficit
+"Ventura, CA",Ventura,CA,6,ICU,163,94.0,397,422,244,-303.0,Severe Deficit
+"Victoria, TX",Victoria,TX,6,ICU,46,18.0,71,394,154,-53.0,Severe Deficit
+"Waco, TX",Waco,TX,6,ICU,60,24.0,160,667,267,-136.0,Severe Deficit
+"Washington, DC",Washington,DC,6,ICU,601,218.0,1277,586,212,-1059.0,Severe Deficit
+"Waterloo, IA",Waterloo,IA,6,ICU,36,19.0,103,542,286,-84.0,Severe Deficit
+"Wausau, WI",Wausau,WI,6,ICU,72,45.0,94,209,131,-49.0,Severe Deficit
+"White Plains, NY",White Plains,NY,6,ICU,243,137.0,539,393,222,-402.0,Severe Deficit
+"Wichita Falls, TX",Wichita Falls,TX,6,ICU,24,8.0,94,1175,392,-86.0,Severe Deficit
+"Wichita, KS",Wichita,KS,6,ICU,442,202.0,578,286,131,-376.0,Severe Deficit
+"Wilkes-Barre, PA",Wilkes-Barre,PA,6,ICU,102,24.0,124,517,122,-100.0,Severe Deficit
+"Wilmington, DE",Wilmington,DE,6,ICU,237,62.0,379,611,160,-317.0,Severe Deficit
+"Wilmington, NC",Wilmington,NC,6,ICU,90,17.0,240,1412,267,-223.0,Severe Deficit
+"Winchester, VA",Winchester,VA,6,ICU,84,22.0,213,968,254,-191.0,Severe Deficit
+"Winston-Salem, NC",Winston-Salem,NC,6,ICU,499,40.0,552,1380,111,-512.0,Severe Deficit
+"Worcester, MA",Worcester,MA,6,ICU,169,43.0,387,900,229,-344.0,Severe Deficit
+"Yakima, WA",Yakima,WA,6,ICU,58,33.0,131,397,226,-98.0,Severe Deficit
+"York, PA",York,PA,6,ICU,79,8.0,210,2625,266,-202.0,Severe Deficit
+"Youngstown, OH",Youngstown,OH,6,ICU,158,66.0,312,473,197,-246.0,Severe Deficit
+"Abilene, TX",Abilene,TX,12,ICU,127,68.0,70,103,55,-2.0,Critical
+"Akron, OH",Akron,OH,12,ICU,186,94.0,165,176,89,-71.0,Critical
+"Alameda County, CA",Alameda County,CA,12,ICU,293,139.0,380,273,130,-241.0,Severe Deficit
+"Albany, GA",Albany,GA,12,ICU,60,27.0,47,174,78,-20.0,Critical
+"Albany, NY",Albany,NY,12,ICU,425,193.0,452,234,106,-259.0,Severe Deficit
+"Albuquerque, NM",Albuquerque,NM,12,ICU,380,161.0,406,252,107,-245.0,Severe Deficit
+"Alexandria, LA",Alexandria,LA,12,ICU,43,20.0,67,335,156,-47.0,Severe Deficit
+"Allentown, PA",Allentown,PA,12,ICU,334,143.0,294,206,88,-151.0,Severe Deficit
+"Altoona, PA",Altoona,PA,12,ICU,61,27.0,73,270,120,-46.0,Severe Deficit
+"Amarillo, TX",Amarillo,TX,12,ICU,194,79.0,98,124,51,-19.0,Critical
+"Anchorage, AK",Anchorage,AK,12,ICU,130,55.0,155,282,119,-100.0,Severe Deficit
+"Ann Arbor, MI",Ann Arbor,MI,12,ICU,406,122.0,331,271,82,-209.0,Severe Deficit
+"Appleton, WI",Appleton,WI,12,ICU,72,37.0,77,208,107,-40.0,Severe Deficit
+"Arlington, VA",Arlington,VA,12,ICU,450,173.0,541,313,120,-368.0,Severe Deficit
+"Asheville, NC",Asheville,NC,12,ICU,232,76.0,177,233,76,-101.0,Severe Deficit
+"Atlanta, GA",Atlanta,GA,12,ICU,1621,436.0,1450,333,89,-1014.0,Severe Deficit
+"Augusta, GA",Augusta,GA,12,ICU,349,106.0,162,153,46,-56.0,Critical
+"Aurora, IL",Aurora,IL,12,ICU,55,25.0,69,276,125,-44.0,Severe Deficit
+"Austin, TX",Austin,TX,12,ICU,393,161.0,429,266,109,-268.0,Severe Deficit
+"Bakersfield, CA",Bakersfield,CA,12,ICU,191,88.0,241,274,126,-153.0,Severe Deficit
+"Baltimore, MD",Baltimore,MD,12,ICU,844,303.0,599,198,71,-296.0,Critical
+"Bangor, ME",Bangor,ME,12,ICU,100,28.0,100,357,100,-72.0,Severe Deficit
+"Baton Rouge, LA",Baton Rouge,LA,12,ICU,249,119.0,218,183,88,-99.0,Critical
+"Beaumont, TX",Beaumont,TX,12,ICU,114,43.0,107,249,94,-64.0,Severe Deficit
+"Bend, OR",Bend,OR,12,ICU,38,17.0,60,353,158,-43.0,Severe Deficit
+"Billings, MT",Billings,MT,12,ICU,148,65.0,144,222,97,-79.0,Severe Deficit
+"Binghamton, NY",Binghamton,NY,12,ICU,54,17.0,89,524,165,-72.0,Severe Deficit
+"Birmingham, AL",Birmingham,AL,12,ICU,991,342.0,537,157,54,-195.0,Critical
+"Bismarck, ND",Bismarck,ND,12,ICU,80,43.0,56,130,70,-13.0,Critical
+"Bloomington, IL",Bloomington,IL,12,ICU,35,10.0,46,460,131,-36.0,Severe Deficit
+"Blue Island, IL",Blue Island,IL,12,ICU,308,118.0,202,171,66,-84.0,Critical
+"Boise, ID",Boise,ID,12,ICU,186,95.0,209,220,112,-114.0,Severe Deficit
+"Boston, MA",Boston,MA,12,ICU,1157,438.0,1203,275,104,-765.0,Severe Deficit
+"Boulder, CO",Boulder,CO,12,ICU,90,43.0,77,179,86,-34.0,Critical
+"Bradenton, FL",Bradenton,FL,12,ICU,104,49.0,89,182,86,-40.0,Critical
+"Bridgeport, CT",Bridgeport,CT,12,ICU,132,65.0,160,246,121,-95.0,Severe Deficit
+"Bronx, NY",Bronx,NY,12,ICU,282,115.0,315,274,112,-200.0,Severe Deficit
+"Bryan, TX",Bryan,TX,12,ICU,64,34.0,65,191,102,-31.0,Critical
+"Buffalo, NY",Buffalo,NY,12,ICU,323,95.0,333,351,103,-238.0,Severe Deficit
+"Burlington, VT",Burlington,VT,12,ICU,117,65.0,157,242,134,-92.0,Severe Deficit
+"Camden, NJ",Camden,NJ,12,ICU,701,293.0,679,232,97,-386.0,Severe Deficit
+"Canton, OH",Canton,OH,12,ICU,209,97.0,154,159,74,-57.0,Critical
+"Cape Girardeau, MO",Cape Girardeau,MO,12,ICU,80,43.0,62,144,78,-19.0,Critical
+"Casper, WY",Casper,WY,12,ICU,32,20.0,46,230,144,-26.0,Severe Deficit
+"Cedar Rapids, IA",Cedar Rapids,IA,12,ICU,44,22.0,71,323,161,-49.0,Severe Deficit
+"Charleston, SC",Charleston,SC,12,ICU,329,101.0,279,276,85,-178.0,Severe Deficit
+"Charleston, WV",Charleston,WV,12,ICU,284,97.0,203,209,71,-106.0,Severe Deficit
+"Charlotte, NC",Charlotte,NC,12,ICU,770,249.0,594,239,77,-345.0,Severe Deficit
+"Charlottesville, VA",Charlottesville,VA,12,ICU,155,35.0,145,414,94,-110.0,Severe Deficit
+"Chattanooga, TN",Chattanooga,TN,12,ICU,247,59.0,173,293,70,-114.0,Severe Deficit
+"Chicago, IL",Chicago,IL,12,ICU,912,312.0,584,187,64,-272.0,Critical
+"Chico, CA",Chico,CA,12,ICU,51,23.0,74,322,145,-51.0,Severe Deficit
+"Cincinnati, OH",Cincinnati,OH,12,ICU,567,185.0,385,208,68,-200.0,Severe Deficit
+"Clearwater, FL",Clearwater,FL,12,ICU,160,44.0,144,327,90,-100.0,Severe Deficit
+"Cleveland, OH",Cleveland,OH,12,ICU,885,306.0,492,161,56,-186.0,Critical
+"Colorado Springs, CO",Colorado Springs,CO,12,ICU,149,62.0,198,319,133,-136.0,Severe Deficit
+"Columbia, MO",Columbia,MO,12,ICU,199,77.0,169,219,85,-92.0,Severe Deficit
+"Columbia, SC",Columbia,SC,12,ICU,398,151.0,292,193,73,-141.0,Critical
+"Columbus, GA",Columbus,GA,12,ICU,75,33.0,82,248,109,-49.0,Severe Deficit
+"Columbus, OH",Columbus,OH,12,ICU,679,235.0,712,303,105,-477.0,Severe Deficit
+"Contra Costa County, CA",Contra Costa County,CA,12,ICU,203,81.0,251,310,124,-170.0,Severe Deficit
+"Corpus Christi, TX",Corpus Christi,TX,12,ICU,167,38.0,131,345,78,-93.0,Severe Deficit
+"Covington, KY",Covington,KY,12,ICU,93,39.0,96,246,103,-57.0,Severe Deficit
+"Dallas, TX",Dallas,TX,12,ICU,1292,450.0,1119,249,87,-669.0,Severe Deficit
+"Danville, PA",Danville,PA,12,ICU,171,33.0,146,442,85,-113.0,Severe Deficit
+"Davenport, IA",Davenport,IA,12,ICU,139,66.0,117,177,84,-51.0,Critical
+"Dayton, OH",Dayton,OH,12,ICU,294,89.0,252,283,86,-163.0,Severe Deficit
+"Dearborn, MI",Dearborn,MI,12,ICU,188,95.0,115,121,61,-20.0,Critical
+"Denver, CO",Denver,CO,12,ICU,843,325.0,687,211,81,-362.0,Severe Deficit
+"Des Moines, IA",Des Moines,IA,12,ICU,173,76.0,260,342,150,-184.0,Severe Deficit
+"Detroit, MI",Detroit,MI,12,ICU,509,163.0,393,241,77,-230.0,Severe Deficit
+"Dothan, AL",Dothan,AL,12,ICU,108,33.0,90,273,83,-57.0,Severe Deficit
+"Dubuque, IA",Dubuque,IA,12,ICU,18,8.0,39,488,217,-31.0,Severe Deficit
+"Duluth, MN",Duluth,MN,12,ICU,217,73.0,85,116,39,-12.0,Critical
+"Durham, NC",Durham,NC,12,ICU,790,241.0,332,138,42,-91.0,Critical
+"East Long Island, NY",East Long Island,NY,12,ICU,928,235.0,1143,486,123,-908.0,Severe Deficit
+"El Paso, TX",El Paso,TX,12,ICU,274,51.0,246,482,90,-195.0,Severe Deficit
+"Elgin, IL",Elgin,IL,12,ICU,142,67.0,177,264,125,-110.0,Severe Deficit
+"Elmira, NY",Elmira,NY,12,ICU,94,14.0,79,564,84,-65.0,Severe Deficit
+"Elyria, OH",Elyria,OH,12,ICU,63,21.0,61,290,97,-40.0,Severe Deficit
+"Erie, PA",Erie,PA,12,ICU,184,88.0,174,198,95,-86.0,Critical
+"Eugene, OR",Eugene,OR,12,ICU,138,64.0,188,294,136,-124.0,Severe Deficit
+"Evanston, IL",Evanston,IL,12,ICU,332,137.0,220,161,66,-83.0,Critical
+"Evansville, IN",Evansville,IN,12,ICU,328,157.0,162,103,49,-5.0,Critical
+"Everett, WA",Everett,WA,12,ICU,83,26.0,162,623,195,-136.0,Severe Deficit
+"Fargo/Moorhead MN, ND",Fargo/Moorhead MN,ND,12,ICU,180,48.0,131,273,73,-83.0,Severe Deficit
+"Flint, MI",Flint,MI,12,ICU,161,58.0,130,224,81,-72.0,Severe Deficit
+"Florence, SC",Florence,SC,12,ICU,224,79.0,88,111,39,-9.0,Critical
+"Fort Collins, CO",Fort Collins,CO,12,ICU,31,14.0,84,600,271,-70.0,Severe Deficit
+"Fort Lauderdale, FL",Fort Lauderdale,FL,12,ICU,908,292.0,763,261,84,-471.0,Severe Deficit
+"Fort Myers, FL",Fort Myers,FL,12,ICU,268,97.0,372,384,139,-275.0,Severe Deficit
+"Fort Smith, AR",Fort Smith,AR,12,ICU,87,55.0,87,158,100,-32.0,Critical
+"Fort Wayne, IN",Fort Wayne,IN,12,ICU,376,143.0,197,138,52,-54.0,Critical
+"Fort Worth, TX",Fort Worth,TX,12,ICU,501,187.0,508,272,101,-321.0,Severe Deficit
+"Fresno, CA",Fresno,CA,12,ICU,205,77.0,265,344,129,-188.0,Severe Deficit
+"Gainesville, FL",Gainesville,FL,12,ICU,303,88.0,141,160,47,-53.0,Critical
+"Gary, IN",Gary,IN,12,ICU,179,95.0,119,125,66,-24.0,Critical
+"Grand Forks, ND",Grand Forks,ND,12,ICU,31,18.0,39,217,126,-21.0,Severe Deficit
+"Grand Junction, CO",Grand Junction,CO,12,ICU,75,33.0,82,248,109,-49.0,Severe Deficit
+"Grand Rapids, MI",Grand Rapids,MI,12,ICU,236,86.0,276,321,117,-190.0,Severe Deficit
+"Great Falls, MT",Great Falls,MT,12,ICU,50,27.0,35,130,70,-8.0,Critical
+"Greeley, CO",Greeley,CO,12,ICU,79,28.0,88,314,111,-60.0,Severe Deficit
+"Green Bay, WI",Green Bay,WI,12,ICU,112,43.0,123,286,110,-80.0,Severe Deficit
+"Greensboro, NC",Greensboro,NC,12,ICU,135,47.0,152,323,113,-105.0,Severe Deficit
+"Greenville, NC",Greenville,NC,12,ICU,339,115.0,205,178,60,-90.0,Critical
+"Greenville, SC",Greenville,SC,12,ICU,282,41.0,225,549,80,-184.0,Severe Deficit
+"Gulfport, MS",Gulfport,MS,12,ICU,80,40.0,47,118,59,-7.0,Critical
+"Hackensack, NJ",Hackensack,NJ,12,ICU,175,98.0,313,319,179,-215.0,Severe Deficit
+"Harlingen, TX",Harlingen,TX,12,ICU,120,44.0,124,282,103,-80.0,Severe Deficit
+"Harrisburg, PA",Harrisburg,PA,12,ICU,211,61.0,254,416,120,-193.0,Severe Deficit
+"Hartford, CT",Hartford,CT,12,ICU,323,115.0,362,315,112,-247.0,Severe Deficit
+"Hattiesburg, MS",Hattiesburg,MS,12,ICU,85,30.0,72,240,85,-42.0,Severe Deficit
+"Hickory, NC",Hickory,NC,12,ICU,64,25.0,71,284,111,-46.0,Severe Deficit
+"Hinsdale, IL",Hinsdale,IL,12,ICU,172,89.0,113,127,66,-24.0,Critical
+"Honolulu, HI",Honolulu,HI,12,ICU,219,73.0,340,466,155,-267.0,Severe Deficit
+"Houma, LA",Houma,LA,12,ICU,65,32.0,61,191,94,-29.0,Critical
+"Houston, TX",Houston,TX,12,ICU,1790,652.0,1502,230,84,-850.0,Severe Deficit
+"Hudson, FL",Hudson,FL,12,ICU,160,45.0,118,262,74,-73.0,Severe Deficit
+"Huntington, WV",Huntington,WV,12,ICU,162,64.0,86,134,53,-22.0,Critical
+"Huntsville, AL",Huntsville,AL,12,ICU,248,59.0,152,258,61,-93.0,Severe Deficit
+"Idaho Falls, ID",Idaho Falls,ID,12,ICU,44,24.0,49,204,111,-25.0,Severe Deficit
+"Indianapolis, IN",Indianapolis,IN,12,ICU,1081,403.0,666,165,62,-263.0,Critical
+"Iowa City, IA",Iowa City,IA,12,ICU,147,64.0,83,130,56,-19.0,Critical
+"Jackson, MS",Jackson,MS,12,ICU,406,149.0,237,159,58,-88.0,Critical
+"Jackson, TN",Jackson,TN,12,ICU,115,57.0,79,139,69,-22.0,Critical
+"Jacksonville, FL",Jacksonville,FL,12,ICU,618,183.0,399,218,65,-216.0,Severe Deficit
+"Johnson City, TN",Johnson City,TN,12,ICU,94,39.0,72,185,77,-33.0,Critical
+"Johnstown, PA",Johnstown,PA,12,ICU,44,25.0,55,220,125,-30.0,Severe Deficit
+"Joliet, IL",Joliet,IL,12,ICU,149,53.0,152,287,102,-99.0,Severe Deficit
+"Jonesboro, AR",Jonesboro,AR,12,ICU,76,23.0,56,243,74,-33.0,Severe Deficit
+"Joplin, MO",Joplin,MO,12,ICU,124,71.0,87,123,70,-16.0,Critical
+"Kalamazoo, MI",Kalamazoo,MI,12,ICU,139,21.0,157,748,113,-136.0,Severe Deficit
+"Kansas City, MO",Kansas City,MO,12,ICU,795,286.0,578,202,73,-292.0,Severe Deficit
+"Kettering, OH",Kettering,OH,12,ICU,138,42.0,102,243,74,-60.0,Severe Deficit
+"Kingsport, TN",Kingsport,TN,12,ICU,185,75.0,119,159,64,-44.0,Critical
+"Knoxville, TN",Knoxville,TN,12,ICU,299,74.0,342,462,114,-268.0,Severe Deficit
+"La Crosse, WI",La Crosse,WI,12,ICU,78,44.0,86,195,110,-42.0,Critical
+"Lafayette, IN",Lafayette,IN,12,ICU,34,14.0,58,414,171,-44.0,Severe Deficit
+"Lafayette, LA",Lafayette,LA,12,ICU,188,87.0,141,162,75,-54.0,Critical
+"Lake Charles, LA",Lake Charles,LA,12,ICU,81,44.0,62,141,77,-18.0,Critical
+"Lakeland, FL",Lakeland,FL,12,ICU,103,57.0,98,172,95,-41.0,Critical
+"Lancaster, PA",Lancaster,PA,12,ICU,98,40.0,161,403,164,-121.0,Severe Deficit
+"Lansing, MI",Lansing,MI,12,ICU,240,115.0,166,144,69,-51.0,Critical
+"Las Vegas, NV",Las Vegas,NV,12,ICU,761,162.0,507,313,67,-345.0,Severe Deficit
+"Lawton, OK",Lawton,OK,12,ICU,76,32.0,45,141,59,-13.0,Critical
+"Lebanon, NH",Lebanon,NH,12,ICU,105,56.0,101,180,96,-45.0,Critical
+"Lexington, KY",Lexington,KY,12,ICU,579,172.0,357,208,62,-185.0,Severe Deficit
+"Lincoln, NE",Lincoln,NE,12,ICU,116,33.0,139,421,120,-106.0,Severe Deficit
+"Little Rock, AR",Little Rock,AR,12,ICU,520,177.0,370,209,71,-193.0,Severe Deficit
+"Longview, TX",Longview,TX,12,ICU,45,21.0,49,233,109,-28.0,Severe Deficit
+"Los Angeles, CA",Los Angeles,CA,12,ICU,2415,942.0,2277,242,94,-1335.0,Severe Deficit
+"Louisville, KY",Louisville,KY,12,ICU,506,165.0,415,252,82,-250.0,Severe Deficit
+"Lubbock, TX",Lubbock,TX,12,ICU,298,85.0,159,187,53,-74.0,Critical
+"Lynchburg, VA",Lynchburg,VA,12,ICU,55,20.0,67,335,122,-47.0,Severe Deficit
+"Macon, GA",Macon,GA,12,ICU,240,57.0,170,298,71,-113.0,Severe Deficit
+"Madison, WI",Madison,WI,12,ICU,267,121.0,263,217,99,-142.0,Severe Deficit
+"Manchester, NH",Manchester,NH,12,ICU,137,53.0,215,406,157,-162.0,Severe Deficit
+"Manhattan, NY",Manhattan,NY,12,ICU,1427,616.0,1223,199,86,-607.0,Critical
+"Marquette, MI",Marquette,MI,12,ICU,47,18.0,50,278,106,-32.0,Severe Deficit
+"Marshfield, WI",Marshfield,WI,12,ICU,68,34.0,92,271,135,-58.0,Severe Deficit
+"Mason City, IA",Mason City,IA,12,ICU,18,6.0,32,533,178,-26.0,Severe Deficit
+"McAllen, TX",McAllen,TX,12,ICU,350,133.0,139,105,40,-6.0,Critical
+"Medford, OR",Medford,OR,12,ICU,72,25.0,113,452,157,-88.0,Severe Deficit
+"Melrose Park, IL",Melrose Park,IL,12,ICU,334,137.0,304,222,91,-167.0,Severe Deficit
+"Memphis, TN",Memphis,TN,12,ICU,543,139.0,403,290,74,-264.0,Severe Deficit
+"Meridian, MS",Meridian,MS,12,ICU,57,19.0,45,237,79,-26.0,Severe Deficit
+"Mesa, AZ",Mesa,AZ,12,ICU,291,108.0,337,312,116,-229.0,Severe Deficit
+"Metairie, LA",Metairie,LA,12,ICU,111,44.0,111,252,100,-67.0,Severe Deficit
+"Miami, FL",Miami,FL,12,ICU,981,280.0,818,292,83,-538.0,Severe Deficit
+"Milwaukee, WI",Milwaukee,WI,12,ICU,818,323.0,615,190,75,-292.0,Critical
+"Minneapolis, MN",Minneapolis,MN,12,ICU,612,238.0,762,320,125,-524.0,Severe Deficit
+"Minot, ND",Minot,ND,12,ICU,19,9.0,33,367,174,-24.0,Severe Deficit
+"Missoula, MT",Missoula,MT,12,ICU,79,39.0,98,251,124,-59.0,Severe Deficit
+"Mobile, AL",Mobile,AL,12,ICU,282,101.0,197,195,70,-96.0,Critical
+"Modesto, CA",Modesto,CA,12,ICU,118,44.0,200,455,169,-156.0,Severe Deficit
+"Monroe, LA",Monroe,LA,12,ICU,102,36.0,62,172,61,-26.0,Critical
+"Montgomery, AL",Montgomery,AL,12,ICU,131,61.0,107,175,82,-46.0,Critical
+"Morgantown, WV",Morgantown,WV,12,ICU,155,40.0,100,250,65,-60.0,Severe Deficit
+"Morristown, NJ",Morristown,NJ,12,ICU,147,54.0,239,443,163,-185.0,Severe Deficit
+"Muncie, IN",Muncie,IN,12,ICU,36,8.0,39,488,108,-31.0,Severe Deficit
+"Munster, IN",Munster,IN,12,ICU,105,42.0,71,169,68,-29.0,Critical
+"Muskegon, MI",Muskegon,MI,12,ICU,57,40.0,64,160,112,-24.0,Critical
+"Napa, CA",Napa,CA,12,ICU,70,41.0,69,168,99,-28.0,Critical
+"Nashville, TN",Nashville,TN,12,ICU,1118,317.0,673,212,60,-356.0,Severe Deficit
+"Neenah, WI",Neenah,WI,12,ICU,46,25.0,58,232,126,-33.0,Severe Deficit
+"New Brunswick, NJ",New Brunswick,NJ,12,ICU,213,126.0,250,198,117,-124.0,Critical
+"New Haven, CT",New Haven,CT,12,ICU,286,118.0,357,303,125,-239.0,Severe Deficit
+"New Orleans, LA",New Orleans,LA,12,ICU,313,77.0,161,209,51,-84.0,Severe Deficit
+"Newark, NJ",Newark,NJ,12,ICU,403,195.0,356,183,88,-161.0,Critical
+"Newport News, VA",Newport News,VA,12,ICU,145,45.0,135,300,93,-90.0,Severe Deficit
+"Norfolk, VA",Norfolk,VA,12,ICU,276,82.0,299,365,108,-217.0,Severe Deficit
+"Ocala, FL",Ocala,FL,12,ICU,150,51.0,164,322,109,-113.0,Severe Deficit
+"Odessa, TX",Odessa,TX,12,ICU,101,38.0,81,213,80,-43.0,Severe Deficit
+"Ogden, UT",Ogden,UT,12,ICU,110,42.0,101,240,92,-59.0,Severe Deficit
+"Oklahoma City, OK",Oklahoma City,OK,12,ICU,582,225.0,443,197,76,-218.0,Critical
+"Olympia, WA",Olympia,WA,12,ICU,84,25.0,98,392,117,-73.0,Severe Deficit
+"Omaha, NE",Omaha,NE,12,ICU,449,184.0,302,164,67,-118.0,Critical
+"Orange County, CA",Orange County,CA,12,ICU,690,293.0,778,266,113,-485.0,Severe Deficit
+"Orlando, FL",Orlando,FL,12,ICU,1284,448.0,968,216,75,-520.0,Severe Deficit
+"Ormond Beach, FL",Ormond Beach,FL,12,ICU,158,63.0,114,181,72,-51.0,Critical
+"Owensboro, KY",Owensboro,KY,12,ICU,36,14.0,34,243,94,-20.0,Severe Deficit
+"Oxford, MS",Oxford,MS,12,ICU,29,15.0,35,233,121,-20.0,Severe Deficit
+"Paducah, KY",Paducah,KY,12,ICU,117,57.0,91,160,78,-34.0,Critical
+"Palm Springs/Rancho Mira, CA",Palm Springs/Rancho Mira,CA,12,ICU,69,23.0,102,443,148,-79.0,Severe Deficit
+"Paterson, NJ",Paterson,NJ,12,ICU,84,12.0,93,775,111,-81.0,Severe Deficit
+"Pensacola, FL",Pensacola,FL,12,ICU,230,91.0,193,212,84,-102.0,Severe Deficit
+"Peoria, IL",Peoria,IL,12,ICU,156,71.0,145,204,93,-74.0,Severe Deficit
+"Petoskey, MI",Petoskey,MI,12,ICU,68,22.0,46,209,68,-24.0,Severe Deficit
+"Philadelphia, PA",Philadelphia,PA,12,ICU,1257,546.0,992,182,79,-446.0,Critical
+"Phoenix, AZ",Phoenix,AZ,12,ICU,957,416.0,825,198,86,-409.0,Critical
+"Pittsburgh, PA",Pittsburgh,PA,12,ICU,1079,420.0,722,172,67,-302.0,Critical
+"Pontiac, MI",Pontiac,MI,12,ICU,95,49.0,112,229,118,-63.0,Severe Deficit
+"Portland, ME",Portland,ME,12,ICU,209,92.0,269,292,129,-177.0,Severe Deficit
+"Portland, OR",Portland,OR,12,ICU,661,278.0,657,236,99,-379.0,Severe Deficit
+"Providence, RI",Providence,RI,12,ICU,293,82.0,295,360,101,-213.0,Severe Deficit
+"Provo, UT",Provo,UT,12,ICU,122,52.0,121,233,99,-69.0,Severe Deficit
+"Pueblo, CO",Pueblo,CO,12,ICU,28,7.0,43,614,154,-36.0,Severe Deficit
+"Raleigh, NC",Raleigh,NC,12,ICU,375,160.0,484,303,129,-324.0,Severe Deficit
+"Rapid City, SD",Rapid City,SD,12,ICU,46,20.0,53,265,115,-33.0,Severe Deficit
+"Reading, PA",Reading,PA,12,ICU,99,50.0,142,284,143,-92.0,Severe Deficit
+"Redding, CA",Redding,CA,12,ICU,109,58.0,86,148,79,-28.0,Critical
+"Reno, NV",Reno,NV,12,ICU,406,128.0,184,144,45,-56.0,Critical
+"Richmond, VA",Richmond,VA,12,ICU,465,144.0,419,291,90,-275.0,Severe Deficit
+"Ridgewood, NJ",Ridgewood,NJ,12,ICU,83,35.0,101,289,122,-66.0,Severe Deficit
+"Roanoke, VA",Roanoke,VA,12,ICU,272,113.0,176,156,65,-63.0,Critical
+"Rochester, MN",Rochester,MN,12,ICU,240,90.0,99,110,41,-9.0,Critical
+"Rochester, NY",Rochester,NY,12,ICU,289,87.0,313,360,108,-226.0,Severe Deficit
+"Rockford, IL",Rockford,IL,12,ICU,199,96.0,168,175,84,-72.0,Critical
+"Rome, GA",Rome,GA,12,ICU,74,16.0,67,419,91,-51.0,Severe Deficit
+"Royal Oak, MI",Royal Oak,MI,12,ICU,324,97.0,169,174,52,-72.0,Critical
+"Sacramento, CA",Sacramento,CA,12,ICU,616,224.0,621,277,101,-397.0,Severe Deficit
+"Saginaw, MI",Saginaw,MI,12,ICU,208,63.0,155,246,75,-92.0,Severe Deficit
+"Salem, OR",Salem,OR,12,ICU,64,10.0,77,770,120,-67.0,Severe Deficit
+"Salinas, CA",Salinas,CA,12,ICU,70,37.0,89,241,127,-52.0,Severe Deficit
+"Salisbury, MD",Salisbury,MD,12,ICU,59,26.0,120,462,203,-94.0,Severe Deficit
+"Salt Lake City, UT",Salt Lake City,UT,12,ICU,526,277.0,449,162,85,-172.0,Critical
+"San Angelo, TX",San Angelo,TX,12,ICU,35,17.0,38,224,109,-21.0,Severe Deficit
+"San Antonio, TX",San Antonio,TX,12,ICU,747,216.0,641,297,86,-425.0,Severe Deficit
+"San Bernardino, CA",San Bernardino,CA,12,ICU,690,231.0,690,299,100,-459.0,Severe Deficit
+"San Diego, CA",San Diego,CA,12,ICU,802,358.0,873,244,109,-515.0,Severe Deficit
+"San Francisco, CA",San Francisco,CA,12,ICU,439,203.0,377,186,86,-174.0,Critical
+"San Jose, CA",San Jose,CA,12,ICU,341,146.0,421,288,123,-275.0,Severe Deficit
+"San Luis Obispo, CA",San Luis Obispo,CA,12,ICU,54,33.0,66,200,122,-33.0,Severe Deficit
+"San Mateo County, CA",San Mateo County,CA,12,ICU,198,88.0,199,226,101,-111.0,Severe Deficit
+"Santa Barbara, CA",Santa Barbara,CA,12,ICU,82,35.0,107,306,130,-72.0,Severe Deficit
+"Santa Cruz, CA",Santa Cruz,CA,12,ICU,22,6.0,67,1117,305,-61.0,Severe Deficit
+"Santa Rosa, CA",Santa Rosa,CA,12,ICU,93,45.0,124,276,133,-79.0,Severe Deficit
+"Sarasota, FL",Sarasota,FL,12,ICU,159,77.0,137,178,86,-60.0,Critical
+"Savannah, GA",Savannah,GA,12,ICU,163,55.0,211,384,129,-156.0,Severe Deficit
+"Sayre, PA",Sayre,PA,12,ICU,62,28.0,48,171,77,-20.0,Critical
+"Scranton, PA",Scranton,PA,12,ICU,65,31.0,80,258,123,-49.0,Severe Deficit
+"Seattle, WA",Seattle,WA,12,ICU,651,209.0,709,339,109,-500.0,Severe Deficit
+"Shreveport, LA",Shreveport,LA,12,ICU,283,111.0,161,145,57,-50.0,Critical
+"Sioux City, IA",Sioux City,IA,12,ICU,59,23.0,60,261,102,-37.0,Severe Deficit
+"Sioux Falls, SD",Sioux Falls,SD,12,ICU,103,52.0,184,354,179,-132.0,Severe Deficit
+"Slidell, LA",Slidell,LA,12,ICU,137,70.0,46,66,34,24.0,Manageable
+"South Bend, IN",South Bend,IN,12,ICU,148,70.0,162,231,109,-92.0,Severe Deficit
+"Spartanburg, SC",Spartanburg,SC,12,ICU,125,65.0,92,142,74,-27.0,Critical
+"Spokane, WA",Spokane,WA,12,ICU,355,134.0,367,274,103,-233.0,Severe Deficit
+"Springdale, AR",Springdale,AR,12,ICU,135,73.0,129,177,96,-56.0,Critical
+"Springfield, IL",Springfield,IL,12,ICU,213,79.0,197,249,92,-118.0,Severe Deficit
+"Springfield, MA",Springfield,MA,12,ICU,195,73.0,182,249,93,-109.0,Severe Deficit
+"Springfield, MO",Springfield,MO,12,ICU,226,67.0,216,322,96,-149.0,Severe Deficit
+"St. Cloud, MN",St. Cloud,MN,12,ICU,45,16.0,60,375,133,-44.0,Severe Deficit
+"St. Joseph, MI",St. Joseph,MI,12,ICU,20,9.0,34,378,170,-25.0,Severe Deficit
+"St. Louis, MO",St. Louis,MO,12,ICU,1180,547.0,802,147,68,-255.0,Critical
+"St. Paul, MN",St. Paul,MN,12,ICU,183,48.0,251,523,137,-203.0,Severe Deficit
+"St. Petersburg, FL",St. Petersburg,FL,12,ICU,139,33.0,113,342,81,-80.0,Severe Deficit
+"Stockton, CA",Stockton,CA,12,ICU,121,41.0,135,329,112,-94.0,Severe Deficit
+"Sun City, AZ",Sun City,AZ,12,ICU,119,81.0,89,110,75,-8.0,Critical
+"Syracuse, NY",Syracuse,NY,12,ICU,243,77.0,250,325,103,-173.0,Severe Deficit
+"Tacoma, WA",Tacoma,WA,12,ICU,197,62.0,187,302,95,-125.0,Severe Deficit
+"Takoma Park, MD",Takoma Park,MD,12,ICU,150,48.0,227,473,151,-179.0,Severe Deficit
+"Tallahassee, FL",Tallahassee,FL,12,ICU,193,50.0,197,394,102,-147.0,Severe Deficit
+"Tampa, FL",Tampa,FL,12,ICU,515,165.0,347,210,67,-182.0,Severe Deficit
+"Temple, TX",Temple,TX,12,ICU,162,50.0,117,234,72,-67.0,Severe Deficit
+"Terre Haute, IN",Terre Haute,IN,12,ICU,64,37.0,42,114,66,-5.0,Critical
+"Texarkana, AR",Texarkana,AR,12,ICU,90,62.0,61,98,68,1.0,High Risk
+"Toledo, OH",Toledo,OH,12,ICU,456,179.0,232,130,51,-53.0,Critical
+"Topeka, KS",Topeka,KS,12,ICU,112,49.0,106,216,95,-57.0,Severe Deficit
+"Traverse City, MI",Traverse City,MI,12,ICU,26,7.0,61,871,235,-54.0,Severe Deficit
+"Tucson, AZ",Tucson,AZ,12,ICU,335,161.0,304,189,91,-143.0,Critical
+"Tulsa, OK",Tulsa,OK,12,ICU,486,159.0,322,203,66,-163.0,Severe Deficit
+"Tupelo, MS",Tupelo,MS,12,ICU,104,61.0,93,152,89,-32.0,Critical
+"Tuscaloosa, AL",Tuscaloosa,AL,12,ICU,143,37.0,63,170,44,-26.0,Critical
+"Tyler, TX",Tyler,TX,12,ICU,224,127.0,135,106,60,-8.0,Critical
+"Urbana, IL",Urbana,IL,12,ICU,99,54.0,108,200,109,-54.0,Severe Deficit
+"Ventura, CA",Ventura,CA,12,ICU,163,94.0,199,212,122,-105.0,Severe Deficit
+"Victoria, TX",Victoria,TX,12,ICU,46,18.0,35,194,76,-17.0,Critical
+"Waco, TX",Waco,TX,12,ICU,60,24.0,80,333,133,-56.0,Severe Deficit
+"Washington, DC",Washington,DC,12,ICU,601,218.0,638,293,106,-420.0,Severe Deficit
+"Waterloo, IA",Waterloo,IA,12,ICU,36,19.0,51,268,142,-32.0,Severe Deficit
+"Wausau, WI",Wausau,WI,12,ICU,72,45.0,47,104,65,-2.0,Critical
+"White Plains, NY",White Plains,NY,12,ICU,243,137.0,270,197,111,-133.0,Critical
+"Wichita Falls, TX",Wichita Falls,TX,12,ICU,24,8.0,47,588,196,-39.0,Severe Deficit
+"Wichita, KS",Wichita,KS,12,ICU,442,202.0,289,143,65,-87.0,Critical
+"Wilkes-Barre, PA",Wilkes-Barre,PA,12,ICU,102,24.0,62,258,61,-38.0,Severe Deficit
+"Wilmington, DE",Wilmington,DE,12,ICU,237,62.0,189,305,80,-127.0,Severe Deficit
+"Wilmington, NC",Wilmington,NC,12,ICU,90,17.0,120,706,133,-103.0,Severe Deficit
+"Winchester, VA",Winchester,VA,12,ICU,84,22.0,107,486,127,-85.0,Severe Deficit
+"Winston-Salem, NC",Winston-Salem,NC,12,ICU,499,40.0,276,690,55,-236.0,Severe Deficit
+"Worcester, MA",Worcester,MA,12,ICU,169,43.0,194,451,115,-151.0,Severe Deficit
+"Yakima, WA",Yakima,WA,12,ICU,58,33.0,65,197,112,-32.0,Critical
+"York, PA",York,PA,12,ICU,79,8.0,105,1313,133,-97.0,Severe Deficit
+"Youngstown, OH",Youngstown,OH,12,ICU,158,66.0,156,236,99,-90.0,Severe Deficit
+"Abilene, TX",Abilene,TX,18,ICU,127,68.0,45,66,35,23.0,Manageable
+"Akron, OH",Akron,OH,18,ICU,186,94.0,108,115,58,-14.0,Critical
+"Alameda County, CA",Alameda County,CA,18,ICU,293,139.0,248,178,85,-109.0,Critical
+"Albany, GA",Albany,GA,18,ICU,60,27.0,31,115,52,-4.0,Critical
+"Albany, NY",Albany,NY,18,ICU,425,193.0,294,152,69,-101.0,Critical
+"Albuquerque, NM",Albuquerque,NM,18,ICU,380,161.0,265,165,70,-104.0,Critical
+"Alexandria, LA",Alexandria,LA,18,ICU,43,20.0,44,220,102,-24.0,Severe Deficit
+"Allentown, PA",Allentown,PA,18,ICU,334,143.0,191,134,57,-48.0,Critical
+"Altoona, PA",Altoona,PA,18,ICU,61,27.0,48,178,79,-21.0,Critical
+"Amarillo, TX",Amarillo,TX,18,ICU,194,79.0,64,81,33,15.0,High Risk
+"Anchorage, AK",Anchorage,AK,18,ICU,130,55.0,101,184,78,-46.0,Critical
+"Ann Arbor, MI",Ann Arbor,MI,18,ICU,406,122.0,216,177,53,-94.0,Critical
+"Appleton, WI",Appleton,WI,18,ICU,72,37.0,50,135,69,-13.0,Critical
+"Arlington, VA",Arlington,VA,18,ICU,450,173.0,353,204,78,-180.0,Severe Deficit
+"Asheville, NC",Asheville,NC,18,ICU,232,76.0,116,153,50,-40.0,Critical
+"Atlanta, GA",Atlanta,GA,18,ICU,1621,436.0,946,217,58,-510.0,Severe Deficit
+"Augusta, GA",Augusta,GA,18,ICU,349,106.0,106,100,30,0.0,Critical
+"Aurora, IL",Aurora,IL,18,ICU,55,25.0,45,180,82,-20.0,Critical
+"Austin, TX",Austin,TX,18,ICU,393,161.0,280,174,71,-119.0,Critical
+"Bakersfield, CA",Bakersfield,CA,18,ICU,191,88.0,157,178,82,-69.0,Critical
+"Baltimore, MD",Baltimore,MD,18,ICU,844,303.0,391,129,46,-88.0,Critical
+"Bangor, ME",Bangor,ME,18,ICU,100,28.0,65,232,65,-37.0,Severe Deficit
+"Baton Rouge, LA",Baton Rouge,LA,18,ICU,249,119.0,142,119,57,-23.0,Critical
+"Beaumont, TX",Beaumont,TX,18,ICU,114,43.0,70,163,61,-27.0,Critical
+"Bend, OR",Bend,OR,18,ICU,38,17.0,39,229,103,-22.0,Severe Deficit
+"Billings, MT",Billings,MT,18,ICU,148,65.0,94,145,64,-29.0,Critical
+"Binghamton, NY",Binghamton,NY,18,ICU,54,17.0,58,341,107,-41.0,Severe Deficit
+"Birmingham, AL",Birmingham,AL,18,ICU,991,342.0,350,102,35,-8.0,Critical
+"Bismarck, ND",Bismarck,ND,18,ICU,80,43.0,36,84,45,7.0,High Risk
+"Bloomington, IL",Bloomington,IL,18,ICU,35,10.0,30,300,86,-20.0,Severe Deficit
+"Blue Island, IL",Blue Island,IL,18,ICU,308,118.0,132,112,43,-14.0,Critical
+"Boise, ID",Boise,ID,18,ICU,186,95.0,137,144,74,-42.0,Critical
+"Boston, MA",Boston,MA,18,ICU,1157,438.0,785,179,68,-347.0,Critical
+"Boulder, CO",Boulder,CO,18,ICU,90,43.0,50,116,56,-7.0,Critical
+"Bradenton, FL",Bradenton,FL,18,ICU,104,49.0,58,118,56,-9.0,Critical
+"Bridgeport, CT",Bridgeport,CT,18,ICU,132,65.0,105,162,80,-40.0,Critical
+"Bronx, NY",Bronx,NY,18,ICU,282,115.0,205,178,73,-90.0,Critical
+"Bryan, TX",Bryan,TX,18,ICU,64,34.0,43,126,67,-9.0,Critical
+"Buffalo, NY",Buffalo,NY,18,ICU,323,95.0,217,228,67,-122.0,Severe Deficit
+"Burlington, VT",Burlington,VT,18,ICU,117,65.0,102,157,87,-37.0,Critical
+"Camden, NJ",Camden,NJ,18,ICU,701,293.0,443,151,63,-150.0,Critical
+"Canton, OH",Canton,OH,18,ICU,209,97.0,100,103,48,-3.0,Critical
+"Cape Girardeau, MO",Cape Girardeau,MO,18,ICU,80,43.0,41,95,51,2.0,High Risk
+"Casper, WY",Casper,WY,18,ICU,32,20.0,30,150,94,-10.0,Critical
+"Cedar Rapids, IA",Cedar Rapids,IA,18,ICU,44,22.0,46,209,105,-24.0,Severe Deficit
+"Charleston, SC",Charleston,SC,18,ICU,329,101.0,182,180,55,-81.0,Critical
+"Charleston, WV",Charleston,WV,18,ICU,284,97.0,133,137,47,-36.0,Critical
+"Charlotte, NC",Charlotte,NC,18,ICU,770,249.0,387,155,50,-138.0,Critical
+"Charlottesville, VA",Charlottesville,VA,18,ICU,155,35.0,95,271,61,-60.0,Severe Deficit
+"Chattanooga, TN",Chattanooga,TN,18,ICU,247,59.0,113,192,46,-54.0,Critical
+"Chicago, IL",Chicago,IL,18,ICU,912,312.0,381,122,42,-69.0,Critical
+"Chico, CA",Chico,CA,18,ICU,51,23.0,48,209,94,-25.0,Severe Deficit
+"Cincinnati, OH",Cincinnati,OH,18,ICU,567,185.0,251,136,44,-66.0,Critical
+"Clearwater, FL",Clearwater,FL,18,ICU,160,44.0,94,214,59,-50.0,Severe Deficit
+"Cleveland, OH",Cleveland,OH,18,ICU,885,306.0,321,105,36,-15.0,Critical
+"Colorado Springs, CO",Colorado Springs,CO,18,ICU,149,62.0,129,208,87,-67.0,Severe Deficit
+"Columbia, MO",Columbia,MO,18,ICU,199,77.0,110,143,55,-33.0,Critical
+"Columbia, SC",Columbia,SC,18,ICU,398,151.0,190,126,48,-39.0,Critical
+"Columbus, GA",Columbus,GA,18,ICU,75,33.0,54,164,72,-21.0,Critical
+"Columbus, OH",Columbus,OH,18,ICU,679,235.0,464,197,68,-229.0,Critical
+"Contra Costa County, CA",Contra Costa County,CA,18,ICU,203,81.0,164,202,81,-83.0,Severe Deficit
+"Corpus Christi, TX",Corpus Christi,TX,18,ICU,167,38.0,85,224,51,-47.0,Severe Deficit
+"Covington, KY",Covington,KY,18,ICU,93,39.0,63,162,68,-24.0,Critical
+"Dallas, TX",Dallas,TX,18,ICU,1292,450.0,729,162,56,-279.0,Critical
+"Danville, PA",Danville,PA,18,ICU,171,33.0,95,288,56,-62.0,Severe Deficit
+"Davenport, IA",Davenport,IA,18,ICU,139,66.0,76,115,55,-10.0,Critical
+"Dayton, OH",Dayton,OH,18,ICU,294,89.0,164,184,56,-75.0,Critical
+"Dearborn, MI",Dearborn,MI,18,ICU,188,95.0,75,79,40,20.0,High Risk
+"Denver, CO",Denver,CO,18,ICU,843,325.0,448,138,53,-123.0,Critical
+"Des Moines, IA",Des Moines,IA,18,ICU,173,76.0,170,224,98,-94.0,Severe Deficit
+"Detroit, MI",Detroit,MI,18,ICU,509,163.0,256,157,50,-93.0,Critical
+"Dothan, AL",Dothan,AL,18,ICU,108,33.0,58,176,54,-25.0,Critical
+"Dubuque, IA",Dubuque,IA,18,ICU,18,8.0,25,313,139,-17.0,Severe Deficit
+"Duluth, MN",Duluth,MN,18,ICU,217,73.0,56,77,26,17.0,High Risk
+"Durham, NC",Durham,NC,18,ICU,790,241.0,216,90,27,25.0,High Risk
+"East Long Island, NY",East Long Island,NY,18,ICU,928,235.0,746,317,80,-511.0,Severe Deficit
+"El Paso, TX",El Paso,TX,18,ICU,274,51.0,160,314,58,-109.0,Severe Deficit
+"Elgin, IL",Elgin,IL,18,ICU,142,67.0,116,173,82,-49.0,Critical
+"Elmira, NY",Elmira,NY,18,ICU,94,14.0,52,371,55,-38.0,Severe Deficit
+"Elyria, OH",Elyria,OH,18,ICU,63,21.0,40,190,63,-19.0,Critical
+"Erie, PA",Erie,PA,18,ICU,184,88.0,114,130,62,-26.0,Critical
+"Eugene, OR",Eugene,OR,18,ICU,138,64.0,122,191,88,-58.0,Critical
+"Evanston, IL",Evanston,IL,18,ICU,332,137.0,144,105,43,-7.0,Critical
+"Evansville, IN",Evansville,IN,18,ICU,328,157.0,106,68,32,51.0,Manageable
+"Everett, WA",Everett,WA,18,ICU,83,26.0,106,408,128,-80.0,Severe Deficit
+"Fargo/Moorhead MN, ND",Fargo/Moorhead MN,ND,18,ICU,180,48.0,86,179,48,-38.0,Critical
+"Flint, MI",Flint,MI,18,ICU,161,58.0,84,145,52,-26.0,Critical
+"Florence, SC",Florence,SC,18,ICU,224,79.0,58,73,26,21.0,Manageable
+"Fort Collins, CO",Fort Collins,CO,18,ICU,31,14.0,54,386,174,-40.0,Severe Deficit
+"Fort Lauderdale, FL",Fort Lauderdale,FL,18,ICU,908,292.0,498,171,55,-206.0,Critical
+"Fort Myers, FL",Fort Myers,FL,18,ICU,268,97.0,243,251,91,-146.0,Severe Deficit
+"Fort Smith, AR",Fort Smith,AR,18,ICU,87,55.0,56,102,64,-1.0,Critical
+"Fort Wayne, IN",Fort Wayne,IN,18,ICU,376,143.0,128,90,34,15.0,High Risk
+"Fort Worth, TX",Fort Worth,TX,18,ICU,501,187.0,331,177,66,-144.0,Critical
+"Fresno, CA",Fresno,CA,18,ICU,205,77.0,173,225,84,-96.0,Severe Deficit
+"Gainesville, FL",Gainesville,FL,18,ICU,303,88.0,92,105,30,-4.0,Critical
+"Gary, IN",Gary,IN,18,ICU,179,95.0,77,81,43,18.0,High Risk
+"Grand Forks, ND",Grand Forks,ND,18,ICU,31,18.0,25,139,81,-7.0,Critical
+"Grand Junction, CO",Grand Junction,CO,18,ICU,75,33.0,54,164,72,-21.0,Critical
+"Grand Rapids, MI",Grand Rapids,MI,18,ICU,236,86.0,180,209,76,-94.0,Severe Deficit
+"Great Falls, MT",Great Falls,MT,18,ICU,50,27.0,23,85,46,4.0,High Risk
+"Greeley, CO",Greeley,CO,18,ICU,79,28.0,57,204,72,-29.0,Severe Deficit
+"Green Bay, WI",Green Bay,WI,18,ICU,112,43.0,81,188,72,-38.0,Critical
+"Greensboro, NC",Greensboro,NC,18,ICU,135,47.0,99,211,73,-52.0,Severe Deficit
+"Greenville, NC",Greenville,NC,18,ICU,339,115.0,133,116,39,-18.0,Critical
+"Greenville, SC",Greenville,SC,18,ICU,282,41.0,147,359,52,-106.0,Severe Deficit
+"Gulfport, MS",Gulfport,MS,18,ICU,80,40.0,31,78,39,9.0,High Risk
+"Hackensack, NJ",Hackensack,NJ,18,ICU,175,98.0,204,208,117,-106.0,Severe Deficit
+"Harlingen, TX",Harlingen,TX,18,ICU,120,44.0,81,184,68,-37.0,Critical
+"Harrisburg, PA",Harrisburg,PA,18,ICU,211,61.0,166,272,79,-105.0,Severe Deficit
+"Hartford, CT",Hartford,CT,18,ICU,323,115.0,236,205,73,-121.0,Severe Deficit
+"Hattiesburg, MS",Hattiesburg,MS,18,ICU,85,30.0,47,157,55,-17.0,Critical
+"Hickory, NC",Hickory,NC,18,ICU,64,25.0,46,184,72,-21.0,Critical
+"Hinsdale, IL",Hinsdale,IL,18,ICU,172,89.0,74,83,43,15.0,High Risk
+"Honolulu, HI",Honolulu,HI,18,ICU,219,73.0,222,304,101,-149.0,Severe Deficit
+"Houma, LA",Houma,LA,18,ICU,65,32.0,40,125,62,-8.0,Critical
+"Houston, TX",Houston,TX,18,ICU,1790,652.0,979,150,55,-327.0,Critical
+"Hudson, FL",Hudson,FL,18,ICU,160,45.0,77,171,48,-32.0,Critical
+"Huntington, WV",Huntington,WV,18,ICU,162,64.0,56,88,35,8.0,High Risk
+"Huntsville, AL",Huntsville,AL,18,ICU,248,59.0,99,168,40,-40.0,Critical
+"Idaho Falls, ID",Idaho Falls,ID,18,ICU,44,24.0,32,133,73,-8.0,Critical
+"Indianapolis, IN",Indianapolis,IN,18,ICU,1081,403.0,434,108,40,-31.0,Critical
+"Iowa City, IA",Iowa City,IA,18,ICU,147,64.0,54,84,37,10.0,High Risk
+"Jackson, MS",Jackson,MS,18,ICU,406,149.0,154,103,38,-5.0,Critical
+"Jackson, TN",Jackson,TN,18,ICU,115,57.0,52,91,45,5.0,High Risk
+"Jacksonville, FL",Jacksonville,FL,18,ICU,618,183.0,260,142,42,-77.0,Critical
+"Johnson City, TN",Johnson City,TN,18,ICU,94,39.0,47,121,50,-8.0,Critical
+"Johnstown, PA",Johnstown,PA,18,ICU,44,25.0,36,144,82,-11.0,Critical
+"Joliet, IL",Joliet,IL,18,ICU,149,53.0,99,187,66,-46.0,Critical
+"Jonesboro, AR",Jonesboro,AR,18,ICU,76,23.0,37,161,49,-14.0,Critical
+"Joplin, MO",Joplin,MO,18,ICU,124,71.0,57,80,46,14.0,High Risk
+"Kalamazoo, MI",Kalamazoo,MI,18,ICU,139,21.0,102,486,73,-81.0,Severe Deficit
+"Kansas City, MO",Kansas City,MO,18,ICU,795,286.0,377,132,47,-91.0,Critical
+"Kettering, OH",Kettering,OH,18,ICU,138,42.0,67,160,49,-25.0,Critical
+"Kingsport, TN",Kingsport,TN,18,ICU,185,75.0,77,103,42,-2.0,Critical
+"Knoxville, TN",Knoxville,TN,18,ICU,299,74.0,223,301,75,-149.0,Severe Deficit
+"La Crosse, WI",La Crosse,WI,18,ICU,78,44.0,56,127,72,-12.0,Critical
+"Lafayette, IN",Lafayette,IN,18,ICU,34,14.0,38,271,112,-24.0,Severe Deficit
+"Lafayette, LA",Lafayette,LA,18,ICU,188,87.0,92,106,49,-5.0,Critical
+"Lake Charles, LA",Lake Charles,LA,18,ICU,81,44.0,40,91,49,4.0,High Risk
+"Lakeland, FL",Lakeland,FL,18,ICU,103,57.0,64,112,62,-7.0,Critical
+"Lancaster, PA",Lancaster,PA,18,ICU,98,40.0,105,263,107,-65.0,Severe Deficit
+"Lansing, MI",Lansing,MI,18,ICU,240,115.0,108,94,45,7.0,High Risk
+"Las Vegas, NV",Las Vegas,NV,18,ICU,761,162.0,331,204,43,-169.0,Severe Deficit
+"Lawton, OK",Lawton,OK,18,ICU,76,32.0,30,94,39,2.0,High Risk
+"Lebanon, NH",Lebanon,NH,18,ICU,105,56.0,66,118,63,-10.0,Critical
+"Lexington, KY",Lexington,KY,18,ICU,579,172.0,233,135,40,-61.0,Critical
+"Lincoln, NE",Lincoln,NE,18,ICU,116,33.0,90,273,78,-57.0,Severe Deficit
+"Little Rock, AR",Little Rock,AR,18,ICU,520,177.0,241,136,46,-64.0,Critical
+"Longview, TX",Longview,TX,18,ICU,45,21.0,32,152,71,-11.0,Critical
+"Los Angeles, CA",Los Angeles,CA,18,ICU,2415,942.0,1485,158,61,-543.0,Critical
+"Louisville, KY",Louisville,KY,18,ICU,506,165.0,271,164,54,-106.0,Critical
+"Lubbock, TX",Lubbock,TX,18,ICU,298,85.0,104,122,35,-19.0,Critical
+"Lynchburg, VA",Lynchburg,VA,18,ICU,55,20.0,44,220,80,-24.0,Severe Deficit
+"Macon, GA",Macon,GA,18,ICU,240,57.0,111,195,46,-54.0,Critical
+"Madison, WI",Madison,WI,18,ICU,267,121.0,172,142,64,-51.0,Critical
+"Manchester, NH",Manchester,NH,18,ICU,137,53.0,140,264,102,-87.0,Severe Deficit
+"Manhattan, NY",Manhattan,NY,18,ICU,1427,616.0,797,129,56,-181.0,Critical
+"Marquette, MI",Marquette,MI,18,ICU,47,18.0,33,183,70,-15.0,Critical
+"Marshfield, WI",Marshfield,WI,18,ICU,68,34.0,60,176,88,-26.0,Critical
+"Mason City, IA",Mason City,IA,18,ICU,18,6.0,21,350,117,-15.0,Severe Deficit
+"McAllen, TX",McAllen,TX,18,ICU,350,133.0,91,68,26,42.0,Manageable
+"Medford, OR",Medford,OR,18,ICU,72,25.0,74,296,103,-49.0,Severe Deficit
+"Melrose Park, IL",Melrose Park,IL,18,ICU,334,137.0,198,145,59,-61.0,Critical
+"Memphis, TN",Memphis,TN,18,ICU,543,139.0,263,189,48,-124.0,Critical
+"Meridian, MS",Meridian,MS,18,ICU,57,19.0,30,158,53,-11.0,Critical
+"Mesa, AZ",Mesa,AZ,18,ICU,291,108.0,220,204,76,-112.0,Severe Deficit
+"Metairie, LA",Metairie,LA,18,ICU,111,44.0,72,164,65,-28.0,Critical
+"Miami, FL",Miami,FL,18,ICU,981,280.0,534,191,54,-254.0,Critical
+"Milwaukee, WI",Milwaukee,WI,18,ICU,818,323.0,401,124,49,-78.0,Critical
+"Minneapolis, MN",Minneapolis,MN,18,ICU,612,238.0,497,209,81,-259.0,Severe Deficit
+"Minot, ND",Minot,ND,18,ICU,19,9.0,21,233,111,-12.0,Severe Deficit
+"Missoula, MT",Missoula,MT,18,ICU,79,39.0,64,164,81,-25.0,Critical
+"Mobile, AL",Mobile,AL,18,ICU,282,101.0,128,127,45,-27.0,Critical
+"Modesto, CA",Modesto,CA,18,ICU,118,44.0,130,295,110,-86.0,Severe Deficit
+"Monroe, LA",Monroe,LA,18,ICU,102,36.0,40,111,39,-4.0,Critical
+"Montgomery, AL",Montgomery,AL,18,ICU,131,61.0,70,115,53,-9.0,Critical
+"Morgantown, WV",Morgantown,WV,18,ICU,155,40.0,65,163,42,-25.0,Critical
+"Morristown, NJ",Morristown,NJ,18,ICU,147,54.0,156,289,106,-102.0,Severe Deficit
+"Muncie, IN",Muncie,IN,18,ICU,36,8.0,26,325,72,-18.0,Severe Deficit
+"Munster, IN",Munster,IN,18,ICU,105,42.0,47,112,45,-5.0,Critical
+"Muskegon, MI",Muskegon,MI,18,ICU,57,40.0,42,105,74,-2.0,Critical
+"Napa, CA",Napa,CA,18,ICU,70,41.0,45,110,64,-4.0,Critical
+"Nashville, TN",Nashville,TN,18,ICU,1118,317.0,439,138,39,-122.0,Critical
+"Neenah, WI",Neenah,WI,18,ICU,46,25.0,38,152,83,-13.0,Critical
+"New Brunswick, NJ",New Brunswick,NJ,18,ICU,213,126.0,163,129,77,-37.0,Critical
+"New Haven, CT",New Haven,CT,18,ICU,286,118.0,233,197,81,-115.0,Critical
+"New Orleans, LA",New Orleans,LA,18,ICU,313,77.0,105,136,34,-28.0,Critical
+"Newark, NJ",Newark,NJ,18,ICU,403,195.0,232,119,58,-37.0,Critical
+"Newport News, VA",Newport News,VA,18,ICU,145,45.0,88,196,61,-43.0,Critical
+"Norfolk, VA",Norfolk,VA,18,ICU,276,82.0,195,238,71,-113.0,Severe Deficit
+"Ocala, FL",Ocala,FL,18,ICU,150,51.0,107,210,71,-56.0,Severe Deficit
+"Odessa, TX",Odessa,TX,18,ICU,101,38.0,53,139,52,-15.0,Critical
+"Ogden, UT",Ogden,UT,18,ICU,110,42.0,66,157,60,-24.0,Critical
+"Oklahoma City, OK",Oklahoma City,OK,18,ICU,582,225.0,289,128,50,-64.0,Critical
+"Olympia, WA",Olympia,WA,18,ICU,84,25.0,64,256,76,-39.0,Severe Deficit
+"Omaha, NE",Omaha,NE,18,ICU,449,184.0,197,107,44,-13.0,Critical
+"Orange County, CA",Orange County,CA,18,ICU,690,293.0,507,173,73,-214.0,Critical
+"Orlando, FL",Orlando,FL,18,ICU,1284,448.0,632,141,49,-184.0,Critical
+"Ormond Beach, FL",Ormond Beach,FL,18,ICU,158,63.0,75,119,47,-12.0,Critical
+"Owensboro, KY",Owensboro,KY,18,ICU,36,14.0,22,157,61,-8.0,Critical
+"Oxford, MS",Oxford,MS,18,ICU,29,15.0,23,153,79,-8.0,Critical
+"Paducah, KY",Paducah,KY,18,ICU,117,57.0,59,104,50,-2.0,Critical
+"Palm Springs/Rancho Mira, CA",Palm Springs/Rancho Mira,CA,18,ICU,69,23.0,67,291,97,-44.0,Severe Deficit
+"Paterson, NJ",Paterson,NJ,18,ICU,84,12.0,61,508,73,-49.0,Severe Deficit
+"Pensacola, FL",Pensacola,FL,18,ICU,230,91.0,126,138,55,-35.0,Critical
+"Peoria, IL",Peoria,IL,18,ICU,156,71.0,94,132,60,-23.0,Critical
+"Petoskey, MI",Petoskey,MI,18,ICU,68,22.0,30,136,44,-8.0,Critical
+"Philadelphia, PA",Philadelphia,PA,18,ICU,1257,546.0,647,118,51,-101.0,Critical
+"Phoenix, AZ",Phoenix,AZ,18,ICU,957,416.0,538,129,56,-122.0,Critical
+"Pittsburgh, PA",Pittsburgh,PA,18,ICU,1079,420.0,471,112,44,-51.0,Critical
+"Pontiac, MI",Pontiac,MI,18,ICU,95,49.0,73,149,77,-24.0,Critical
+"Portland, ME",Portland,ME,18,ICU,209,92.0,176,191,84,-84.0,Critical
+"Portland, OR",Portland,OR,18,ICU,661,278.0,429,154,65,-151.0,Critical
+"Providence, RI",Providence,RI,18,ICU,293,82.0,193,235,66,-111.0,Severe Deficit
+"Provo, UT",Provo,UT,18,ICU,122,52.0,79,152,65,-27.0,Critical
+"Pueblo, CO",Pueblo,CO,18,ICU,28,7.0,28,400,100,-21.0,Severe Deficit
+"Raleigh, NC",Raleigh,NC,18,ICU,375,160.0,316,198,84,-156.0,Critical
+"Rapid City, SD",Rapid City,SD,18,ICU,46,20.0,35,175,76,-15.0,Critical
+"Reading, PA",Reading,PA,18,ICU,99,50.0,93,186,94,-43.0,Critical
+"Redding, CA",Redding,CA,18,ICU,109,58.0,56,97,51,2.0,High Risk
+"Reno, NV",Reno,NV,18,ICU,406,128.0,120,94,30,8.0,High Risk
+"Richmond, VA",Richmond,VA,18,ICU,465,144.0,273,190,59,-129.0,Critical
+"Ridgewood, NJ",Ridgewood,NJ,18,ICU,83,35.0,66,189,80,-31.0,Critical
+"Roanoke, VA",Roanoke,VA,18,ICU,272,113.0,115,102,42,-2.0,Critical
+"Rochester, MN",Rochester,MN,18,ICU,240,90.0,64,71,27,26.0,Manageable
+"Rochester, NY",Rochester,NY,18,ICU,289,87.0,204,234,71,-117.0,Severe Deficit
+"Rockford, IL",Rockford,IL,18,ICU,199,96.0,110,115,55,-14.0,Critical
+"Rome, GA",Rome,GA,18,ICU,74,16.0,44,275,59,-28.0,Severe Deficit
+"Royal Oak, MI",Royal Oak,MI,18,ICU,324,97.0,110,113,34,-13.0,Critical
+"Sacramento, CA",Sacramento,CA,18,ICU,616,224.0,405,181,66,-181.0,Critical
+"Saginaw, MI",Saginaw,MI,18,ICU,208,63.0,101,160,49,-38.0,Critical
+"Salem, OR",Salem,OR,18,ICU,64,10.0,50,500,78,-40.0,Severe Deficit
+"Salinas, CA",Salinas,CA,18,ICU,70,37.0,58,157,83,-21.0,Critical
+"Salisbury, MD",Salisbury,MD,18,ICU,59,26.0,78,300,132,-52.0,Severe Deficit
+"Salt Lake City, UT",Salt Lake City,UT,18,ICU,526,277.0,293,106,56,-16.0,Critical
+"San Angelo, TX",San Angelo,TX,18,ICU,35,17.0,25,147,71,-8.0,Critical
+"San Antonio, TX",San Antonio,TX,18,ICU,747,216.0,418,194,56,-202.0,Critical
+"San Bernardino, CA",San Bernardino,CA,18,ICU,690,231.0,450,195,65,-219.0,Critical
+"San Diego, CA",San Diego,CA,18,ICU,802,358.0,569,159,71,-211.0,Critical
+"San Francisco, CA",San Francisco,CA,18,ICU,439,203.0,246,121,56,-43.0,Critical
+"San Jose, CA",San Jose,CA,18,ICU,341,146.0,275,188,81,-129.0,Critical
+"San Luis Obispo, CA",San Luis Obispo,CA,18,ICU,54,33.0,43,130,80,-10.0,Critical
+"San Mateo County, CA",San Mateo County,CA,18,ICU,198,88.0,130,148,66,-42.0,Critical
+"Santa Barbara, CA",Santa Barbara,CA,18,ICU,82,35.0,70,200,85,-35.0,Severe Deficit
+"Santa Cruz, CA",Santa Cruz,CA,18,ICU,22,6.0,44,733,200,-38.0,Severe Deficit
+"Santa Rosa, CA",Santa Rosa,CA,18,ICU,93,45.0,81,180,87,-36.0,Critical
+"Sarasota, FL",Sarasota,FL,18,ICU,159,77.0,90,117,57,-13.0,Critical
+"Savannah, GA",Savannah,GA,18,ICU,163,55.0,138,251,85,-83.0,Severe Deficit
+"Sayre, PA",Sayre,PA,18,ICU,62,28.0,31,111,50,-3.0,Critical
+"Scranton, PA",Scranton,PA,18,ICU,65,31.0,52,168,80,-21.0,Critical
+"Seattle, WA",Seattle,WA,18,ICU,651,209.0,463,222,71,-254.0,Severe Deficit
+"Shreveport, LA",Shreveport,LA,18,ICU,283,111.0,105,95,37,6.0,High Risk
+"Sioux City, IA",Sioux City,IA,18,ICU,59,23.0,39,170,66,-16.0,Critical
+"Sioux Falls, SD",Sioux Falls,SD,18,ICU,103,52.0,120,231,117,-68.0,Severe Deficit
+"Slidell, LA",Slidell,LA,18,ICU,137,70.0,30,43,22,40.0,Manageable
+"South Bend, IN",South Bend,IN,18,ICU,148,70.0,106,151,72,-36.0,Critical
+"Spartanburg, SC",Spartanburg,SC,18,ICU,125,65.0,60,92,48,5.0,High Risk
+"Spokane, WA",Spokane,WA,18,ICU,355,134.0,239,178,67,-105.0,Critical
+"Springdale, AR",Springdale,AR,18,ICU,135,73.0,84,115,62,-11.0,Critical
+"Springfield, IL",Springfield,IL,18,ICU,213,79.0,129,163,61,-50.0,Critical
+"Springfield, MA",Springfield,MA,18,ICU,195,73.0,118,162,61,-45.0,Critical
+"Springfield, MO",Springfield,MO,18,ICU,226,67.0,141,210,62,-74.0,Severe Deficit
+"St. Cloud, MN",St. Cloud,MN,18,ICU,45,16.0,39,244,87,-23.0,Severe Deficit
+"St. Joseph, MI",St. Joseph,MI,18,ICU,20,9.0,22,244,110,-13.0,Severe Deficit
+"St. Louis, MO",St. Louis,MO,18,ICU,1180,547.0,523,96,44,24.0,High Risk
+"St. Paul, MN",St. Paul,MN,18,ICU,183,48.0,164,342,90,-116.0,Severe Deficit
+"St. Petersburg, FL",St. Petersburg,FL,18,ICU,139,33.0,74,224,53,-41.0,Severe Deficit
+"Stockton, CA",Stockton,CA,18,ICU,121,41.0,88,215,73,-47.0,Severe Deficit
+"Sun City, AZ",Sun City,AZ,18,ICU,119,81.0,58,72,49,23.0,Manageable
+"Syracuse, NY",Syracuse,NY,18,ICU,243,77.0,163,212,67,-86.0,Severe Deficit
+"Tacoma, WA",Tacoma,WA,18,ICU,197,62.0,122,197,62,-60.0,Critical
+"Takoma Park, MD",Takoma Park,MD,18,ICU,150,48.0,148,308,99,-100.0,Severe Deficit
+"Tallahassee, FL",Tallahassee,FL,18,ICU,193,50.0,128,256,66,-78.0,Severe Deficit
+"Tampa, FL",Tampa,FL,18,ICU,515,165.0,226,137,44,-61.0,Critical
+"Temple, TX",Temple,TX,18,ICU,162,50.0,76,152,47,-26.0,Critical
+"Terre Haute, IN",Terre Haute,IN,18,ICU,64,37.0,28,76,44,9.0,High Risk
+"Texarkana, AR",Texarkana,AR,18,ICU,90,62.0,40,65,44,22.0,Manageable
+"Toledo, OH",Toledo,OH,18,ICU,456,179.0,151,84,33,28.0,High Risk
+"Topeka, KS",Topeka,KS,18,ICU,112,49.0,69,141,62,-20.0,Critical
+"Traverse City, MI",Traverse City,MI,18,ICU,26,7.0,40,571,154,-33.0,Severe Deficit
+"Tucson, AZ",Tucson,AZ,18,ICU,335,161.0,198,123,59,-37.0,Critical
+"Tulsa, OK",Tulsa,OK,18,ICU,486,159.0,210,132,43,-51.0,Critical
+"Tupelo, MS",Tupelo,MS,18,ICU,104,61.0,60,98,58,1.0,High Risk
+"Tuscaloosa, AL",Tuscaloosa,AL,18,ICU,143,37.0,41,111,29,-4.0,Critical
+"Tyler, TX",Tyler,TX,18,ICU,224,127.0,88,69,39,39.0,Manageable
+"Urbana, IL",Urbana,IL,18,ICU,99,54.0,70,130,71,-16.0,Critical
+"Ventura, CA",Ventura,CA,18,ICU,163,94.0,130,138,80,-36.0,Critical
+"Victoria, TX",Victoria,TX,18,ICU,46,18.0,23,128,50,-5.0,Critical
+"Waco, TX",Waco,TX,18,ICU,60,24.0,52,217,87,-28.0,Severe Deficit
+"Washington, DC",Washington,DC,18,ICU,601,218.0,416,191,69,-198.0,Critical
+"Waterloo, IA",Waterloo,IA,18,ICU,36,19.0,33,174,92,-14.0,Critical
+"Wausau, WI",Wausau,WI,18,ICU,72,45.0,31,69,43,14.0,Manageable
+"White Plains, NY",White Plains,NY,18,ICU,243,137.0,176,128,72,-39.0,Critical
+"Wichita Falls, TX",Wichita Falls,TX,18,ICU,24,8.0,30,375,125,-22.0,Severe Deficit
+"Wichita, KS",Wichita,KS,18,ICU,442,202.0,188,93,43,14.0,High Risk
+"Wilkes-Barre, PA",Wilkes-Barre,PA,18,ICU,102,24.0,40,167,39,-16.0,Critical
+"Wilmington, DE",Wilmington,DE,18,ICU,237,62.0,124,200,52,-62.0,Severe Deficit
+"Wilmington, NC",Wilmington,NC,18,ICU,90,17.0,78,459,87,-61.0,Severe Deficit
+"Winchester, VA",Winchester,VA,18,ICU,84,22.0,70,318,83,-48.0,Severe Deficit
+"Winston-Salem, NC",Winston-Salem,NC,18,ICU,499,40.0,180,450,36,-140.0,Severe Deficit
+"Worcester, MA",Worcester,MA,18,ICU,169,43.0,126,293,75,-83.0,Severe Deficit
+"Yakima, WA",Yakima,WA,18,ICU,58,33.0,43,130,74,-10.0,Critical
+"York, PA",York,PA,18,ICU,79,8.0,68,850,86,-60.0,Severe Deficit
+"Youngstown, OH",Youngstown,OH,18,ICU,158,66.0,102,155,65,-36.0,Critical

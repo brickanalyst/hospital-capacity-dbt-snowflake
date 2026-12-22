@@ -1,0 +1,37 @@
+version: 2
+
+models:
+  - name: dim_region
+    description: "HRR dimension with population, 65+ share, and baseline hospital/ICU bed capacity."
+    columns:
+      - name: region_key
+        tests:
+          - unique
+          - not_null
+      - name: pct_population_65_plus
+        tests:
+          - accepted_range:
+              min_value: 0
+              max_value: 100
+
+  - name: fact_capacity_projections
+    description: "Fact table of bed surplus/deficit and risk tier by HRR, horizon, and bed type."
+    columns:
+      - name: projection_id
+        tests:
+          - unique
+          - not_null
+      - name: horizon_months
+        tests:
+          - accepted_values:
+              values: [6, 12, 18]
+      - name: bed_type
+        tests:
+          - accepted_values:
+              values: ['General', 'ICU']
+
+  - name: mart_critical_bed_shortage
+    description: "Decision mart filtering projections where beds needed exceed available beds."
+
+  - name: mart_state_summary
+    description: "State-level summary rollups by projection horizon and bed type."

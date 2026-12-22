@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: int_bed_projections_unpivoted
+    description: "Wide-to-long unpivoted 6/12/18-month projections for both General and ICU beds by HRR."
+    columns:
+      - name: hrr_name
+        tests:
+          - not_null
+      - name: horizon_months
+        tests:
+          - accepted_values:
+              values: [6, 12, 18]
+      - name: bed_type
+        tests:
+          - accepted_values:
+              values: ['General', 'ICU']
