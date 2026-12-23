@@ -6,9 +6,9 @@ on:
       - 'data/raw/**'
       - 'scripts/build_marts.py'
   schedule:
-    # Every monday UTC 08:00 automatic refresh of mart CSVs
+    # Runs automatically every Monday at 08:00 UTC
     - cron: '0 8 * * 1'
-  workflow_dispatch: # GitHub interface manual trigger button added
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -30,6 +30,23 @@ jobs:
 
       - name: Run transformation script
         run: python scripts/build_marts.py
+
+      - name: Validate generated mart CSVs
+        run: |
+          python -c "
+          import pandas as pd
+          expected = {
+              'data/marts/dim_region.csv': 305,
+              'data/marts/fact_capacity_projections.csv': 1830,
+              'data/marts/mart_critical_bed_shortage.csv': 1457,
+              'data/marts/mart_state_summary.csv': 306,
+          }
+          for path, rows in expected.items():
+              df = pd.read_csv(path)
+              assert len(df) == rows, f'{path}: expected {rows} rows, got {len(df)}'
+              assert df.shape[1] > 0, f'{path}: no columns'
+          print('All mart CSV validations passed.')
+          "
 
       - name: Commit updated mart CSVs
         run: |
