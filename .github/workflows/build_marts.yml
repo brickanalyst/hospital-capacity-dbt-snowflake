@@ -1,0 +1,40 @@
+name: Build Hospital Capacity Marts
+
+on:
+  push:
+    paths:
+      - 'data/raw/**'
+      - 'scripts/build_marts.py'
+  schedule:
+    # Every monday UTC 08:00 automatic refresh of mart CSVs
+    - cron: '0 8 * * 1'
+  workflow_dispatch: # GitHub interface manual trigger button added
+
+permissions:
+  contents: write
+
+jobs:
+  build-marts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install pandas
+
+      - name: Run transformation script
+        run: python scripts/build_marts.py
+
+      - name: Commit updated mart CSVs
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/marts/*.csv
+          git diff --staged --quiet || git commit -m "chore: auto-refresh mart CSVs"
+          git push
